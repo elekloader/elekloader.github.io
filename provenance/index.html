@@ -44,6 +44,8 @@
   th { color: var(--ink2); font-weight: 600; white-space: nowrap; }
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
   tr.muted td { color: var(--ink2); }
+  pre { background: var(--code); padding: .75rem 1rem; border-radius: 4px; overflow-x: auto; font-size: .85rem; line-height: 1.5; }
+  pre code { background: none; padding: 0; }
   .note { color: var(--ink2); font-size: .875rem; margin-top: -.25rem; }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--ink2); font-size: .875rem; }
 </style>
@@ -236,14 +238,108 @@ Modwerk main at <code>0c11f95</code>.</p>
   <li><strong>The GPL allows all of this, provided its terms are met.</strong> The gap we see is the notice the licence asks for when you change a file: GPL-2.0 §2(a) and GPL-3.0 §5(a) require a prominent note saying it was modified, and when. Files that now say "Modwerk's own" don't carry one. This is our reading, not legal advice.</li>
 </ul>
 
-<h2>Method</h2>
+<h2>How the provenance was captured</h2>
+<p>Everything here comes from public git history. No private repositories were used, and no firmware is involved. The
+check ran on 13 December 2026, in six steps. Steps 1–3 are automatic; 4–6 are reading.</p>
+
+<h3>What was compared</h3>
 <ul>
-  <li><strong>Data:</strong> the public git histories of <a href="https://github.com/repeat98/modwerk">repeat98/modwerk</a> (main at <code>0c11f95</code>, 12,926 commits) and <a href="https://github.com/elekloader/elekloader">elekloader/elekloader</a> (every branch, tag and pull-request head).</li>
-  <li><strong>Exact copies:</strong> every file version in Modwerk's history was compared with every version in elekloader's.</li>
-  <li><strong>Similarity:</strong> for each of the 4,205 code files on Modwerk main, we measured the share of its tokens inside a run of 12 or more tokens also found in elekloader's history. Comments are stripped. We ran it once with names as written and once with every identifier replaced by a placeholder. Results are weighted by token count within each component.</li>
-  <li><strong>Direction:</strong> for each strong match we checked which project had the code first. Only code that went from elekloader to Modwerk is shown.</li>
-  <li><strong>Tools:</strong> git, Python, NumPy, matplotlib.</li>
+  <li><strong>Modwerk</strong> (<a href="https://github.com/repeat98/modwerk">repeat98/modwerk</a>):
+    <ul>
+      <li>main at <code>0c11f95</code>: 9,878 commits, 12,926 files, of which 4,205 are code (C, assembly, Python, TypeScript, JavaScript, Rust);</li>
+      <li>for exact copies, every file version reachable from any of its 1,555 branches (12,910 commits).</li>
+    </ul></li>
+  <li><strong>elekloader</strong> (<a href="https://github.com/elekloader/elekloader">elekloader/elekloader</a>):
+    <ul>
+      <li>1,933 commits across 26 branches, 36 tags and the heads of all 410 pull requests;</li>
+      <li>5,992 distinct versions of code files.</li>
+    </ul>
+    Pull-request heads are included because some code reached Modwerk from pull requests before it was merged, or without being merged at all. Digitakt II core 1.1 is one example.</li>
+  <li><strong>digikit</strong> (<a href="https://github.com/ElekLabs/digikit">ElekLabs/digikit</a>, the origin of part of elekloader's codec):
+    <ul>
+      <li>its full history for exact copies and for the codec;</li>
+      <li>three snapshots across its history for the general similarity scan.</li>
+    </ul>
+    Its only real overlap with Modwerk is one depacker, which reached Modwerk through elekloader.</li>
 </ul>
+
+<h3>1. Exact copies</h3>
+<p>Git names every file version by a hash of its bytes. Two files with the same hash are byte-identical. We listed every
+file version in each history and intersected the lists:</p>
+<pre><code>git rev-list --objects --remotes=origin     # Modwerk: every version on every branch
+git rev-list --objects --all                # elekloader: branches, tags, pull-request heads
+git cat-file --batch-check                  # keep files (blobs), with their sizes</code></pre>
+<ul>
+  <li>192 file versions are byte-identical in both projects, 182 of them 300 bytes or larger.</li>
+  <li>For each one, <code>git log --find-object</code> gives the first commit that contains it on each side.</li>
+  <li>Every one appeared in elekloader first, 5 to 25 days before Modwerk.</li>
+  <li><strong>Gone from Modwerk's main today:</strong> the vendored kit and Python package, the cores later rewritten, and some withdrawn modules.</li>
+  <li><strong>Still on main:</strong> the credited Analog Four core and headers, the Digitakt mk1 <code>core3.h</code> (8 copies), and licence texts. Licence texts are not counted.</li>
+</ul>
+
+<h3>2. Similarity, with names as written and with names removed</h3>
+<ul>
+  <li><strong>Tokenising.</strong> Each file is split into tokens: names, numbers, strings and punctuation. Comments are removed first, by language:
+    <ul>
+      <li><code>//</code> and <code>/* */</code> in C and TypeScript;</li>
+      <li><code>#</code> comments and docstrings in Python;</li>
+      <li><code>|</code>, <code>;</code> and <code>/* */</code> in assembly.</li>
+    </ul>
+    Generated or minified files (over 400 KB, or with lines over 3,000 characters) are skipped.</li>
+  <li><strong>Runs of 12.</strong> Every run of 12 consecutive tokens is hashed. A token in a Modwerk file counts as matching if it lies inside at least one run that also appears anywhere in elekloader's history, in any file and any version. A file's score is the share of its tokens that match.</li>
+  <li><strong>Two passes.</strong>
+    <ul>
+      <li>"As written" uses the tokens unchanged.</li>
+      <li>"Names removed" first replaces every name that isn't a language keyword with one placeholder. Numbers and strings stay.</li>
+    </ul>
+    Renaming variables, functions and labels lowers the first score but not the second, so a big gap between them means renamed code with the same structure.</li>
+  <li><strong>Components.</strong> A component's score is the average of its files, weighted by size in tokens. Test files are left out of the core totals because they are Modwerk's own.</li>
+  <li><strong>Baseline.</strong> Code that shares nothing still matches by chance, through common idioms, boilerplate and the shape of C and TypeScript. The 3,396 Modwerk files outside the components here score 2% as written and 26% with names removed. That is the grey row on the chart. Read scores against it, not against zero.</li>
+</ul>
+
+<h3>3. Which way the code went</h3>
+<ul>
+  <li><strong>The question.</strong> A match says two projects share code, not who had it first. Code has gone both ways between these projects.</li>
+  <li><strong>The check.</strong> 291 files matched strongly: 25% or more as written, or 60% or more with names removed, and at least 150 tokens. For each, we found the single elekloader file version that covers it best, and the first commit of that file on each side.</li>
+  <li><strong>The result.</strong> Only files that elekloader had first are counted.</li>
+  <li><strong>Excluded, because Modwerk had them first:</strong> the Rytm send bus and voices, and the Digitakt II sequencer files. elekloader took these from Modwerk, crediting the authors in every file.</li>
+  <li><strong>Also excluded:</strong> community modules that both catalogues host. They belong to their authors, not to either project.</li>
+</ul>
+
+<h3>4. Line-by-line reading</h3>
+<ul>
+  <li><strong>The Digitakt II core.</strong> Modwerk's own import record gives a SHA-256 for each of the 13 files it imported from elekloader. We recovered those 13 files from Modwerk's history and confirmed all 13 hashes. We then compared today's files with them, line by line (<code>diff</code>, and a sequence match on code lines). The hook bus example above comes from that comparison.</li>
+  <li><strong>The Octatrack core.</strong> Here the copied code is wrapped in assembler macros, which hide it from token matching. We expanded the macros by hand and compared the result with core-ot 0.3.1 at its tag.</li>
+</ul>
+
+<h3>5. Credit</h3>
+<ul>
+  <li><strong>File headers.</strong> We read the first 15 lines of each of the 48 rewritten files for any mention of elekloader or its authors. One file has one.</li>
+  <li><strong>Package authors.</strong> We traced each core's <code>mod.json</code> <code>author</code> field through history (<code>git log -p</code>) to find the commit that changed it.</li>
+  <li><strong>Notices.</strong> We read Modwerk's THIRD_PARTY_NOTICES, README files and import records for what they credit, and which builds those credits cover.</li>
+</ul>
+
+<h3>6. History</h3>
+<ul>
+  <li>The dates and quotes come from Modwerk's own commit messages, pull-request descriptions, import records and decision record (<code>docs/DECISIONS.md</code>). Each one is linked where it is cited.</li>
+  <li>Commits appear under both "repeat98" and "Jannik Aßfalg". The repeat98 GitHub account is named Jannik Aßfalg.</li>
+</ul>
+
+<h3>What doesn't count as evidence</h3>
+<ul>
+  <li><strong>Interface facts.</strong> Anything that links the same mods to the same firmware must share some things: firmware addresses, patch sites, export and table names, save formats, and the define names that our packages publish in their metadata. Matching these shows compatibility, not copying, so none was counted on its own.</li>
+  <li><strong>Byte-identical output.</strong> Modwerk's builds are checked to match our builds byte for byte. Identical output is expected from any compatible tool and proves nothing about the source.</li>
+</ul>
+
+<h3>Limits</h3>
+<ul>
+  <li><strong>Shared code, not intent.</strong> Token runs measure shared expression. They can't tell what anyone meant.</li>
+  <li><strong>Short assembly files are noisy.</strong> A small file of register saves and jumps can score high with names removed whatever its origin. Short files carry little weight in the component totals, and the strongest cases were checked by reading (steps 4 and 5).</li>
+  <li><strong>The scores may understate copying.</strong> Code that is copied and then restructured enough (split differently, reordered, wrapped in macros) can fall below a 12-token run. The Octatrack core is an example.</li>
+  <li><strong>It's a snapshot.</strong> These are Modwerk's files as of 13 December 2026. Later commits may change the numbers.</li>
+</ul>
+<p>Tools: git, Python with NumPy, and matplotlib for the chart. The scripts and the per-file results are available on
+request through an issue on <a href="https://github.com/elekloader/elekloader/issues">elekloader/elekloader</a>.</p>
 
 <footer>elekloader · <a href="https://elekloader.github.io/shop/">shop</a> ·
 <a href="https://github.com/elekloader/elekloader">source</a> · Corrections welcome as an issue on
