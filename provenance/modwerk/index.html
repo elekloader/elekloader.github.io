@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Modwerk's cores and firmware builders come from · elekloader</title>
+<meta name="description" content="A provenance check of Modwerk's firmware cores and builders against elekloader's public git history, 13 December 2026.">
+<meta property="og:title" content="Where Modwerk's cores and firmware builders come from">
+<meta property="og:description" content="Share of each Modwerk component's code that also appears in elekloader's history, as written and with names removed.">
+<meta property="og:image" content="https://elekloader.github.io/provenance/modwerk/modwerk-elekloader-provenance.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    color-scheme: light dark;
+    --surface: #ffffff; --page: #f9f9f9; --ink: #191919; --ink2: #666666;
+    --rule: #e7e7e7; --link: #1b64be; --code: #efefef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --surface: #191919; --page: #0b0b0b; --ink: #efefef; --ink2: #9c9c9c;
+            --rule: #303030; --link: #6aabf1; --code: #262626; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  figure { margin: 2rem -1.25rem; background: var(--surface); }
+  figure img { display: block; width: 100%; height: auto; }
+  @media (min-width: 64rem) { figure { margin: 2rem -9rem; } }
+  figcaption { color: var(--ink2); font-size: .875rem; padding: .5rem 1.25rem 1rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; }
+  .dek { color: var(--ink2); margin: 0 0 1.5rem; }
+  .tldr { background: var(--surface); border-left: 3px solid var(--rule); padding: .75rem 1rem; }
+  a { color: var(--link); }
+  code { background: var(--code); padding: .05em .3em; border-radius: 3px; font-size: .9em; }
+  ul { padding-left: 1.25rem; } li { margin: .35rem 0; }
+  .when { font-variant-numeric: tabular-nums; font-weight: 600; }
+  blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--ink2); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--ink2); font-size: .875rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Where Modwerk's cores and firmware builders come from</h1>
+<p class="dek">A provenance check against elekloader's public git history · 13 December 2026</p>
+
+<p>It has been said that Modwerk's cores "have nothing to do with elekloader". We checked that against both
+repositories' public history. Everything below links to the commit or file it rests on.</p>
+
+<p class="tldr"><strong>In short:</strong> Modwerk's firmware builders and the cores for every device it supports
+started as elekloader code. Some was copied by agreement, some imported byte for byte. Most of it was then rewritten
+and relabelled "Modwerk's own" between 27 November and 8 December. The GPL allows that. But "nothing to do with
+elekloader" isn't accurate, and the rewritten files no longer say where they came from.</p>
+
+<figure>
+  <picture>
+    <source srcset="modwerk-elekloader-provenance-dark.png" media="(prefers-color-scheme: dark)">
+    <img src="modwerk-elekloader-provenance.png" width="2400" height="1720"
+         alt="Dumbbell chart. For each Modwerk component, the share of its code also found in elekloader's history, with names as written and with names removed. Copied with credit: Analog Four MKII core 100% and 100%; Digitakt mk1 machine-pages 99% and 100%. Rewritten and relabelled Modwerk's own, with no credit in the files: Rytm and Digitakt II SDK headers 97% and 100%; Python firmware builder 70% and 95%; TypeScript firmware builder 69% and 93%; Octatrack core 60% and 71%; Model:Cycles core 29% and 46%; Analog Rytm MKII core 20% and 49%; Digitakt II core 17% and 48%; Digitakt mk1 base 15% and 56%; Digitone mk1 base 11% and 55%. For comparison, Modwerk code unrelated to elekloader: 2% and 26%.">
+  </picture>
+  <figcaption>The orange dot is the match with names as written. The blue diamond is the match with every name
+  replaced, which renaming doesn't change. A wide gap means renamed code that kept its structure. The grey row is
+  every other Modwerk file, scored the same way, to show how much unrelated code matches by chance.</figcaption>
+</figure>
+
+<h2>What Modwerk's own repository records</h2>
+<ul>
+  <li><span class="when">4 Oct</span> · <a href="https://github.com/repeat98/modwerk/commit/4e782ebd473a1190f201f1641198e5338ed9f451">"Build Digitakt and Digitone firmware with the vendored elekloader builder"</a>. It vendors elekloader's Python package and cores, unchanged.</li>
+  <li><span class="when">6 Oct</span> · <a href="https://github.com/repeat98/modwerk/commit/ef1ae2645a46796b947b1b7cc40dd2781bb6b845">#139</a> replaces that with elekloader's TypeScript kit, unchanged. It was a port both projects agreed on, and we were happy to help.</li>
+  <li><span class="when">17 Nov</span> · the Digitakt II core is imported from <a href="https://github.com/elekloader/elekloader/pull/221">elekloader PR #221</a> (<a href="https://github.com/repeat98/modwerk/commit/8d5ff962abc585a4ac58283cf6408bd6971e84b7">commit</a>). Their import record, <code>sdk/imports/core-dt2-source-0df8409.json</code>, says:
+    <blockquote>Imported byte for byte … The hook bus comes from irpina and the 1.1 additions from toonst.</blockquote></li>
+  <li><span class="when">27 Nov</span> · <a href="https://github.com/repeat98/modwerk/commit/1f7a21a85f52f4fbf9cf474d2ce9d5362f8cde58">"Firmware builder: Modwerk's own builder end to end"</a>, plus 9 more commits. The vendored kit is removed.</li>
+  <li><span class="when">28 Nov</span> · these each become "Modwerk's own" in turn:
+    <ul>
+      <li>the <a href="https://github.com/repeat98/modwerk/commit/2e33d1c6a75dfd9ff62a3d55ade13fc940e11c49">Python builder</a>;</li>
+      <li>the <a href="https://github.com/repeat98/modwerk/commit/ab3387d6035928f1a874e69acb44bb82db690a77">Octatrack core</a>;</li>
+      <li>the <a href="https://github.com/repeat98/modwerk/commit/a30af9c70ddb2a1bf1ee12ead325fa1e86293535">hook bus shared by the Digitakt II, Rytm and Model:Cycles bases</a>;</li>
+      <li>the <a href="https://github.com/repeat98/modwerk/commit/80d98c2a8ec56ee05cdb6bae6020ef040651a472">Rytm core</a>;</li>
+      <li>the <a href="https://github.com/repeat98/modwerk/commit/871513319b948060c731023e8af9b228244e7681">Model:Cycles core</a>.</li>
+    </ul></li>
+  <li><span class="when">8 Dec</span> · the <a href="https://github.com/repeat98/modwerk/commit/efd4814727ba5b0d065616d56e41b4b991c638f1">Digitakt II "own core"</a> (#2398), "written from a behavioural specification". The Digitakt and Digitone mk1 bases are merged the same day (#2378, #2381).</li>
+</ul>
+<p>Each rewrite replaced our files at the same paths, in the same repository. The commit messages say the output still
+matches the earlier elekloader-based build byte for byte.</p>
+
+<h2>What "rewritten" looks like</h2>
+<p>The Digitakt II hook bus, which all three of those bases use, is a line-by-line translation of ours:</p>
+<ul>
+  <li>it does the same steps in the same order;</li>
+  <li>labels are renamed and instructions swapped for equivalents (<code>lea</code> → <code>movea.l #</code>, <code>move.b #0x1C</code> → <code>moveq #0x1c</code>);</li>
+  <li>it keeps our arbitrary define names (<code>DRAWALL</code>, <code>KEYDISP</code>, <code>ENCDISP</code>, <code>DTMR0</code>, <code>PPMSR0</code>, <code>VBR_FN</code>, <code>NO_DTIM0</code>);</li>
+  <li>the comments are paraphrased.</li>
+</ul>
+<p>Of the 48 rewritten files, one names elekloader or its authors in its header. The credit that remains is in Modwerk's
+THIRD_PARTY_NOTICES, which reproduces our NOTICE, and in the old import records.</p>
+
+<h2>In fairness</h2>
+<ul>
+  <li><strong>Not everything that matches is copying.</strong> Anything that links the same mods has to share the same interface: firmware addresses, export names and save formats. We didn't count those as evidence on their own.</li>
+  <li><strong>Code goes both ways.</strong> elekloader carries Modwerk code: the Rytm send bus and voices, and the Digitakt II sequencer events. It is left out of the chart. Every one of those files names its Modwerk authors in its header ("From Modwerk's Analog Rytm MKII base … by npp1993, repeat98, stigmagit"). That's all we're asking for in return.</li>
+  <li><strong>"elekloader code" isn't one person's work.</strong> Iced-Cream, toonst, drumkilla, durchgemacht, Simon Johansson and others wrote much of what is measured here.</li>
+  <li><strong>The GPL allows all of this, provided its terms are met.</strong> The gap we see is the notice the licence asks for when you change a file: GPL-2.0 §2(a) and GPL-3.0 §5(a) require a prominent note saying it was modified, and when. Files that now say "Modwerk's own" don't carry one. This is our reading, not legal advice.</li>
+</ul>
+
+<h2>What we'd like</h2>
+<ul>
+  <li>A line in each derived file's header saying where it came from and that it was changed, the same as elekloader does for Modwerk's code.</li>
+  <li>An end to describing these cores as unrelated to elekloader.</li>
+</ul>
+<p>We're glad people build on this work; that's why it's GPL. We just want the record to be accurate.</p>
+
+<h2>Method</h2>
+<ul>
+  <li><strong>Data:</strong> the public git histories of <a href="https://github.com/repeat98/modwerk">repeat98/modwerk</a> (main at <code>0c11f95</code>, 12,926 commits) and <a href="https://github.com/elekloader/elekloader">elekloader/elekloader</a> (every branch, tag and pull-request head).</li>
+  <li><strong>Exact copies:</strong> every file version in Modwerk's history was compared with every version in elekloader's.</li>
+  <li><strong>Similarity:</strong> for each of the 4,205 code files on Modwerk main, we measured the share of its tokens inside a run of 12 or more tokens also found in elekloader's history. Comments are stripped. We ran it once with names as written and once with every identifier replaced by a placeholder. Results are weighted by token count within each component.</li>
+  <li><strong>Direction:</strong> for each strong match we checked which project had the code first. Only code that went from elekloader to Modwerk is shown.</li>
+  <li><strong>Tools:</strong> git, Python, NumPy, matplotlib.</li>
+</ul>
+
+<footer>elekloader · <a href="https://elekloader.github.io/shop/">shop</a> ·
+<a href="https://github.com/elekloader/elekloader">source</a> · Corrections welcome as an issue on
+<a href="https://github.com/elekloader/elekloader/issues">elekloader/elekloader</a>.</footer>
+</main>
+</body>
+</html>
