@@ -97,7 +97,7 @@ matches the earlier elekloader-based build byte for byte.</p>
 <ul>
   <li>it does the same steps in the same order;</li>
   <li>labels are renamed and instructions swapped for equivalents (<code>lea</code> → <code>movea.l #</code>, <code>move.b #0x1C</code> → <code>moveq #0x1c</code>);</li>
-  <li>it keeps our arbitrary define names (<code>DRAWALL</code>, <code>KEYDISP</code>, <code>ENCDISP</code>, <code>DTMR0</code>, <code>PPMSR0</code>, <code>VBR_FN</code>, <code>NO_DTIM0</code>);</li>
+  <li>it keeps our define names (<code>DRAWALL</code>, <code>KEYDISP</code>, <code>ENCDISP</code>, <code>DTMR0</code>, <code>PPMSR0</code>, <code>VBR_FN</code>, <code>NO_DTIM0</code>). These are published in our packages' metadata, so on their own they only show where it started; the steps and instructions above are the evidence;</li>
   <li>the comments are paraphrased.</li>
 </ul>
 <p>Of the 48 rewritten files, one names elekloader or its authors in its header. The credit that remains is in Modwerk's
@@ -183,7 +183,7 @@ Modwerk main at <code>0c11f95</code>.</p>
   <li><strong>Now:</strong>
     <ul>
       <li><code>bus.s</code> 69% as written; <code>core.s</code> 44%;</li>
-      <li>the same seven define names, with the same values, in the same order;</li>
+      <li>the same seven define names, with the same values, in the same order (published in core-ot's package metadata, so this shows where it started, not copying on its own);</li>
       <li>the same sites and symbols;</li>
       <li>the same draw-gate design, placed in the same zero run;</li>
       <li><code>core_tick</code> and <code>core_draw</code> are ours instruction for instruction once one macro is expanded.</li>
