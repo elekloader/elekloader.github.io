@@ -1,0 +1,14 @@
+elekloader_path	modwerk_path	recorded_sha256	import_commit_file	on_main_today	code_lines_kept_in_order
+mods/core-dt2/mod.json	sdk/machines/digitakt-ii/elekloader/core-dt2/mod.json	c5de5851c1e01343f5287a27c3d2707e3b811b3003e5e6040d5ee7a69b01d9b1	match	yes	
+mods/core-dt2/frame.s	sdk/machines/digitakt-ii/elekloader/core-dt2/frame.s	92fdd15abac49c2f802cd623af6a841327b3e32b53967795ade3188f46652c14	match	yes	0.3333
+mods/core-dt2/fw.s	sdk/machines/digitakt-ii/elekloader/core-dt2/fw.s	ae8bfc9a7f5778162be93fb1aa499e0ad1d7b515cbba52ba6b22b03588458cac	match	yes	1.0000
+mods/core-dt2/leds.s	sdk/machines/digitakt-ii/elekloader/core-dt2/leds.s	bbccdf836c4ef7cc27b78f8bbc3c3dcce10fa691e0d6a34b6a30c1d7d2375d87	match	yes	0.4762
+mods/core-dt2/personalize.s	sdk/machines/digitakt-ii/elekloader/core-dt2/personalize.s	10372f64d233a1cc3c5abcb202084c3a8707e17e8d656038754c44a3e7554111	match	yes	0.5000
+mods/core-dt2/rows.c	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	d6b5b85e86f38d9429c17a1b48ac4a77169583954c56b0707ce11c2821acc58e	match	yes	0.2597
+mods/core-dt2/rows.s	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.s	00d971f3ba2372a08c209023edd45458a72ec3a73e56920fb440b82b7327ee4c	match	yes	0.4000
+mods/core-dt2/store.c	sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	9bed2c3bceabfd7abf377d3f060061d02394fff367be7866aa166f2c271d4f9b	match	yes	0.1115
+mods/core-dt2/store.s	sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	541a32f664c9a2554e26fb63c610189a4deb158528c5698b2946d0a56c6b51c0	match	yes	0.6774
+mods/core/core.s	sdk/machines/digitakt-ii/elekloader/core/core.s	dd0074e9b08a254838feae6215404e775ba7ef7aa2afbcce1e5c24794eebddc5	match	yes	0.3681
+mods/core/settings.s	sdk/machines/digitakt-ii/elekloader/core/settings.s	8fa715d46d6dbe239bed6d8d0ea4a0c3100c068b39869c938b402f2d6a15a380	match	yes	0.2500
+mods/core/fast.s	sdk/machines/digitakt-ii/elekloader/core/fast.s	96fc437340b63289ad269bf03d66540cd500987be2d0611b37748accb0621f18	match	yes	0.2500
+elekloader/sdk/include/digitakt-mk2/core.h	sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	aea2afc0680e9186533673dc01bafaeafe05b7f8ddebd336ebb0947188ea9699	match	yes	0.5862

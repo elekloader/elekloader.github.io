@@ -65,18 +65,18 @@ elekloader" isn't accurate, and the rewritten files no longer say where they cam
 
 <p><strong>What this covers:</strong> only Modwerk code that started in elekloader, which means the firmware builders and the
 cores. Modwerk's own work, such as its dynamic loading, USB link and diagnostics, was never part of elekloader, so it has
-no elekloader provenance to capture and isn't measured here. By the same measurement, about 98% of Modwerk's code is
-unrelated to elekloader.</p>
+no elekloader provenance to capture and isn't measured here. The code that came from elekloader is about 2.4% of Modwerk's; the other 97.6% is
+outside this check.</p>
 
 <figure>
   <picture>
     <source srcset="modwerk-elekloader-provenance-dark.png" media="(prefers-color-scheme: dark)">
-    <img src="modwerk-elekloader-provenance.png" width="2400" height="1720"
-         alt="Dumbbell chart. For each Modwerk component, the share of its code also found in elekloader's history, with names as written and with names removed. Copied with credit: Analog Four MKII core 100% and 100%; Digitakt mk1 machine-pages 99% and 100%. Rewritten and relabelled Modwerk's own, with no credit in the files: Rytm and Digitakt II SDK headers 97% and 100%; Python firmware builder 70% and 95%; TypeScript firmware builder 69% and 93%; Octatrack core 60% and 71%; Model:Cycles core 29% and 46%; Analog Rytm MKII core 20% and 49%; Digitakt II core 17% and 48%; Digitakt mk1 base 15% and 56%; Digitone mk1 base 11% and 55%. For comparison, Modwerk code unrelated to elekloader: 2% and 26%.">
+    <img src="modwerk-elekloader-provenance.png" width="2400" height="1920"
+         alt="Dumbbell chart. For each Modwerk component, the share of its code also found in elekloader's history, with names as written and with names removed. Copied with credit: Analog Four MKII core 100% and 100%; Digitakt mk1 machine-pages 99% and 99%. Rewritten and relabelled Modwerk's own: Python firmware builder 69% and 95%; Model:Cycles core 66% and 74%; Octatrack core 57% and 67%; TypeScript firmware builder 49% and 81%; hook bus 34% and 41%; Analog Rytm MKII core 30% and 61%; Digitakt II core 29% and 67%; firmware codec 19% and 52%. Mostly Modwerk's own: Digitakt mk1 base 20% and 66%; Digitone mk1 base 16% and 65%. For comparison, all other Modwerk code: 3% and 28%.">
   </picture>
   <figcaption>The orange dot is the match with names as written. The blue diamond is the match with every name
   replaced, which renaming doesn't change. A wide gap means renamed code that kept its structure. The grey row is
-  every other Modwerk file, scored the same way, to show how much unrelated code matches by chance.</figcaption>
+  every other Modwerk code file, scored the same way, to show how much code matches by chance.</figcaption>
 </figure>
 
 <h2>What Modwerk's own repository records</h2>
@@ -107,7 +107,7 @@ matches the earlier elekloader-based build byte for byte.</p>
   <li>it keeps our define names (<code>DRAWALL</code>, <code>KEYDISP</code>, <code>ENCDISP</code>, <code>DTMR0</code>, <code>PPMSR0</code>, <code>VBR_FN</code>, <code>NO_DTIM0</code>). These are published in our packages' metadata, so on their own they only show where it started; the steps and instructions above are the evidence;</li>
   <li>the comments are paraphrased.</li>
 </ul>
-<p>Of the 48 rewritten files, one names elekloader or its authors in its header. The credit that remains is in Modwerk's
+<p>Of the 99 relabelled files, one names elekloader or its authors in its header (<code>elemod.ts</code>: "Semantics follow elekloader's format and linker … by irpina"). The credit that remains is in Modwerk's
 THIRD_PARTY_NOTICES, which reproduces our NOTICE, and in the old import records.</p>
 
 <h2>Core by core</h2>
@@ -118,27 +118,27 @@ THIRD_PARTY_NOTICES, which reproduces our NOTICE, and in the old import records.
   <li>who relabelled it;</li>
   <li>what its package's <code>author</code> field says now.</li>
 </ul>
-<p>For scale, Modwerk code unrelated to elekloader scores 2% as written and 26% with names removed. Links point to
+<p>For scale, all other Modwerk code scores 3% as written and 28% with names removed. Links point to
 Modwerk main at <code>0c11f95</code>.</p>
 
 <div class="scroll">
 <table>
   <thead><tr><th>Core</th><th>Original authors</th><th class="num">As written</th><th class="num">Names removed</th><th>Relabelled in</th><th>Package author, before → now</th></tr></thead>
   <tbody>
-    <tr><td>Digitakt II</td><td>irpina, toonst</td><td class="num">26%</td><td class="num">66%</td><td><a href="https://github.com/repeat98/modwerk/commit/efd4814727ba5b0d065616d56e41b4b991c638f1">#2398</a>, 8 Dec</td><td>"irpina" → "Modwerk"</td></tr>
-    <tr><td>Analog Rytm MKII</td><td>irpina, Iced-Cream</td><td class="num">26%</td><td class="num">59%</td><td><a href="https://github.com/repeat98/modwerk/commit/80d98c2a8ec56ee05cdb6bae6020ef040651a472">80d98c2</a>, 28 Nov</td><td>"irpina, Iced-Cream" → "Jannik Aßfalg"</td></tr>
-    <tr><td>Octatrack</td><td>irpina</td><td class="num">60%</td><td class="num">71%</td><td><a href="https://github.com/repeat98/modwerk/commit/ab3387d6035928f1a874e69acb44bb82db690a77">ab3387d</a>, 28 Nov</td><td>→ "Modwerk"</td></tr>
-    <tr><td>Model:Cycles</td><td>drumkilla, on irpina's hook bus</td><td class="num">39%*</td><td class="num">53%*</td><td><a href="https://github.com/repeat98/modwerk/commit/871513319b948060c731023e8af9b228244e7681">8715133</a>, 28 Nov</td><td>"drumkilla" → "Modwerk"</td></tr>
-    <tr><td>Hook bus (DT2, Rytm, M:C)</td><td>irpina, durchgemacht</td><td class="num">39%</td><td class="num">53%</td><td><a href="https://github.com/repeat98/modwerk/commit/a30af9c70ddb2a1bf1ee12ead325fa1e86293535">a30af9c</a>, 28 Nov</td><td>"Modwerk hook bus"</td></tr>
-    <tr><td>Python builder</td><td>irpina and contributors</td><td class="num">70%</td><td class="num">95%</td><td><a href="https://github.com/repeat98/modwerk/commit/2e33d1c6a75dfd9ff62a3d55ade13fc940e11c49">2e33d1c</a>, 28 Nov</td><td>"Modwerk's own"</td></tr>
-    <tr><td>TypeScript builder</td><td>irpina</td><td class="num">69%</td><td class="num">93%</td><td><a href="https://github.com/repeat98/modwerk/commit/1f7a21a85f52f4fbf9cf474d2ce9d5362f8cde58">1f7a21a</a>, 27 Nov</td><td>"Modwerk's own"</td></tr>
-    <tr><td>Codec (depacker)</td><td>irpina, from Em D's digikit</td><td class="num">57%</td><td class="num">77%</td><td><a href="https://github.com/repeat98/modwerk/commit/b88bd114ebe271f93c8b140976a29b1c90a47eba">#1016</a>, 28 Oct</td><td>"Modwerk's own"</td></tr>
-    <tr class="muted"><td>Digitakt / Digitone mk1 bases</td><td>mostly Modwerk's own</td><td class="num">17–21%</td><td class="num">66%</td><td>#2378, #2381</td><td>"repeat98"</td></tr>
+    <tr><td>Digitakt II</td><td>irpina, toonst</td><td class="num">29%</td><td class="num">67%</td><td><a href="https://github.com/repeat98/modwerk/commit/efd4814727ba5b0d065616d56e41b4b991c638f1">#2398</a>, 8 Dec</td><td>"irpina" → "Modwerk"</td></tr>
+    <tr><td>Analog Rytm MKII</td><td>irpina, Iced-Cream</td><td class="num">30%</td><td class="num">61%</td><td><a href="https://github.com/repeat98/modwerk/commit/80d98c2a8ec56ee05cdb6bae6020ef040651a472">80d98c2</a>, 28 Nov</td><td>"irpina, Iced-Cream" → "Jannik Aßfalg"</td></tr>
+    <tr><td>Octatrack</td><td>irpina</td><td class="num">57%</td><td class="num">67%</td><td><a href="https://github.com/repeat98/modwerk/commit/ab3387d6035928f1a874e69acb44bb82db690a77">ab3387d</a>, 28 Nov</td><td>→ "Modwerk"</td></tr>
+    <tr><td>Model:Cycles</td><td>drumkilla, on irpina's hook bus</td><td class="num">66%</td><td class="num">74%</td><td><a href="https://github.com/repeat98/modwerk/commit/871513319b948060c731023e8af9b228244e7681">8715133</a>, 28 Nov</td><td>"drumkilla" → "Modwerk"</td></tr>
+    <tr><td>Hook bus (DT2, Rytm, M:C)</td><td>irpina, durchgemacht</td><td class="num">34%</td><td class="num">41%</td><td><a href="https://github.com/repeat98/modwerk/commit/a30af9c70ddb2a1bf1ee12ead325fa1e86293535">a30af9c</a>, 28 Nov</td><td>"Modwerk hook bus"</td></tr>
+    <tr><td>Python builder</td><td>irpina and contributors</td><td class="num">69%</td><td class="num">95%</td><td><a href="https://github.com/repeat98/modwerk/commit/2e33d1c6a75dfd9ff62a3d55ade13fc940e11c49">2e33d1c</a>, 28 Nov</td><td>"Modwerk's own"</td></tr>
+    <tr><td>TypeScript builder</td><td>irpina</td><td class="num">49%</td><td class="num">81%</td><td><a href="https://github.com/repeat98/modwerk/commit/1f7a21a85f52f4fbf9cf474d2ce9d5362f8cde58">1f7a21a</a>, 27 Nov</td><td>"Modwerk's own"</td></tr>
+    <tr><td>Codec</td><td>irpina, part from Em D's digikit</td><td class="num">19%</td><td class="num">52%</td><td><a href="https://github.com/repeat98/modwerk/commit/b88bd114ebe271f93c8b140976a29b1c90a47eba">#1016</a>, 28 Oct</td><td>"Modwerk's own"</td></tr>
+    <tr class="muted"><td>Digitakt / Digitone mk1 bases</td><td>mostly Modwerk's own</td><td class="num">16–20%</td><td class="num">65–66%</td><td>#2378, #2381</td><td>"repeat98"</td></tr>
     <tr class="muted"><td>Analog Four MKII</td><td>irpina, Iced-Cream</td><td class="num">100%</td><td class="num">100%</td><td>not relabelled</td><td>"irpina, Iced-Cream" (kept)</td></tr>
   </tbody>
 </table>
 </div>
-<p class="note">* Model:Cycles: the hook bus. The rest of that core is a table of firmware addresses, which are facts.</p>
+<p class="note">Each row covers the component's files on Modwerk main without tests, as defined in <a href="audit/pipeline/components.json">components.json</a>. The audit page explains how to repeat every figure: <a href="audit/">provenance/audit</a>.</p>
 
 <h3>Digitakt II</h3>
 <ul>
@@ -152,7 +152,7 @@ Modwerk main at <code>0c11f95</code>.</p>
   <li><strong>Now:</strong>
     <ul>
       <li><code>store.s</code> 85% as written; <code>include/digitakt-mk2/core.h</code> 92% as written and 100% with names removed, headed "Modwerk's Digitakt II core";</li>
-      <li><code>leds.s</code> 63%, <code>personalize.s</code> 54%, <code>store.c</code> 18% / 65%.</li>
+      <li><code>leds.s</code> 63%, <code>personalize.s</code> 54%, <code>store.c</code> 18% / 64%.</li>
     </ul></li>
   <li><strong>Credit left:</strong>
     <ul>
@@ -202,7 +202,13 @@ Modwerk main at <code>0c11f95</code>.</p>
 <ul>
   <li><strong>Origin:</strong> core-mc 0.3, by drumkilla, on irpina's hook bus.</li>
   <li><strong>Relabelled:</strong> 28 Nov. The package author changes from "drumkilla" to "Modwerk". The README says the files "replaced drumkilla's core-mc 0.3".</li>
-  <li><strong>Now:</strong> what carries over is the shared hook bus.</li>
+  <li><strong>Now:</strong>
+    <ul>
+      <li>its public header <code>include/model-cycles/core.h</code> matches elekloader's 74% as written and 83% with names removed;</li>
+      <li>the two small files, <code>core-mc/boot.s</code> and <code>core.inc</code>, match fully;</li>
+      <li><code>fw.s</code> is a table of firmware addresses (facts) and matches 0%;</li>
+      <li>the base also runs on the shared hook bus.</li>
+    </ul></li>
 </ul>
 
 <h3>The shared hook bus</h3>
@@ -219,7 +225,7 @@ Modwerk main at <code>0c11f95</code>.</p>
   <li><strong>Now:</strong>
     <ul>
       <li><code>builder-protocol.ts</code> matches ours 100%; <code>builder-client.ts</code> and <code>builder-worker.ts</code> 96%;</li>
-      <li>the Python <code>devices/*.py</code> files 96–100%; <code>elek.py</code> and <code>patch.py</code> 79%.</li>
+      <li>seven of the nine Python <code>devices/*.py</code> files 96–100%; <code>elek.py</code> and <code>patch.py</code> 79%.</li>
     </ul></li>
 </ul>
 
@@ -232,7 +238,7 @@ Modwerk main at <code>0c11f95</code>.</p>
       <li>The one issue is naming: they reuse our package ids and versions, <code>core</code> 5.0 and 3.0.</li>
     </ul></li>
   <li><strong>Analog Four MKII.</strong> A byte-identical, credited copy. The original headers, the upstream licence, the import record and the authors are all kept. That is the standard we are asking for.</li>
-  <li><strong>The codec.</strong> 57% as written, but an LZ depacker for a fixed format leaves little room to differ.</li>
+  <li><strong>The codec.</strong> 19% as written overall; its depacker (<code>depack.ts</code>) 57%, but an LZ depacker for a fixed format leaves little room to differ.</li>
 </ul>
 
 <h2>In fairness</h2>
@@ -245,25 +251,26 @@ Modwerk main at <code>0c11f95</code>.</p>
 
 <h2>How the provenance was captured</h2>
 <p>Everything here comes from public git history. No private repositories were used, and no firmware is involved. The
-check ran on 13 December 2026, in six steps. Steps 1–3 are automatic; 4–6 are reading.</p>
+check ran on 13 December 2026, in six steps. Steps 1–3 are automatic; 4–6 are reading. To repeat it, with the scripts,
+the pinned inputs and every intermediate result, see <a href="audit/">How to repeat this check</a>.</p>
 
 <h3>What was compared</h3>
 <ul>
   <li><strong>Modwerk</strong> (<a href="https://github.com/repeat98/modwerk">repeat98/modwerk</a>):
     <ul>
-      <li>main at <code>0c11f95</code>: 9,878 commits, 12,926 files, of which 4,205 are code (C, assembly, Python, TypeScript, JavaScript, Rust);</li>
-      <li>for exact copies, every file version reachable from any of its 1,555 branches (12,910 commits).</li>
+      <li>main at <code>0c11f95</code>: 9,878 commits, 12,926 files, of which 4,225 are code (C, assembly, Python, TypeScript, JavaScript, Rust);</li>
+      <li>for exact copies, every file version reachable from any of its 1,554 branches (12,910 commits). One branch, holding one commit, was deleted after the check; nothing in it is shared with elekloader.</li>
     </ul></li>
   <li><strong>elekloader</strong> (<a href="https://github.com/elekloader/elekloader">elekloader/elekloader</a>):
     <ul>
-      <li>1,933 commits across 26 branches, 36 tags and the heads of all 410 pull requests;</li>
-      <li>5,992 distinct versions of code files.</li>
+      <li>1,867 commits: 25 branches, 36 tags, the heads of all 410 pull requests, and two commits that Modwerk's own import records name but that no branch reaches any more (one of them in toonst's fork, the source of pull request #221);</li>
+      <li>5,940 distinct versions of code files.</li>
     </ul>
     Pull-request heads are included because some code reached Modwerk from pull requests before it was merged, or without being merged at all. Digitakt II core 1.1 is one example.</li>
   <li><strong>digikit</strong> (<a href="https://github.com/ElekLabs/digikit">ElekLabs/digikit</a>, the origin of part of elekloader's codec):
     <ul>
       <li>its full history for exact copies and for the codec;</li>
-      <li>three snapshots across its history for the general similarity scan.</li>
+      <li>its full history (6,076 commits) for the similarity scan as well.</li>
     </ul>
     Its only real overlap with Modwerk is one depacker, which reached Modwerk through elekloader.</li>
 </ul>
@@ -275,9 +282,9 @@ file version in each history and intersected the lists:</p>
 git rev-list --objects --all                # elekloader: branches, tags, pull-request heads
 git cat-file --batch-check                  # keep files (blobs), with their sizes</code></pre>
 <ul>
-  <li>192 file versions are byte-identical in both projects, 182 of them 300 bytes or larger.</li>
+  <li>201 file versions are byte-identical in both projects, 191 of them 300 bytes or larger.</li>
   <li>For each one, <code>git log --find-object</code> gives the first commit that contains it on each side.</li>
-  <li>Every one appeared in elekloader first, 5 to 25 days before Modwerk.</li>
+  <li>All but one appeared in elekloader first, between 2.6 hours and 55 days before Modwerk. The exception is the GPL licence text.</li>
   <li><strong>Gone from Modwerk's main today:</strong> the vendored kit and Python package, the cores later rewritten, and some withdrawn modules.</li>
   <li><strong>Still on main:</strong> the credited Analog Four core and headers, the Digitakt mk1 <code>core3.h</code> (8 copies), and licence texts. Licence texts are not counted.</li>
 </ul>
@@ -298,14 +305,14 @@ git cat-file --batch-check                  # keep files (blobs), with their siz
       <li>"Names removed" first replaces every name that isn't a language keyword with one placeholder. Numbers and strings stay.</li>
     </ul>
     Renaming variables, functions and labels lowers the first score but not the second, so a big gap between them means renamed code with the same structure.</li>
-  <li><strong>Components.</strong> A component's score is the average of its files, weighted by size in tokens. Test files are left out of the core totals because they are Modwerk's own.</li>
-  <li><strong>Baseline.</strong> Code that shares nothing still matches by chance, through common idioms, boilerplate and the shape of C and TypeScript. The 3,396 Modwerk files outside the components here score 2% as written and 26% with names removed. That is the grey row on the chart. Read scores against it, not against zero.</li>
+  <li><strong>Components.</strong> Each component is fixed by paths chosen from the commit that imported or relabelled it, never by how well its files match (<a href="audit/pipeline/components.json">components.json</a>). Its score is the average of its files, weighted by size in tokens. Test files are left out because they are Modwerk's own, and a file found at several paths counts once.</li>
+  <li><strong>Baseline.</strong> Code that shares nothing still matches by chance, through common idioms, boilerplate and the shape of C and TypeScript. The 3,993 Modwerk code files outside the components here score 3% as written and 28% with names removed. That is the grey row on the chart. Read scores against it, not against zero.</li>
 </ul>
 
 <h3>3. Which way the code went</h3>
 <ul>
   <li><strong>The question.</strong> A match says two projects share code, not who had it first. Code has gone both ways between these projects.</li>
-  <li><strong>The check.</strong> 291 files matched strongly: 25% or more as written, or 60% or more with names removed, and at least 150 tokens. For each, we found the single elekloader file version that covers it best, and the first commit of that file on each side.</li>
+  <li><strong>The check.</strong> 331 files matched strongly: 25% or more as written, or 60% or more with names removed, and at least 150 tokens. For each, we found the single elekloader file version that covers it best, and the first commit of that file on each side.</li>
   <li><strong>The result.</strong> Only files that elekloader had first are counted.</li>
   <li><strong>Excluded, because Modwerk had them first:</strong> the Rytm send bus and voices, and the Digitakt II sequencer files. elekloader took these from Modwerk, crediting the authors in every file.</li>
   <li><strong>Also excluded:</strong> community modules that both catalogues host. They belong to their authors, not to either project.</li>
@@ -319,7 +326,7 @@ git cat-file --batch-check                  # keep files (blobs), with their siz
 
 <h3>5. Credit</h3>
 <ul>
-  <li><strong>File headers.</strong> We read the first 15 lines of each of the 48 rewritten files for any mention of elekloader or its authors. One file has one.</li>
+  <li><strong>File headers.</strong> We read the first 15 lines of each of the 99 relabelled files for any mention of elekloader or its authors. One file has one: <code>elemod.ts</code>.</li>
   <li><strong>Package authors.</strong> We traced each core's <code>mod.json</code> <code>author</code> field through history (<code>git log -p</code>) to find the commit that changed it.</li>
   <li><strong>Notices.</strong> We read Modwerk's THIRD_PARTY_NOTICES, README files and import records for what they credit, and which builds those credits cover.</li>
 </ul>

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to repeat the provenance check · elekloader</title>
+<meta name="description" content="Step-by-step instructions, pinned inputs, scripts and expected results for repeating elekloader's provenance check of Modwerk's cores and firmware builders.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --surface: #ffffff; --page: #f9f9f9; --ink: #191919; --ink2: #666666;
+    --rule: #e7e7e7; --link: #1b64be; --code: #efefef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --surface: #191919; --page: #0b0b0b; --ink: #efefef; --ink2: #9c9c9c;
+            --rule: #303030; --link: #6aabf1; --code: #262626; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.25rem; margin: 2.75rem 0 .5rem; padding-top: .5rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; margin: 1.75rem 0 .25rem; }
+  .dek { color: var(--ink2); margin: 0 0 1.5rem; }
+  .box { background: var(--surface); border-left: 3px solid var(--rule); padding: .75rem 1rem; }
+  a { color: var(--link); }
+  code { background: var(--code); padding: .05em .3em; border-radius: 3px; font-size: .9em; overflow-wrap: anywhere; }
+  pre { background: var(--code); padding: .75rem 1rem; border-radius: 4px; overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+  pre code { background: none; padding: 0; overflow-wrap: normal; }
+  ul, ol { padding-left: 1.25rem; } li { margin: .35rem 0; }
+  .scroll { overflow-x: auto; margin: 1rem 0; }
+  @media (min-width: 64rem) { .scroll.wide { margin: 1rem -9rem; } }
+  table { border-collapse: collapse; width: 100%; font-size: .85rem; background: var(--surface); }
+  th, td { text-align: left; padding: .4rem .55rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { color: var(--ink2); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .muted { color: var(--ink2); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--ink2); font-size: .875rem; }
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="../">← Where Modwerk's cores and firmware builders come from</a></p>
+<h1>How to repeat the provenance check</h1>
+<p class="dek">Pinned inputs, scripts, parameters and expected results, for anyone who wants to check our figures
+independently · 13 December 2026</p>
+
+<p class="box">Everything on the <a href="../">provenance page</a> can be rebuilt from public data with the files in this
+folder. A full run takes about 15–30 minutes and 400 MB of disk. Two runs on the same inputs produce the same result
+files, byte for byte; their SHA-256 sums are listed below. If your figures differ from ours, please open an issue on
+<a href="https://github.com/elekloader/elekloader/issues">elekloader/elekloader</a> with your
+<code>results/SHA256SUMS</code>.</p>
+
+<h2>1. The claims and where each is tested</h2>
+<p>Each claim on the provenance page, with the result file and the check that supports it. If a check fails, the
+claim falls.</p>
+<div class="scroll wide">
+<table>
+  <thead><tr><th>#</th><th>Claim</th><th>Evidence</th><th>Passes if</th></tr></thead>
+  <tbody>
+    <tr><td>C1</td><td>The Analog Four MKII core on Modwerk main is a byte-identical, credited copy of elekloader's core-a4 0.5.</td>
+        <td><code>exact-copies.tsv</code>, <code>package-authors.tsv</code></td>
+        <td>its files appear with <code>on_modwerk_main = yes</code> and <code>order = elsewhere first</code>; the package author stays "irpina, Iced-Cream"</td></tr>
+    <tr><td>C2</td><td>Modwerk's builders and cores still match elekloader's code at the levels on the chart.</td>
+        <td><code>components.tsv</code></td>
+        <td><code>el_raw</code> and <code>el_renamed</code>, rounded to whole percent, equal the chart</td></tr>
+    <tr><td>C3</td><td>Those components came from elekloader to Modwerk, not the other way.</td>
+        <td><code>components.tsv</code>, <code>direction.tsv</code></td>
+        <td><code>files_modwerk_had_first</code> is 0 for every component</td></tr>
+    <tr><td>C4</td><td>Modwerk imported the Digitakt II core byte for byte.</td>
+        <td><code>import-record.tsv</code>, spot check S2</td>
+        <td>13 of 13 recorded SHA-256 sums match the files at Modwerk commit <code>8d5ff962a</code>, and the elekloader commits hold the same bytes</td></tr>
+    <tr><td>C5</td><td>The package author fields were changed to Modwerk or Jannik Aßfalg.</td>
+        <td><code>package-authors.tsv</code>, spot check S3</td>
+        <td>the rows for core-ar2, core-dt2 and core-mc show the before and after values</td></tr>
+    <tr><td>C6</td><td>Of the 99 relabelled files, one credits elekloader or its authors in its header.</td>
+        <td><code>credit-headers.tsv</code></td>
+        <td>exactly one row has <code>credits_origin = yes</code> (<code>src/engine/elektron/elemod.ts</code>)</td></tr>
+    <tr><td>C7</td><td>The components that came from elekloader are about 2.4% of Modwerk's code.</td>
+        <td><code>components.tsv</code></td>
+        <td>the <code>share_of_modwerk</code> values of the relabelled and credited components sum to about 0.024</td></tr>
+    <tr><td>C8</td><td>The relabelling was committed under the account repeat98, whose GitHub name is Jannik Aßfalg.</td>
+        <td>spot check S5</td>
+        <td>the commits' author is repeat98 or Jannik Aßfalg, and the GitHub user repeat98 is named Jannik Aßfalg</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>2. Scope</h2>
+<ul>
+  <li><strong>Covered:</strong> code on Modwerk's main branch at commit <code>0c11f9533956359dfeb5d087ec0d2a0e4cdd96e3</code>, compared with the public history of elekloader and digikit.</li>
+  <li><strong>Not covered:</strong>
+    <ul>
+      <li>Modwerk's work that never came from elekloader (its loading, USB link, diagnostics and the rest); it has no elekloader origin to trace;</li>
+      <li>firmware images, built packages and binaries;</li>
+      <li>documentation and data files;</li>
+      <li>code that went from Modwerk to elekloader, which elekloader credits file by file;</li>
+      <li>community modules both catalogues host.</li>
+    </ul></li>
+  <li><strong>Not evidence on its own:</strong> interface facts every compatible core must share. These are firmware addresses, patch sites, export and table names, save formats, and the define names published in elekloader's package metadata.</li>
+</ul>
+
+<h2>3. Inputs</h2>
+<p>All three repositories are public. The manifests pin every ref the check read, by commit, as it was on
+13 December 2026.</p>
+<div class="scroll">
+<table>
+  <thead><tr><th>Repository</th><th>Manifest</th><th class="num">Refs</th><th class="num">Commits</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/repeat98/modwerk">repeat98/modwerk</a></td><td><a href="inputs/modwerk-refs.txt">modwerk-refs.txt</a></td><td class="num">1,554</td><td class="num">12,910</td>
+        <td>every branch. Main is <code>0c11f95</code> (9,878 commits; 4,225 code files)</td></tr>
+    <tr><td><a href="https://github.com/elekloader/elekloader">elekloader/elekloader</a></td><td><a href="inputs/elekloader-refs.txt">elekloader-refs.txt</a></td><td class="num">473</td><td class="num">1,867</td>
+        <td>25 branches, 36 tags, 410 pull-request heads, and 2 commits named by Modwerk's import records (below)</td></tr>
+    <tr><td><a href="https://github.com/ElekLabs/digikit">ElekLabs/digikit</a></td><td><a href="inputs/digikit-samples.txt">digikit-samples.txt</a></td><td class="num">3</td><td class="num">6,076</td>
+        <td>its default branch; the first entry is its head, so its whole history is read</td></tr>
+  </tbody>
+</table>
+</div>
+<h3>Commits no branch reaches any more</h3>
+<p>Branches get force-pushed and deleted. Two source commits that Modwerk's own import records name are on no
+elekloader branch today, so the manifest lists them by hash:</p>
+<ul>
+  <li><code>3d7c2e3c955a73ad8c8cc9ad6daf83c1a5993f08</code>:
+    <ul>
+      <li>in <a href="https://github.com/toonst/elekloader">toonst/elekloader</a>, branch <code>claude/zen-rubin-g8jh03</code>, the source of elekloader pull request #221;</li>
+      <li>dated 29 October 2026, 14:53 UTC;</li>
+      <li>named by Modwerk's record <code>sdk/imports/core-dt2-source-3d7c2e3.json</code>, added in Modwerk commit <code>4801e991a</code> at 17:31 UTC the same day and later deleted;</li>
+      <li>its 12 files are byte-identical to the ones that Modwerk commit added.</li>
+    </ul></li>
+  <li><code>0df84098c8e29472208c9629e70d24012fe82555</code>:
+    <ul>
+      <li>pull request #221, dated 5 November 2026;</li>
+      <li>named by Modwerk's <code>sdk/imports/core-dt2-source-0df8409.json</code>;</li>
+      <li>its 13 files are byte-identical to the ones Modwerk imported on 17 November (<code>8d5ff962a</code>).</li>
+    </ul></li>
+</ul>
+<p>Without these two, step 3 sees only later elekloader commits that carry the same bytes, and wrongly orders three
+Digitakt II files as "Modwerk first". GitHub still serves both commits by hash. Every other commit that Modwerk's
+import records name in elekloader is on a pinned ref.</p>
+<h3>Drift since the snapshot</h3>
+<p>One Modwerk branch, <code>codex/account-mail-paid-quota</code> (<code>56df98be</code>), was deleted within hours of
+the snapshot and can't be fetched. It holds one commit and 19 objects found nowhere else, none of them shared with
+elekloader, so it changes no result. <code>snapshot.sh</code> reports any ref it can't pin; expect this one.</p>
+
+<h2>4. Environment</h2>
+<ul>
+  <li><strong>Tools:</strong> git 2.40 or later, and Python 3.11 or later with numpy 2 and matplotlib (<a href="pipeline/requirements.txt">requirements.txt</a>). Bash runs the two shell scripts; on Windows, Git Bash works.</li>
+  <li><strong>Used for the published results:</strong> git 2.53.0, Python 3.14.3, numpy 2.5.0, Windows 11 with Git Bash.</li>
+  <li><strong>Network:</strong> only <code>snapshot.sh</code> uses it, to clone from github.com. Every later step runs offline.</li>
+  <li><strong>Platform independence:</strong> the scripts read file bytes straight from git objects with <code>git cat-file</code>, so line-ending settings and checkouts don't matter.</li>
+</ul>
+
+<h2>5. Run it</h2>
+<pre><code># from a copy of this folder (pipeline/, inputs/), e.g.
+#   git clone https://github.com/elekloader/elekloader.github.io && cd elekloader.github.io/provenance/audit/pipeline
+python -m pip install -r requirements.txt
+bash run_all.sh /path/to/empty/work/folder</code></pre>
+<p><code>run_all.sh</code> runs the steps below in order. Each step can also be run on its own, and steps 2 to 6
+take the work folder as their argument.</p>
+
+<h3>Step 0 · snapshot.sh: fetch and pin</h3>
+<p>The script:</p>
+<ul>
+  <li>clones the three repositories, fetching Modwerk's branches and elekloader's branches, tags and <code>refs/pull/*/head</code>;</li>
+  <li>pins every manifest commit as <code>refs/audit/NNNNN</code>, fetching by hash any commit a branch no longer reaches;</li>
+  <li>uses only <code>refs/audit/*</code> from then on, so later changes upstream don't move the results.</li>
+</ul>
+<pre><code>modwerk: 1553 of 1554 refs pinned        (the deleted branch above)
+elekloader: 473 of 473 refs pinned
+digikit: 3 of 3 refs pinned</code></pre>
+
+<h3>Step 1 · exact.py: byte-identical files</h3>
+<ul>
+  <li><strong>Lists:</strong> every file version reachable from the pinned refs (<code>git rev-list --objects</code>).</li>
+  <li><strong>Matches:</strong> versions whose git object ids appear on both sides, which means they are byte-identical.</li>
+  <li><strong>Dates:</strong> for each, finds the earliest commit that introduces it on each side, by commit date, from <code>git log --raw</code>.</li>
+</ul>
+<pre><code>elekloader: 201 byte-identical files (191 of 300 bytes or more), 23 still on Modwerk main;
+            190 of the 300-byte ones were in elekloader first
+digikit: 4 byte-identical files (1 of 300 bytes or more), 4 still on Modwerk main</code></pre>
+<ul>
+  <li><strong>The one exception:</strong> the 300-byte file that wasn't in elekloader first is the GPL licence text (Modwerk added it a day earlier).</li>
+  <li><strong>The others:</strong> the elekloader-first files appeared between 2.6 hours and 55 days before Modwerk.</li>
+  <li><strong>digikit:</strong> its matches are the GPL text, an empty file, an 11-byte file and a 38-byte TypeScript stub.</li>
+</ul>
+
+<h3>Step 2 · score.py: similarity</h3>
+<p>The corpus is every code-file version reachable from the pinned elekloader refs (5,940) and digikit refs (31,273).
+Each of the 4,225 code files on Modwerk main is scored against it:</p>
+<ol>
+  <li><strong>Strip comments by language:</strong>
+    <ul>
+      <li><code>//</code> and <code>/* */</code> in C and TypeScript;</li>
+      <li><code>#</code> and docstrings in Python;</li>
+      <li><code>|</code>, <code>;</code> and <code>/* */</code> in GNU assembler.</li>
+    </ul></li>
+  <li><strong>Tokenise</strong> into names, numbers, strings and single punctuation characters.</li>
+  <li><strong>Make a second, names-removed version:</strong> every name that isn't a language keyword (the list in <code>common.py</code>) becomes one placeholder; numbers and strings stay.</li>
+  <li><strong>Hash every run of 12 consecutive tokens:</strong>
+    <ul>
+      <li>each token's id is the CRC-32 of its UTF-8 bytes;</li>
+      <li>a run's hash is Σ id·c<sub>j</sub> mod 2<sup>64</sup>, with 12 fixed coefficients from numpy's PCG64 generator, seed 7.</li>
+    </ul></li>
+  <li><strong>Score:</strong> the share of the file's tokens that lie inside at least one run also present anywhere in the corpus, computed separately for each version.</li>
+</ol>
+<p>Files over 400 KB, or with a line over 3,000 characters, are generated or minified and skipped, on both sides.
+Hash collisions are possible but negligible at this size: 64-bit hashes against about 1.8 million elekloader runs.</p>
+<pre><code>…/elekloader: 5940 code file versions, 1,836,425 distinct runs
+…/digikit: 31273 code file versions, 7,721,981 distinct runs
+scored 4225 code files on Modwerk main 0c11f95</code></pre>
+
+<h3>Step 3 · direction.py: which way the code went</h3>
+<ul>
+  <li><strong>Which files:</strong> Modwerk files with 150 tokens or more, scoring 25% or more as written or 60% or more with names removed.</li>
+  <li><strong>For each, it finds:</strong>
+    <ul>
+      <li>the single elekloader file version that shares the most runs with it;</li>
+      <li>the first commit of that file's path in elekloader (any pinned ref);</li>
+      <li>the first commit of the Modwerk file's path on Modwerk's main history.</li>
+    </ul></li>
+  <li><strong>Result:</strong> the earlier of the two is recorded as the direction.</li>
+</ul>
+<pre><code>331 strongly matching files
+  elekloader first: 159
+  Modwerk first: 123</code></pre>
+<ul>
+  <li><strong>"Modwerk first" files</strong> are mostly modules and base code that elekloader later took and credits, such as the Rytm send bus and the Digitakt II sequencer. None of them is inside a measured component (claim C3).</li>
+  <li><strong>The remaining 49</strong> have no single elekloader source covering their runs.</li>
+</ul>
+
+<h3>Step 4 · components.py: the figures</h3>
+<ul>
+  <li><strong>Component definitions:</strong> <a href="pipeline/components.json">components.json</a> fixes each component by paths, taken from the commit that imported or relabelled it, never chosen by score. For example, the TypeScript builder is every non-test code file that the ten "Firmware builder: Modwerk's own …" commits of 27 November added or changed. That includes Modwerk files those commits only edited, which lowers its score.</li>
+  <li><strong>Scoring:</strong>
+    <ul>
+      <li>a component's figure is its files' scores weighted by token count;</li>
+      <li>test files are left out;</li>
+      <li>a file version at several paths counts once;</li>
+      <li>everything else is the comparison row.</li>
+    </ul></li>
+</ul>
+<div class="scroll wide">
+<table>
+  <thead><tr><th>Component</th><th>Kind</th><th class="num">Files</th><th class="num">Tokens</th><th class="num">As written</th><th class="num">Names removed</th><th class="num">Share of Modwerk</th></tr></thead>
+  <tbody>
+    <tr><td>Analog Four MKII core</td><td>credited copy</td><td class="num">18</td><td class="num">31,149</td><td class="num">100%</td><td class="num">100%</td><td class="num">0.5%</td></tr>
+    <tr><td>Digitakt mk1 machine-pages</td><td>credited copy</td><td class="num">3</td><td class="num">3,495</td><td class="num">99%</td><td class="num">99%</td><td class="num">0.1%</td></tr>
+    <tr><td>Python firmware builder</td><td>relabelled</td><td class="num">29</td><td class="num">39,864</td><td class="num">69%</td><td class="num">95%</td><td class="num">0.6%</td></tr>
+    <tr><td>TypeScript firmware builder</td><td>relabelled</td><td class="num">26</td><td class="num">57,629</td><td class="num">49%</td><td class="num">81%</td><td class="num">0.9%</td></tr>
+    <tr><td>Octatrack core</td><td>relabelled</td><td class="num">3</td><td class="num">591</td><td class="num">57%</td><td class="num">67%</td><td class="num">&lt;0.1%</td></tr>
+    <tr><td>Hook bus (DT2, Rytm, M:C)</td><td>relabelled</td><td class="num">4</td><td class="num">1,174</td><td class="num">34%</td><td class="num">41%</td><td class="num">&lt;0.1%</td></tr>
+    <tr><td>Analog Rytm MKII core</td><td>relabelled</td><td class="num">11</td><td class="num">8,863</td><td class="num">30%</td><td class="num">61%</td><td class="num">0.1%</td></tr>
+    <tr><td>Digitakt II core</td><td>relabelled</td><td class="num">9</td><td class="num">4,189</td><td class="num">29%</td><td class="num">67%</td><td class="num">0.1%</td></tr>
+    <tr><td>Model:Cycles core</td><td>relabelled</td><td class="num">4</td><td class="num">697</td><td class="num">66%</td><td class="num">74%</td><td class="num">&lt;0.1%</td></tr>
+    <tr><td>Firmware codec</td><td>relabelled</td><td class="num">10</td><td class="num">11,776</td><td class="num">19%</td><td class="num">52%</td><td class="num">0.2%</td></tr>
+    <tr class="muted"><td>Digitakt mk1 base 5.0</td><td>mostly Modwerk's own</td><td class="num">6</td><td class="num">4,376</td><td class="num">20%</td><td class="num">66%</td><td class="num">0.1%</td></tr>
+    <tr class="muted"><td>Digitone mk1 base 3.0</td><td>mostly Modwerk's own</td><td class="num">7</td><td class="num">4,978</td><td class="num">16%</td><td class="num">65%</td><td class="num">0.1%</td></tr>
+    <tr class="muted"><td>All other Modwerk code</td><td>comparison</td><td class="num">3,993</td><td class="num">6,386,473</td><td class="num">3%</td><td class="num">28%</td><td class="num">96.0%</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Of Modwerk's 6,650,589 code tokens, relabelled components are 1.9% and credited copies 0.5%: 2.4% together. Test files
+inside the components, left out of every row, and duplicate copies of a file make up the remaining 1.4% of the shares.</p>
+
+<h3>Step 5–6 · records.py: import record, credit and authors</h3>
+<ul>
+  <li><strong>Import record.</strong> It recovers the 13 files named in Modwerk's <code>sdk/imports/core-dt2-source-0df8409.json</code> from Modwerk commit <code>8d5ff962a</code> and checks their SHA-256 sums: 13 of 13 match. It then compares each with today's file at the same path, giving the share of code lines kept in order.</li>
+  <li><strong>Credit in headers.</strong> It reads the first 15 lines of each of the 99 files in relabelled components for elekloader, its URL or its authors' names. One file credits: <code>elemod.ts</code>.</li>
+  <li><strong>Package authors.</strong> It follows the <code>author</code> field of each core's <code>mod.json</code> through Modwerk's main history:</li>
+</ul>
+<pre><code>2026-11-28 80d98c2a8 analog-rytm-mkii: irpina, Iced-Cream -> Jannik Aßfalg
+2026-12-08 efd481472 digitakt-ii: irpina -> Modwerk
+2026-11-28 871513319 model-cycles: drumkilla -> Modwerk
+2026-11-28 ab3387d60 octatrack: (new) -> Modwerk
+2026-12-01 06d8cf5ac analog-four-mkii: (new) -> irpina, Iced-Cream</code></pre>
+
+<h3>Step 7 · chart.py</h3>
+<p>Draws both charts on the provenance page from <code>components.tsv</code> and <code>credit-headers.tsv</code>.
+No figure on the chart is typed by hand.</p>
+
+<h2>6. Expected results</h2>
+<p>Our results are in <a href="https://github.com/elekloader/elekloader.github.io/tree/main/provenance/audit/results">results/</a>. After a full run, <code>results/SHA256SUMS</code> should read:</p>
+<pre><code>799090ffcea1659adaa12fea4cfa698db99fdf3e200e97898c96e5ebedd8ebaa *component-files.tsv
+a3b60e9cc462def662f0a36994bc833f8cc1a5e7aaec51efe188f24c1f201868 *components.tsv
+1f43773d92da8165a0885f57059ef2c16a2f0a1028cc5702d4235783221055df *credit-headers.tsv
+5c09d8a60e4c9b68fa229e8f800ca9875b4de71831100a82e78eed0e324d2757 *direction.tsv
+d4996d3ea665740f1f85e5cf8b745a34692ad7678164a5a0f7b9420ae139a981 *exact-copies-digikit.tsv
+7b866b223e75641f83641cf8352eb6a7028cd93b6a898d7efd543a0fb18c6d43 *exact-copies.tsv
+f4a1af5fb0cb424c7e81aa36d1b6574f5ebd3e04b0ee9e4c26e88b3120d828e4 *import-record.tsv
+0ecb39afafa52a383809e3e623e4c1a25b0f1b1caf1193412f7f668afb3d74ff *package-authors.tsv
+273f6aa23879e3688022a6ea9319e2497a7bb2436d44c5783a3f7b139259528b *scores.tsv</code></pre>
+<ul>
+  <li><strong>Determinism:</strong> we ran the whole pipeline twice on the same snapshot and got identical sums. (The <code>*</code> before each file name is how sha256sum marks binary mode on Windows; compare the hashes.)</li>
+  <li><strong>If your sums differ, check these first:</strong>
+    <ul>
+      <li>a ref <code>snapshot.sh</code> couldn't pin, beyond the one deleted branch;</li>
+      <li>a different numpy major version, since the run coefficients come from its PCG64 generator;</li>
+      <li>a different Python regular-expression engine (3.11 or later).</li>
+    </ul></li>
+  <li><strong>Then compare <code>components.tsv</code>:</strong> it carries every figure on the page.</li>
+</ul>
+
+<h2>7. Spot checks by hand</h2>
+<p>These need only git and a clone from step 0. None of them depends on our scripts.</p>
+<h3>S1 · The Analog Four core is byte-identical (C1)</h3>
+<pre><code>git -C elekloader rev-parse v0.10.0:mods/core-a4/store.c
+git -C modwerk rev-parse 0c11f95:sdk/machines/analog-four-mkii/elekloader/core-a4/store.c
+# both: 3c70dd6129987adc4c85c7aedf097abe1730495a</code></pre>
+<h3>S2 · Modwerk's Digitakt II files are elekloader's, and were there first (C3, C4)</h3>
+<pre><code>git -C elekloader fetch https://github.com/toonst/elekloader.git 3d7c2e3c955a73ad8c8cc9ad6daf83c1a5993f08
+git -C elekloader log -1 --format='%ci %an' 3d7c2e3                  # 2026-10-29 14:53:28 +0000 toonst
+git -C modwerk    log -1 --format='%ci %an' 4801e991a                # 2026-10-29 17:31:45 +0000 Claude
+git -C elekloader rev-parse 3d7c2e3:mods/core-dt2/store.c
+git -C modwerk    rev-parse 4801e991a:sdk/machines/digitakt-ii/elekloader/core-dt2/store.c
+# same object id; repeat for the other files, or for 0df8409 against 8d5ff962a</code></pre>
+<h3>S3 · The author fields (C5)</h3>
+<pre><code>git -C modwerk show 80d98c2a8 -- sdk/machines/analog-rytm-mkii/elekloader/core-ar2/mod.json | grep '"author"'
+git -C modwerk show efd481472 -- sdk/machines/digitakt-ii/elekloader/core-dt2/mod.json      | grep '"author"'
+git -C modwerk show 871513319 -- sdk/machines/model-cycles/elekloader/core-mc/mod.json      | grep '"author"'</code></pre>
+<h3>S4 · The rewritten hook bus beside the original, both inside Modwerk</h3>
+<p>Modwerk's credited Analog Four folder still holds elekloader's <code>core.s</code> unchanged. Its rewritten
+Digitakt II hook bus sits at another path in the same commit. Compare the two:</p>
+<pre><code>git -C modwerk diff 0c11f95:sdk/machines/analog-four-mkii/elekloader/core/core.s \
+                    0c11f95:sdk/machines/digitakt-ii/elekloader/core/core.s</code></pre>
+<p>Read it for the same steps in the same order, with labels renamed and instructions swapped for equivalents.</p>
+<h3>S5 · Who committed it (C8)</h3>
+<pre><code>git -C modwerk show -s --format='%h %an' 80d98c2a8 ab3387d60 a30af9c70 871513319 2e33d1c6a 1f7a21a85   # repeat98
+git -C modwerk show -s --format='%h %an' efd481472                                                  # Jannik Aßfalg
+curl -s https://api.github.com/users/repeat98 | grep '"name"'                                     # "Jannik Aßfalg"</code></pre>
+<h3>S6 · Modwerk's own words</h3>
+<pre><code>git -C modwerk show 0c11f95:sdk/imports/core-dt2-source-0df8409.json | head -8      # "Imported byte for byte …"
+git -C modwerk show -s ab3387d60 80d98c2a8 efd481472                                # "written from a … specification"
+git -C modwerk show 0c11f95:docs/DECISIONS.md | grep -n "its own core"              # the 4 October decision</code></pre>
+
+<h2>8. Parameters</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Parameter</th><th>Value</th><th>Where</th></tr></thead>
+  <tbody>
+    <tr><td>Run length</td><td>12 tokens</td><td><code>common.K</code></td></tr>
+    <tr><td>Code files</td><td>.c .h .s .S .inc .py .ts .tsx .js .mjs .rs, outside node_modules/, dist/ and vendor/</td><td><code>common.EXT</code></td></tr>
+    <tr><td>Skipped as generated</td><td>over 400,000 bytes, or a line over 3,000 characters</td><td><code>common.readable</code></td></tr>
+    <tr><td>Test files</td><td>under tests/ or test/; named test_*, *_test.*, *.test.*, *-test.*</td><td><code>common.is_test</code></td></tr>
+    <tr><td>Strong match (step 3)</td><td>≥150 tokens and (≥25% as written or ≥60% names removed)</td><td><code>direction.py</code></td></tr>
+    <tr><td>Byte-identical, counted</td><td>300 bytes or more (smaller ones are listed but not counted)</td><td><code>exact.py</code></td></tr>
+    <tr><td>Header credit</td><td>first 15 lines; elekloader as a word with by/from/port/derived/adapted/based, its GitHub URL, or an original author's name</td><td><code>records.py</code></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>9. Threats to validity</h2>
+<ul>
+  <li><strong>Shared expression, not intent.</strong> Token runs show shared code. They can't show why it is shared.</li>
+  <li><strong>Chance matching.</strong> Common idioms match by chance, which is why the comparison row exists. All other Modwerk code scores 3% and 28%; read component figures against that, not against zero. The comparison row is conservative: it includes code that is shared for other reasons, such as modules both projects host, which raises it.</li>
+  <li><strong>Copying can be understated.</strong> Code that is copied and then split, reordered or wrapped in macros falls below a 12-token run. The Octatrack core's copied code is partly hidden this way; we checked it by hand.</li>
+  <li><strong>Short files are noisy.</strong> A 40-token assembler file can score 0% or 100% on a single run. Component figures are weighted by size, so short files move them little.</li>
+  <li><strong>Direction depends on surviving history.</strong> Force-pushed branches lose their old commits. We pin the commits Modwerk's import records name, but a source that no record names and no ref reaches can't be dated.</li>
+  <li><strong>Component boundaries are a choice.</strong> They follow the commits, but another reasonable choice would move the figures. <a href="pipeline/components.json">components.json</a> is the single place to change them; rerun from step 4.</li>
+  <li><strong>The header check is a pattern.</strong> It can miss credit phrased in an unexpected way. <code>credit-headers.tsv</code> lists the first 15 lines' verdict for every file, so each can be checked by eye.</li>
+</ul>
+
+<h2>10. Corrections</h2>
+<p>Building this audit corrected figures that were first published on 13 December. The provenance page now shows the
+corrected ones.</p>
+<ul>
+  <li><strong>Components are now fixed by commits, not by score.</strong> Earlier, the TypeScript builder row covered the 16 files that matched best (69% / 93%). It now covers every file the ten builder commits touched (49% / 81%). Model:Cycles no longer mixes in Modwerk's own headers (was 29% / 46%, now 66% / 74%). The chart and the page table now use the same definitions; before, one counted test files and the other didn't.</li>
+  <li><strong>Public refs only.</strong> The first scan read our local copy of elekloader, including unpublished branches. This one reads only what anyone can fetch.</li>
+  <li><strong>Exact copies:</strong> 201 identical files, 191 of them 300 bytes or larger (was 192 and 182). All but one were in elekloader first (was "every one"), between 2.6 hours and 55 days earlier (was "5 to 25 days").</li>
+  <li><strong>Counts:</strong>
+    <ul>
+      <li>Modwerk has 1,554 branches (was 1,555, which counted <code>HEAD</code>) and 9,878 commits on main (12,926 was its file count);</li>
+      <li>4,225 code files (assembler <code>.inc</code> files now count);</li>
+      <li>99 relabelled files, of which 1 credits elekloader in its header (was 48, with 1).</li>
+    </ul></li>
+  <li><strong>Define names:</strong> these are published in elekloader's package metadata and no longer count as evidence on their own.</li>
+</ul>
+
+<h2>11. Files</h2>
+<ul>
+  <li><strong><a href="https://github.com/elekloader/elekloader.github.io/tree/main/provenance/audit/pipeline">pipeline/</a></strong>:
+    <ul>
+      <li><a href="pipeline/run_all.sh">run_all.sh</a> runs everything;</li>
+      <li><a href="pipeline/snapshot.sh">snapshot.sh</a>, <a href="pipeline/exact.py">exact.py</a>, <a href="pipeline/score.py">score.py</a>, <a href="pipeline/direction.py">direction.py</a>, <a href="pipeline/components.py">components.py</a>, <a href="pipeline/records.py">records.py</a> and <a href="pipeline/chart.py">chart.py</a> are the steps;</li>
+      <li><a href="pipeline/common.py">common.py</a> holds the tokeniser, hashing and git access;</li>
+      <li><a href="pipeline/components.json">components.json</a> and <a href="pipeline/requirements.txt">requirements.txt</a>.</li>
+    </ul></li>
+  <li><strong><a href="https://github.com/elekloader/elekloader.github.io/tree/main/provenance/audit/inputs">inputs/</a></strong>: <a href="inputs/modwerk-refs.txt">modwerk-refs.txt</a>, <a href="inputs/elekloader-refs.txt">elekloader-refs.txt</a> and <a href="inputs/digikit-samples.txt">digikit-samples.txt</a>.</li>
+  <li><strong><a href="https://github.com/elekloader/elekloader.github.io/tree/main/provenance/audit/results">results/</a></strong>:
+    <ul>
+      <li>the matching: <a href="results/exact-copies.tsv">exact-copies.tsv</a>, <a href="results/exact-copies-digikit.tsv">exact-copies-digikit.tsv</a>, <a href="results/scores.tsv">scores.tsv</a> (every code file on Modwerk main) and <a href="results/direction.tsv">direction.tsv</a>;</li>
+      <li>the figures: <a href="results/components.tsv">components.tsv</a> and <a href="results/component-files.tsv">component-files.tsv</a>;</li>
+      <li>the records: <a href="results/import-record.tsv">import-record.tsv</a>, <a href="results/credit-headers.tsv">credit-headers.tsv</a> and <a href="results/package-authors.tsv">package-authors.tsv</a>;</li>
+      <li>the checksums: <a href="results/SHA256SUMS">SHA256SUMS</a>.</li>
+    </ul></li>
+</ul>
+<p>The scripts are released under GPL-3.0-or-later, like elekloader's own tools.</p>
+
+<footer>elekloader · <a href="../">provenance</a> · <a href="https://github.com/elekloader/elekloader">source</a> ·
+Questions and corrections: an issue on <a href="https://github.com/elekloader/elekloader/issues">elekloader/elekloader</a>.</footer>
+</main>
+</body>
+</html>
