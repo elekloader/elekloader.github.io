@@ -1,283 +1,380 @@
-path	tokens	el_raw	el_renamed	best_single_source	elekloader_path	elekloader_blob	elekloader_first	elekloader_author	modwerk_first	modwerk_author	order
-sdk/analog-four-mkii/modules/euclid-notes/src/apply_a4.c	543	0.0239	0.7090	0.004	mods/machines-dn2/machines.c	5239f8242e8cc90bef48ec75b6d6357a3e69b816	2026-10-25 18:40	Simon Johansson	2026-11-04 15:17	Dylan Thomas	elekloader first
-sdk/analog-four-mkii/modules/euclid-notes/src/main.c	1286	0.0505	0.6128	0.006	mods/core-a4mk2/extio.c	b8f4cc2f443594c30018d0e5b8b1534a57b1f35a	2026-12-12 18:01	Iced-Cream	2026-11-04 14:45	Dylan Thomas	Modwerk first
-sdk/analog-four-mkii/modules/euclid-notes/src/stock_a4.c	1777	0.0855	0.6607	0.009	examples/lock-check-a4mk2/check.c	8150d0992ab411e69b312709e30698f20278e2a6	2026-11-10 14:41	Claude	2026-11-04 14:45	Dylan Thomas	Modwerk first
-sdk/analog-four-mkii/modules/euclid-notes/tests/native_ui.c	466	0.1352	0.6309	0.020	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74	2026-10-25 18:40	Simon Johansson	2026-11-04 14:45	Dylan Thomas	elekloader first
-sdk/analog-rytm-mkii/modules/analog-bd/src/ab_dsp.c	5365	0.0181	0.7139	0.001	elekloader/sdk/include/analog-rytm-mk2/modwerk/dsp.h	456e6f8946dc0f764b0b54d3098c92f114375b28	2026-12-01 17:29	irpina	2026-11-13 09:16	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/analog-bd/src/machine.c	490	0.2102	0.6388	0.033	examples/machine-ar2/machine.c	b112a502d99024d390728ff42231e501c4b1499f	2026-10-22 17:19	Iced-Cream	2026-11-13 09:16	Nathaniel Pawelczyk	elekloader first
-sdk/analog-rytm-mkii/modules/control-in-actions/src/main.c	3839	0.0068	0.6168	0.001	examples/perform-direct/perform.c	5d199518b56e4dbc0e7c327dc752ad28aa458ade	2026-10-04 12:59	Toon Stegen	2026-11-03 16:57	Nathaniel Pawelczyk	elekloader first
-sdk/analog-rytm-mkii/modules/dice-lock/src/main.c	7793	0.0980	0.6493	0.009	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-12-03 21:20	Chevy One	elekloader first
-sdk/analog-rytm-mkii/modules/euclid-accents/src/euclid-accents.s	1939	0.2991	0.5384	0.038	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-07 13:25	Iced-Cream	Modwerk first
-sdk/analog-rytm-mkii/modules/improved-amp/src/amp-write.s	243	0.3704	0.3909	0.142	mods/core/stdev.s	674e61b6e7b699a1e75afab0b4e334a90cd76841	2026-11-29 21:19	irpina	2026-11-09 14:00	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/improved-comp/src/main.c	646	0.2461	0.6796	0.121	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-25 13:11	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/improved-machine-browser/src/main.c	1257	0.0541	0.6985	0.009	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-08 22:31	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/light-taps/src/hooks.s	153	0.5098	0.6928	0.148	examples/frame-check-a4mk2/label.s	0300afc60d9b91c7f0b5681e28c70698f08aa756	2026-11-13 16:47	Claude	2026-11-17 21:26	filefolder	elekloader first
-sdk/analog-rytm-mkii/modules/light-taps/tests/test_tap_timing.py	169	0.2781	0.5503	0.038	tests/test_voices_ar2_host.py	d88699cc2de07fca1ac5ee1b813b494d22112a1c	2026-12-01 17:29	irpina	2026-11-22 22:10	filefolder	Modwerk first
-sdk/analog-rytm-mkii/modules/live-rec-retrig-fix/src/live-rec-retrig-fix.s	317	0.5174	0.7413	0.209	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-04 09:12	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/loop-sync/src/loop-sync.c	5981	0.1090	0.6377	0.056	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-10-24 13:52	repeat98	Modwerk first
-sdk/analog-rytm-mkii/modules/midi-engine/src/midi-engine.c	5105	0.0938	0.6345	0.010	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-11-03 09:12	svindler	Modwerk first
-sdk/analog-rytm-mkii/modules/midi-feedback/src/feedback.c	850	0.0612	0.7224	0.005	examples/std-midi-check-a4mk2/midi.c	4e82856684d0c031d068f9823097222d9175b09b	2026-11-12 17:45	Iced-Cream	2026-11-01 19:13	claptom-music	Modwerk first
-sdk/analog-rytm-mkii/modules/midi-feedback/src/main.c	1369	0.1227	0.7327	0.009	mods/core-ot/dsp1.c	e79b52e9cf9a3e7f68db9f2520205203bf7abc45	2026-11-13 18:16	irpina	2026-11-01 19:13	claptom-music	Modwerk first
-sdk/analog-rytm-mkii/modules/midi-mute/src/main.c	1215	0.0881	0.7794	0.008	mods/core-a4mk2/rows.c	cd407ec6064490b9085efd25f395e560eccda60c	2026-11-10 14:41	Claude	2026-11-09 18:25	repeat98	Modwerk first
-sdk/analog-rytm-mkii/modules/mono-synth/src/machine.c	652	0.1365	0.6227	0.022	examples/machine-ar2/machine.c	b112a502d99024d390728ff42231e501c4b1499f	2026-10-22 17:19	Iced-Cream	2026-11-27 18:19	J E Montoro	elekloader first
-sdk/analog-rytm-mkii/modules/quick-fill-trig-condition/src/main.c	1645	0.0340	0.7678	0.006	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-04 14:38	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign/src/main.c	10911	0.0675	0.6383	0.011	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-03 21:53	npp1993	Modwerk first
-sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign/src/qperf.c	17683	0.0541	0.6301	0.004	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-25 15:57	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/sample-layer/src/tables.h	1586	0.3398	0.3398	0.317	mods/digiswarm-dn1/tables.h	596e4d20391f7174e904048ddb3c54fa0b18e785	2026-10-18 01:59	irpina	2026-11-26 15:31	chevyone	elekloader first
-sdk/analog-rytm-mkii/modules/sample-rate/src/audio.s	381	0.3228	0.4226	0.114	mods/core-dn2/locks.s	6c4497cef5f7fd444164fd6993b3aee8645a6aed	2026-10-29 17:13	julian-kominiak	2026-11-02 17:51	Jannik Aßfalg	elekloader first
-sdk/analog-rytm-mkii/modules/sample-rate/src/pipo.c	1697	0.0513	0.7154	0.009	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-11-16 14:57	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/sample-rate/src/pipo.s	1211	0.3757	0.5516	0.083	mods/seq-events-dn1/seq.s	bad5363579bbc7523773438f45805b17bb7c82ca	2026-10-14 09:21	Per-Victor Persson	2026-11-16 14:57	Nathaniel Pawelczyk	elekloader first
-sdk/analog-rytm-mkii/modules/sample-rate/src/snap.c	1779	0.0585	0.6470	0.004	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-11-16 14:57	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/scene-mutes/src/scene-mutes.s	1664	0.2608	0.5649	0.043	mods/core-dn1/menu.s	39744dd5703ede33067170a2ab287e0c0162bc89	2026-10-03 19:18	irpina	2026-11-08 20:53	Iced-Cream	elekloader first
-sdk/analog-rytm-mkii/modules/temp-save/src/main.c	1443	0.0936	0.8157	0.027	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-05 09:12	Nathaniel Pawelczyk	Modwerk first
-sdk/analog-rytm-mkii/modules/wavefolder/src/wavefolder.c	2658	0.2946	0.5241	0.241	examples/sound-check-a4mk2/tone.c	294cdafe3b146ff6ddbccb1250e1197379c6da18	2026-11-10 14:41	Claude	2026-11-06 13:44	stigmagit	Modwerk first
-sdk/digitakt-ii/modules/track-names/src/track_names.c	2962	0.0641	0.6546	0.010	elekloader/sdk/include/mk2/core.h	a9bdc600f785892460ee291974be9c24e44a354d	2026-10-29 14:53	toonst	2026-11-13 00:52	crisp909	elekloader first
-sdk/digitakt/dependencies/machine-pages/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 10:06	sumedho	elekloader first
-sdk/digitakt/dependencies/machine-pages/src/pages.c	1616	0.9740	0.9827	0.967	mods/machine-pages/pages.c	63c1530aa2256c410030b04cd082b6f9564e6a48	2026-10-06 19:49	irpina	2026-10-14 10:06	sumedho	elekloader first
-sdk/digitakt/dependencies/machine-pages/src/pages.s	1320	0.9992	1.0000	0.991	mods/machine-pages/pages.s	fcc3a773e9352325bf30448b4a9011bf78802bc4	2026-10-06 19:49	irpina	2026-10-14 10:06	sumedho	elekloader first
-sdk/digitakt/modules/boomkick/src/cm_ui.h	295	0.6441	0.8746	0.553	elekloader/sdk/include/digitakt-mk1/core3.h	a69e2403d1215f3bfa1c27b2b5779ca9039ccb5e	2026-10-06 19:49	irpina	2026-11-30 12:11	kettricken	elekloader first
-sdk/digitakt/modules/cc-names/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 19:23	sumedho	elekloader first
-sdk/digitakt/modules/cc-names/src/release-153/ccnames.s	150	0.6533	0.8333	0.180	mods/core-a4mk2/store.s	2226bb274a0cec6c5ef7390160b837d5d373c0e5	2026-11-10 14:41	Claude	2026-10-14 19:23	sumedho	Modwerk first
-sdk/digitakt/modules/cc-names/src/release-154/ccnames.s	150	0.6533	0.8333	0.180	mods/core-a4mk2/store.s	2226bb274a0cec6c5ef7390160b837d5d373c0e5	2026-11-10 14:41	Claude	2026-10-14 19:23	sumedho	Modwerk first
-sdk/digitakt/modules/cc-recall/src/ccrecall.s	890	0.2742	0.4730	0.040	mods/core-dn1/midi.s	4041116ccdee6c55a3be3db075d631fca90a6b8c	2026-10-08 18:06	irpina	2026-10-28 00:46	draadpiraat	elekloader first
-sdk/digitakt/modules/crossfader/src/xfade_glue.s	303	0.4785	0.6502	0.116	examples/perform-direct/perform_label.s	a13b180cc3e81c750cd14c2ec0194271782a7ef7	2026-10-04 16:11	Toon Stegen	2026-11-10 23:42	draadpiraat	elekloader first
-sdk/digitakt/modules/digiperform/src/perf_glue.s	283	0.4523	0.7314	0.081	examples/frame-check-a4mk2/label.s	0300afc60d9b91c7f0b5681e28c70698f08aa756	2026-11-13 16:47	Claude	2026-10-27 12:06	ROMsets	Modwerk first
-sdk/digitakt/modules/digistring/src/cm_ui.h	290	0.6552	0.8655	0.563	elekloader/sdk/include/digitakt-mk1/core3.h	a69e2403d1215f3bfa1c27b2b5779ca9039ccb5e	2026-10-06 19:49	irpina	2026-10-28 23:31	Alez22	elekloader first
-sdk/digitakt/modules/euclidean/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 18:33	sumedho	elekloader first
-sdk/digitakt/modules/live-looper/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-11-10 23:40	draadpiraat	elekloader first
-sdk/digitakt/modules/midi-expression/src/audio.c	1023	0.0499	0.6676	0.006	examples/sine-machine/sine.c	4e568651f4ce2474cb8ad1ca48441a5657a179ea	2026-10-06 19:49	irpina	2026-11-07 02:21	tekomelu	elekloader first
-sdk/digitakt/modules/midi-retrig/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 10:06	sumedho	elekloader first
-sdk/digitakt/modules/midi-retrig/src/release-153/retrig.s	210	0.3952	0.5048	0.090	mods/intercepts-ot/intercepts.s	c3ca5b487d14b80990fdbc533762eeaee2f852e2	2026-10-18 16:13	irpina	2026-10-14 10:06	sumedho	Modwerk first
-sdk/digitakt/modules/midi-retrig/src/release-154/retrig.s	210	0.3952	0.5048	0.090	mods/intercepts-ot/intercepts.s	c3ca5b487d14b80990fdbc533762eeaee2f852e2	2026-10-18 16:13	irpina	2026-10-14 10:06	sumedho	Modwerk first
-sdk/digitakt/modules/midi-velocity-lfo/src/selector.c	310	0.2903	0.5387	0.023	mods/core-a4mk2/screen.c	3ac419cc5d9e499484b47dcda18c6192aafd8cae	2026-11-12 15:32	Claude	2026-12-09 11:26	Mikkel Gravgaard	elekloader first
-sdk/digitakt/modules/note-accumulator/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 19:05	sumedho	elekloader first
-sdk/digitakt/modules/note-accumulator/src/release-153/accumulator.s	296	0.5135	0.5777	0.189	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-10-14 19:05	sumedho	Modwerk first
-sdk/digitakt/modules/note-accumulator/src/release-154/accumulator.s	296	0.5135	0.5777	0.189	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-10-14 19:05	sumedho	Modwerk first
-sdk/digitakt/modules/ram-machines/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 18:55	sumedho	elekloader first
-sdk/digitakt/modules/sample-tools/src/digitakt-mk1/core3.h	559	1.0000	1.0000	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	2026-10-06 19:49	irpina	2026-10-14 20:15	sumedho	elekloader first
-sdk/drafts/analog-bassdrum-engine-copy/machine.s	2000	0.2730	0.3430	0.068	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651	2026-10-23 00:18	irpina	2026-10-09 12:20	Nathaniel Pawelczyk	Modwerk first
-sdk/drafts/analog-bassdrum-flex-restore/machine.s	1719	0.2955	0.3595	0.079	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651	2026-10-23 00:18	irpina	2026-10-09 18:09	repeat98	Modwerk first
-sdk/drafts/beat-slicer/edit_transaction.c	2120	0.0132	0.8042	0.002	mods/drive-loader-a4mk2/lib.c	625698c6170151045ee3a2bd0a4f0e9e2b64b631	2026-12-03 23:31	Iced-Cream	2026-10-23 20:49	twwwy	Modwerk first
-sdk/drafts/beat-slicer/editor_menu.c	1123	0.0223	0.6723	0.002	mods/digihalo-dn1/pedal_ui.inc	4810f85a3cc8c5add5ca5a59b583208b1739ff65	2026-10-18 01:59	irpina	2026-10-23 19:28	twwwy	elekloader first
-sdk/drafts/beat-slicer/marker_edit.c	1040	0.0115	0.7567	0.001	mods/core-a4mk2/cold.c	693155d792aee348137cda48e8c0e1808290b9e7	2026-12-13 15:22	Iced-Cream	2026-10-23 17:55	twwwy	Modwerk first
-sdk/drafts/beat-slicer/menu_owner.c	307	0.0423	0.8762	0.007	mods/machines-dn2/machines.c	5239f8242e8cc90bef48ec75b6d6357a3e69b816	2026-10-25 18:40	Simon Johansson	2026-10-24 10:11	twwwy	Modwerk first
-sdk/drafts/beat-slicer/menu_owner_backend.c	928	0.0636	0.7629	0.007	mods/machine-pages/sdk_alpha.c	bbb05c465455ceffd3fc39ca37009c8bb940fdbc	2026-10-30 12:41	Simon Johansson	2026-10-24 10:16	twwwy	Modwerk first
-sdk/drafts/beat-slicer/menu_package.c	753	0.0637	0.7251	0.050	mods/core-dn1/projlist.c	ae2fc7d9ff1dc0e63ad9c4f249cc1aff2e9658b4	2026-11-28 18:26	irpina	2026-10-24 12:01	twwwy	Modwerk first
-sdk/drafts/beat-slicer/planner.c	1325	0.0400	0.6272	0.005	elekloader/sdk/include/elekloader/sdk_alpha_machine.h	fd034e9ef639e91d2ef95a4f1220a5af130fa0cb	2026-10-30 12:41	Simon Johansson	2026-10-23 00:36	twwwy	Modwerk first
-sdk/drafts/beat-slicer/planner_job.c	1876	0.0245	0.7180	0.004	elekloader/sdk/include/elekloader/sdk_alpha_machine.h	fd034e9ef639e91d2ef95a4f1220a5af130fa0cb	2026-10-30 12:41	Simon Johansson	2026-10-23 11:33	twwwy	Modwerk first
-sdk/drafts/beat-slicer/preview_guard.c	636	0.0786	0.9198	0.006	mods/machine-pages/sdk_alpha.c	bbb05c465455ceffd3fc39ca37009c8bb940fdbc	2026-10-30 12:41	Simon Johansson	2026-10-23 16:27	twwwy	Modwerk first
-sdk/drafts/beat-slicer/preview_owner.c	432	0.0648	0.7477	0.014	mods/machines-dn2/sdk_alpha.c	5008ff46df5f430bd4c474f8dab7e4cc4d2f3727	2026-11-05 09:43	Simon Johansson	2026-10-24 17:40	twwwy	Modwerk first
-sdk/drafts/beat-slicer/preview_session.c	2130	0.0117	0.7887	0.001	mods/drive-loader-a4mk2/dstore.c	256cf04942cb6ca91eb74a02c965e9dfd42b0b67	2026-11-16 14:38	Iced-Cream	2026-10-23 17:35	twwwy	Modwerk first
-sdk/drafts/beat-slicer/stock-ui/grid_preview.c	552	0.0217	0.6486	0.002	mods/core-ar2/idle.c	d289d7528220abfcdcef95ca4909dfe7c18490ee	2026-11-19 18:48	Iced-Cream	2026-10-30 09:21	Wei-Yun Wang	Modwerk first
-sdk/drafts/beat-slicer/test_async_boot.c	621	0.1385	0.6940	0.062	mods/core-ot/store.c	828282b07c43ff19710039fcb05f2b10c58cd41e	2026-10-23 13:48	irpina	2026-10-24 07:22	twwwy	elekloader first
-sdk/drafts/beat-slicer/test_async_ui.c	1959	0.0123	0.6468	0.001	mods/drive-loader-a4mk2/page.c	4bb90d35f8a575b0505ee0d41f29ff6ee584ca6b	2026-11-16 14:41	Iced-Cream	2026-10-24 07:22	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_engine_service.c	954	0.0409	0.7369	0.002	mods/core-a4mk2/screen.c	3ac419cc5d9e499484b47dcda18c6192aafd8cae	2026-11-12 15:32	Claude	2026-10-24 04:00	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_grid_ui_boot.c	1814	0.0132	0.6841	0.001	mods/drive-loader-a4mk2/page.c	4bb90d35f8a575b0505ee0d41f29ff6ee584ca6b	2026-11-16 14:41	Iced-Cream	2026-10-24 04:00	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_menu_owner_target.c	943	0.0668	0.6045	0.003	mods/core-ar2/slots.c	3c6c9505d4fc6cfba4171897b0c139d07f26ad7e	2026-12-09 17:50	Iced-Cream	2026-10-24 10:11	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_recorder_service.c	955	0.0670	0.6408	0.004	mods/core-a4mk2/screen.c	3ac419cc5d9e499484b47dcda18c6192aafd8cae	2026-11-12 15:32	Claude	2026-10-24 14:25	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_resident_menu_boot.c	1214	0.0527	0.6079	0.017	mods/core-ar2/lock.c	0893eb125a5ac7e5b5c1a3378b73e432b7108f33	2026-10-24 22:26	Claude	2026-10-24 10:07	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_resident_ui.c	2369	0.0177	0.6319	0.001	mods/drive-loader-a4mk2/page.c	4bb90d35f8a575b0505ee0d41f29ff6ee584ca6b	2026-11-16 14:41	Iced-Cream	2026-10-24 10:07	twwwy	Modwerk first
-sdk/drafts/beat-slicer/test_selection_context.c	1517	0.0402	0.6144	0.010	mods/usb-audio-ot/usbaudio.c	1b5657e04d13c7a04f2d9d74bb0752d4e2b5ebe3	2026-10-23 09:14	irpina	2026-10-24 09:33	twwwy	elekloader first
-sdk/drafts/beat-slicer/test_selection_ui.c	2316	0.0181	0.6287	0.001	mods/drive-loader-a4mk2/page.c	4bb90d35f8a575b0505ee0d41f29ff6ee584ca6b	2026-11-16 14:41	Iced-Cream	2026-10-24 09:33	twwwy	Modwerk first
-sdk/drafts/beat-slicer/usb_probe.c	1018	0.4194	0.5923	0.365	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-10-24 19:42	twwwy	Modwerk first
-sdk/drafts/beat-slicer/zero-cross/grid_preview.c	552	0.0217	0.6486	0.002	mods/core-ar2/idle.c	d289d7528220abfcdcef95ca4909dfe7c18490ee	2026-11-19 18:48	Iced-Cream	2026-10-30 02:36	twwwy	Modwerk first
-sdk/drafts/fract-machine/start.c	183	0.1475	0.6120	0.023	mods/machine-pages/sdk_alpha.c	5db03d810e62ed1427efaef8f4ed359c7f0f1936	2026-10-30 12:41	Simon Johansson	2026-11-04 12:20	ex1010	elekloader first
-sdk/drafts/fract-machine/support/sizes.h	441	0.4082	0.4399	0.219	mods/digihoard-dn1/tables.h	9aa175b9f388a4b6d0eaf01ae700db1b54ca6028	2026-10-18 01:59	irpina	2026-11-04 12:20	ex1010	elekloader first
-sdk/effects/mackity/tests/host_driver.c	442	0.0747	0.6538	0.023	tests/core_a4mk2_ext_host.c	7f176ea98026a9da66b1fd788f88cdf91da6a579	2026-12-12 18:01	Iced-Cream	2026-12-11 09:12	Jannik Aßfalg	Modwerk first
-sdk/effects/resonator/tests/sim_vectors.c	387	0.0310	0.6150	0.003	mods/core-ar2/idle.c	d289d7528220abfcdcef95ca4909dfe7c18490ee	2026-11-19 18:48	Iced-Cream	2026-12-11 11:33	Jannik Aßfalg	elekloader first
-sdk/effects/vibrato/tests/host_run.c	488	0.0246	0.7357	0.002	tests/core_a4mk2_cold_host.c	8ec016f36b01adc1d4c06262c53f21853f1bc845	2026-12-13 15:22	Iced-Cream	2026-12-11 11:43	Jannik Aßfalg	Modwerk first
-sdk/elemod/core/core-api.h	506	0.2194	0.7312	0.034	elekloader/sdk/include/digitone-mk1/core3.h	242b4a5a4444a916b7862133a1c384fafea5cc30	2026-10-07 17:36	irpina	2026-10-04 11:45	repeat98	Modwerk first
-sdk/elemod/core/event-bus.c	608	0.0230	0.7747	0.005	examples/std-midi-check-a4mk2/midi.c	4e82856684d0c031d068f9823097222d9175b09b	2026-11-12 17:45	Iced-Cream	2026-10-04 11:45	repeat98	Modwerk first
-sdk/elemod/core/event-bus.h	285	0.0491	0.6211	0.011	elekloader/sdk/include/std1.h	347774dfeec6dd1563f17781ab3522c8c75daac5	2026-11-12 15:59	Claude	2026-10-04 11:45	repeat98	Modwerk first
-sdk/elemod/core/settings-api.c	343	0.0875	0.6268	0.015	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74	2026-10-25 18:40	Simon Johansson	2026-10-04 13:50	repeat98	Modwerk first
-sdk/elemod/core/tests/event-bus-test.c	870	0.0414	0.6678	0.003	tests/core_dn1_selection.c	9362b1ef3e380489ec119d2945338130d04bc111	2026-10-25 23:23	Aurora Polnareff	2026-10-04 11:45	repeat98	Modwerk first
-sdk/elemod/core/tests/event-fixtures.s	166	0.3012	0.4277	0.252	mods/core-ot/bus.s	e95b92eb3454bd874cb75aa2a01c0a8affaf0928	2026-10-04 14:24	irpina	2026-10-04 13:50	repeat98	Modwerk first
-sdk/elemod/core/tests/settings-test.c	595	0.0992	0.6134	0.009	mods/core-a4mk2/moments.c	8b58ade326c6140bd57d44fffe77bd86eb3dc403	2026-11-16 10:42	Iced-Cream	2026-10-04 13:50	repeat98	Modwerk first
-sdk/elemod/core/ui-hooks.s	256	0.2617	0.5273	0.078	mods/machine-pages/pages.s	41312963a3e9e76f05bff9ba72d0ca81c2fddd0f	2026-10-06 19:49	irpina	2026-10-04 12:57	repeat98	Modwerk first
-sdk/firmware_builder/devices/__init__.py	820	0.5122	0.7817	0.342	elekloader/devices/__init__.py	75294c8b2e7b1aaa87066706a051afc53b5cf465	2026-09-25 22:17	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/devices/analog_rytm_mk2.py	173	0.9884	1.0000	0.852	elekloader/devices/analog_rytm_mk2.py	98d7aaadc0b346c416ae30dcd0d1d5aca57fb904	2026-10-11 20:20	ConnorWay32	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/devices/digitakt_mk1.py	204	0.9706	0.9706	0.845	elekloader/devices/digitakt_mk1.py	4f98f8bed4d39568481e9244b2c8d16ede01ec57	2026-09-25 22:17	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/devices/digitakt_mk2.py	179	0.9665	0.9665	0.821	elekloader/devices/digitakt_mk2.py	4bb77571431c7c7a14b92fba37e2416f96477a63	2026-10-04 11:15	Toon Stegen	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/devices/digitone_mk1.py	215	0.9581	1.0000	0.848	elekloader/devices/digitone_mk1.py	b3502d3060ae7a5e869b454b8c1d6cc0788027a3	2026-09-27 17:40	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/devices/model_cycles.py	189	0.9947	1.0000	0.871	elekloader/devices/model_cycles.py	93b1cf9b9a07a8485b27807b2c99d833d17f28b1	2026-10-11 19:02	drumkilla	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/devices/octatrack.py	305	0.9770	0.9770	0.939	elekloader/devices/octatrack.py	0135b2e3dfc393df36152c78865815b7badfaf62	2026-09-26 19:58	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/dsp.py	316	0.3101	0.9146	0.141	elekloader/dsp.py	632cd8d88ff7278834e5e9e867fc456247c63ae9	2026-10-06 11:48	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/elek.py	2431	0.7882	0.9679	0.602	elekloader/elek.py	a71e349ae751b3706055a04f25fc3e093280d446	2026-09-26 19:58	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/elemod.py	3345	0.6155	0.9516	0.364	elekloader/elemod.py	086d6d4f114c057653fb6025c96757a47b229771	2026-09-25 22:55	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/formats.py	850	0.6765	0.9306	0.528	elekloader/formats.py	4214c01b8866a23dfd6b19f5a4f361eff195b8e4	2026-09-26 19:58	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/link.py	6903	0.6849	0.9699	0.433	elekloader/link.py	ecac79e1a1aa0ccfa51bf0bc946682bb5b877f3c	2026-09-25 22:17	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/mkmod.py	233	0.5322	0.9957	0.261	elekloader/mkmod.py	c3f92a91f69c6720609157409252755487e7d605	2026-09-25 22:17	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/patch.py	1909	0.7936	0.9602	0.594	elekloader/patch.py	8275d360b73ef59c6887caa28689a1a8bd979ecf	2026-09-25 22:17	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/sdk/build.py	4576	0.7616	0.9360	0.550	elekloader/sdk/build.py	2a82d5d2116c1c7d9c4a12a0df139d1edc4e13cc	2026-09-25 22:55	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/sdk/elf.py	756	0.4339	0.9259	0.278	elekloader/sdk/elf.py	30b3210d07ae0c1405bb11eabc788e7fe3f0031b	2026-09-25 22:55	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/sdk/octabam.py	10033	0.6866	0.9502	0.411	elekloader/sdk/octabam.py	9ff62abf574edf1281cb86abc0c6b34365f89b42	2026-09-30 17:36	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/store.py	3528	0.6891	0.9371	0.434	elekloader/store.py	a69d077a43bcf4b7b970bfdcfbc292d5f5105442	2026-10-19 12:41	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_builder/syx.py	2438	0.6362	0.9434	0.426	elekloader/syx.py	8f8f2c223b088b771ba282ea6f5e873b9b73b854	2026-09-25 22:17	irpina	2026-11-28 00:33	repeat98	elekloader first
-sdk/firmware_codec/elz.py	435	0.3839	0.6046	0.160	elekloader/codec/elz.py	d713a4b9ddddbfbcaf246c0a6a87257aabcfc7f2	2026-09-25 22:17	irpina	2026-10-28 11:11	Jannik Aßfalg	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/dests.c	3744	1.0000	1.0000	1.000	mods/core-a4/dests.c	494dd60ba97cc4e2f7d1bd28972ec7d519f8ee6b	2026-11-05 13:32	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/dests.s	798	1.0000	1.0000	1.000	mods/core-a4mk2/dests.s	ac18a01c59ca8832a01043372128451a95cc9cbf	2026-11-10 14:41	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/lock.c	1212	1.0000	1.0000	1.000	mods/core-a4mk2/lock.c	2d871314bfe892bfcb5c4bc8550eaae6b2bf4759	2026-11-10 14:41	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/midi.c	1027	1.0000	1.0000	1.000	mods/core-a4/midi.c	1658e07428e9aabf297882bab64cd6d1dea82403	2026-11-05 14:20	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/midi.s	195	1.0000	1.0000	1.000	mods/core-a4mk2/midi.s	05e7c4247f5dbff384c577fda949d3afdd31d2ba	2026-11-10 14:41	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/pages.s	1327	1.0000	1.0000	1.000	mods/core-a4/pages.s	d1ef48ae8a808b19bf72bf789ee70594b38da9f8	2026-10-22 21:58	Iced-Cream	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/rows.c	8987	1.0000	1.0000	1.000	mods/core-a4mk2/rows.c	171a33f247dd7f77d2d6a28d9abde66686c598e5	2026-11-10 14:41	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/rows.s	1511	1.0000	1.0000	1.000	mods/core-a4/rows.s	eea97a5ba2cbd104477b1f092ba143e41f2f55d5	2026-11-05 13:03	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/store.c	5655	1.0000	1.0000	1.000	mods/core-a4/store.c	3c70dd6129987adc4c85c7aedf097abe1730495a	2026-10-21 15:23	Iced-Cream	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/store.s	355	1.0000	1.0000	1.000	mods/core-a4/store.s	e4541d3a85edefb84e00c31dd562a7507752e53a	2026-10-21 15:23	Iced-Cream	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core-a4/value.c	4830	1.0000	1.0000	1.000	mods/core-a4/value.c	24bd69a29162f66a54c501f1ce12b69d66b56ff3	2026-11-05 14:03	Claude	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core/core.s	454	1.0000	1.0000	1.000	mods/core/core.s	0545d28d488f7ee8b3fa8cbe39340e0a4aeb3114	2026-09-25 23:31	irpina	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/elekloader/core/settings.s	400	1.0000	1.0000	1.000	mods/core/settings.s	a857bf52020d68773f29f0293c503cd9ae908205	2026-10-04 12:59	Toon Stegen	2026-12-01 04:07	Dylan Thomas	elekloader first
-sdk/machines/analog-four-mkii/include/analog-four-mk2/pages.h	200	1.0000	1.0000	1.000	elekloader/sdk/include/analog-four-mk2/pages.h	8da07cbac7efc786d287c24915ea1d6a6357ff72	2026-10-22 21:58	Iced-Cream	2026-10-25 10:39	Iced-Cream	elekloader first
-sdk/machines/analog-four-mkii/include/analog-four-mk2/store.h	154	1.0000	1.0000	1.000	elekloader/sdk/include/analog-four-mk2/store.h	231513c1bda4f40a330cfc2c6eff17a5ae608797	2026-10-21 15:23	Iced-Cream	2026-10-25 10:39	Iced-Cream	elekloader first
-sdk/machines/analog-rytm-mkii/elekloader/base/clock.c	957	0.9969	0.9969	0.997	mods/sendbus-ar2/clock.c	a90aa5e2fb87cbf6d996b17d728e0bb9e806117a	2026-12-01 17:29	irpina	2026-10-30 22:37	stigmagit	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/diag.c	1104	0.0489	0.7083	0.005	mods/core-dn2/params.c	cda1e2c95d5db179676ed676813e1119af3e090e	2026-10-29 13:29	julian-kominiak	2026-11-25 12:06	Nathaniel Pawelczyk	elekloader first
-sdk/machines/analog-rytm-mkii/elekloader/base/fx-tables.h	1938	1.0000	1.0000	1.000	mods/sendbus-ar2/fx-tables.h	d586b736dad0705f330179b3468e51e60b237ae8	2026-12-01 17:29	irpina	2026-10-29 19:12	stigmagit	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/link-dev.s	320	0.2844	0.5437	0.029	mods/core-dt2/stdui.s	d825ea55e4eed9b2c3ee390d85dab63af4028ef2	2026-11-29 19:55	irpina	2026-11-25 12:06	Nathaniel Pawelczyk	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/locks.c	1167	0.1148	0.7121	0.020	mods/core-dn2/locks.c	61fd029177a35201471ac37310c4bb42a840ea2f	2026-10-29 17:13	julian-kominiak	2026-10-29 13:53	stigmagit	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/perf-cpu-mark.c	816	0.1164	0.6054	0.025	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-21 11:18	Nathaniel Pawelczyk	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/sections.c	306	1.0000	1.0000	1.000	mods/voices-ar2/sections.c	4010106402404a245780e5fb22668fdaf469668a	2026-12-01 17:29	irpina	2026-11-07 01:20	npp1993	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/sendbus.c	13596	0.8442	0.9339	0.784	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-10-29 19:12	stigmagit	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/sendbus.s	2020	1.0000	1.0000	1.000	mods/sendbus-ar2/sendbus.s	c51bc5bcccbfd6ba75b665816b5272c63532edf4	2026-12-01 17:29	irpina	2026-10-29 19:12	stigmagit	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/base/voice.c	4475	0.9486	0.9752	0.921	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79	2026-12-01 17:29	irpina	2026-11-13 10:00	npp1993	Modwerk first
-sdk/machines/analog-rytm-mkii/elekloader/core-ar2/pages.s	1315	0.3057	0.4624	0.046	mods/core-ar2/pages.s	4b626bce1aedb5c73f8b0b2cd22be5fc3e82e671	2026-10-21 17:58	Claude	2026-10-29 11:36	stigmagit	elekloader first
-sdk/machines/analog-rytm-mkii/elekloader/core-ar2/route.s	399	0.2982	0.5363	0.044	mods/core-ar2/pages.s	4d5fbf027cf947ca95ecac246ff8d3c37f07d87b	2026-10-21 17:58	Claude	2026-10-29 11:36	stigmagit	elekloader first
-sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.c	5710	0.2676	0.6459	0.081	mods/core-ar2/store.c	02693d3bdab40c2c5b45769873458a0640719485	2026-10-19 12:41	irpina	2026-10-29 11:36	stigmagit	elekloader first
-sdk/machines/analog-rytm-mkii/elekloader/core/core.s	562	0.3879	0.5267	0.069	mods/core-dn1/param_names.s	cf16d420fcbd194e06693bc6808aebbfdfa4ad1c	2026-10-25 23:23	Aurora Polnareff	2026-10-29 11:36	stigmagit	elekloader first
-sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/machines.h	175	1.0000	1.0000	1.000	elekloader/sdk/include/analog-rytm-mk2/machines.h	bc74daae91fbdd969bd3024b52b621669acd67e1	2026-10-22 17:19	Iced-Cream	2026-10-28 08:30	stigmagit	elekloader first
-sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/pages.h	202	1.0000	1.0000	1.000	elekloader/sdk/include/analog-rytm-mk2/pages.h	2dcec6d201815222a38d32f93a3e1351915eeb9f	2026-10-21 17:58	Claude	2026-10-28 08:30	stigmagit	elekloader first
-sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/store.h	156	0.9551	0.9872	0.876	elekloader/sdk/include/analog-rytm-mk2/store.h	3b74a6bf6c5d3e277388fca1d2fcc5a8b4294fc6	2026-10-19 12:41	irpina	2026-10-24 13:52	Jannik Aßfalg	elekloader first
-sdk/machines/analog-rytm-mkii/include/modwerk/dsp.h	678	1.0000	1.0000	1.000	elekloader/sdk/include/analog-rytm-mk2/modwerk/dsp.h	456e6f8946dc0f764b0b54d3098c92f114375b28	2026-12-01 17:29	irpina	2026-11-13 10:00	npp1993	Modwerk first
-sdk/machines/analog-rytm-mkii/include/modwerk/fx.h	420	1.0000	1.0000	1.000	elekloader/sdk/include/analog-rytm-mk2/modwerk/fx.h	ef446316d21c75b054f31829bbd5e5b526f83a44	2026-12-01 17:29	irpina	2026-10-29 19:12	stigmagit	Modwerk first
-sdk/machines/analog-rytm-mkii/include/modwerk/voice.h	200	0.9000	0.9650	0.778	elekloader/sdk/include/analog-rytm-mk2/modwerk/voice.h	d0f2406757f9bce16120b44cd71cc0cd9deda65f	2026-12-01 17:29	irpina	2026-11-13 10:00	npp1993	Modwerk first
-sdk/machines/digitakt-ii/elekloader/base/fx-kit-edit.h	259	0.1158	0.6293	0.032	mods/core-dt2/store.c	9f1e85cd6c09b0f53e4d824daefc5cb259309b5f	2026-10-29 14:53	toonst	2026-12-12 15:17	repeat98	elekloader first
-sdk/machines/digitakt-ii/elekloader/base/link-dev.s	320	0.2875	0.5437	0.055	mods/core-dt2/rows.s	2c1de2140648ccabbd5d68e1e1c81a1537e9188c	2026-10-29 14:53	toonst	2026-12-09 18:11	repeat98	elekloader first
-sdk/machines/digitakt-ii/elekloader/base/setstore.h	260	0.0500	0.6692	0.008	mods/drive-loader-a4mk2/fs.h	f38d4244e48ea50cbf6dbbc6a6142ff19321d0cc	2026-11-16 14:38	Iced-Cream	2026-12-09 19:45	repeat98	elekloader first
-sdk/machines/digitakt-ii/elekloader/base/settings-proxy.s	311	0.5627	0.6174	0.127	mods/fxkit-dn1/fxkit.c	c4080eb949c77eb3226628495db6bcf792d2ce27	2026-10-18 02:58	irpina	2026-12-09 19:14	repeat98	elekloader first
-sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	697	0.2353	0.6772	0.063	mods/core-dt2/rows.c	e2716b1ead3fb601934ee73db27cb1672dc5c48f	2026-10-29 14:53	toonst	2026-10-29 17:31	Claude	elekloader first
-sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	2652	0.1825	0.6373	0.056	mods/core-dt2/store.c	9f1e85cd6c09b0f53e4d824daefc5cb259309b5f	2026-10-29 14:53	toonst	2026-10-29 17:31	Claude	elekloader first
-sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	281	0.8470	0.8968	0.441	mods/core-dt2/store.s	286a92a2feaec76d9fbc804dadbcf86c5aad5a4a	2026-10-29 14:53	toonst	2026-10-29 17:31	Claude	elekloader first
-sdk/machines/digitakt-ii/elekloader/core/core.s	562	0.3879	0.5267	0.069	mods/core-dn1/param_names.s	cf16d420fcbd194e06693bc6808aebbfdfa4ad1c	2026-10-25 23:23	Aurora Polnareff	2026-10-29 17:31	Claude	elekloader first
-sdk/machines/digitakt-ii/elekloader/modwerk/machines-entry.s	995	0.5256	0.6915	0.067	mods/core-dn1/lanes.s	0450cca3ada3666acd98ccf0d48c7ff27655393c	2026-11-06 07:57	irpina	2026-11-18 18:58	claptom-music	elekloader first
-sdk/machines/digitakt-ii/elekloader/modwerk/mixer-entry.s	354	0.6723	0.8277	0.271	mods/core-dn1/events.s	bc25b19ec778a050c1b9527940d964c1d4832a2a	2026-11-03 23:22	Claude	2026-11-16 18:41	Claptom-music	elekloader first
-sdk/machines/digitakt-ii/elekloader/modwerk/seq-note-entry.s	430	0.7209	0.8395	0.274	mods/core-dn1/lanes.s	0450cca3ada3666acd98ccf0d48c7ff27655393c	2026-11-06 07:57	irpina	2026-11-08 15:50	Claptom-music	elekloader first
-sdk/machines/digitakt-ii/elekloader/modwerk/seq-phrase-entry.s	190	0.7421	0.8789	0.363	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-09 08:14	claptom-music	Modwerk first
-sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	165	0.9212	1.0000	0.584	elekloader/sdk/include/digitakt-mk2/core.h	061dcac25bea70642638cea85010eca47c61bc10	2026-11-05 17:18	Claude	2026-11-17 17:15	Claptom-music	elekloader first
-sdk/machines/digitakt-ii/include/mk2/core.h	224	0.6830	0.8348	0.408	elekloader/sdk/include/mk2/core.h	a9bdc600f785892460ee291974be9c24e44a354d	2026-10-29 14:53	toonst	2026-10-29 17:31	Claude	elekloader first
-sdk/machines/digitakt/base/base.h	405	0.0617	0.6198	0.005	elekloader/sdk/include/digitakt-mk1/core3.h	e02dda5a61ca158b35b0eaccd83fb8408ac89c1c	2026-10-06 19:49	irpina	2026-12-08 11:05	Jannik Aßfalg	elekloader first
-sdk/machines/digitakt/base/machines.s	853	0.3154	0.6471	0.097	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-12-08 11:05	Jannik Aßfalg	elekloader first
-sdk/machines/digitakt/base/pages.c	1551	0.0638	0.6325	0.006	mods/machines-dn2/machines.c	5239f8242e8cc90bef48ec75b6d6357a3e69b816	2026-10-25 18:40	Simon Johansson	2026-12-08 11:05	Jannik Aßfalg	elekloader first
-sdk/machines/digitakt/base/pages.s	968	0.4773	0.7707	0.108	mods/machine-pages/pages.s	41312963a3e9e76f05bff9ba72d0ca81c2fddd0f	2026-10-06 19:49	irpina	2026-12-08 11:05	Jannik Aßfalg	elekloader first
-sdk/machines/digitone/base/audio.c	559	0.0215	0.6852	0.002	mods/usb-audio-ot/usbaudio.c	1b5657e04d13c7a04f2d9d74bb0752d4e2b5ebe3	2026-10-23 09:14	irpina	2026-12-08 11:35	Jannik Aßfalg	elekloader first
-sdk/machines/digitone/base/menu.c	1101	0.0500	0.6585	0.004	mods/machines-dn1/pages.c	cd13a99eb04536c05b93e847136118137b740ba7	2026-10-26 10:36	Aurora Polnareff	2026-12-08 11:35	Jannik Aßfalg	elekloader first
-sdk/machines/digitone/base/projdata.c	941	0.0489	0.6419	0.013	mods/core-dn1/projlist.c	ae2fc7d9ff1dc0e63ad9c4f249cc1aff2e9658b4	2026-11-28 18:26	irpina	2026-12-08 11:35	Jannik Aßfalg	elekloader first
-sdk/machines/digitone/base/sites.s	982	0.6202	0.8248	0.208	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-12-08 11:35	Jannik Aßfalg	elekloader first
-sdk/machines/model-cycles/elekloader/base/diag.c	1333	0.0458	0.6189	0.007	elekloader/sdk/include/model-cycles/core.h	677a98a034c5814be353b417543475d770dc20aa	2026-10-25 11:49	durchgemacht	2026-11-24 12:22	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/base/fallback.c	1084	0.0720	0.6375	0.007	mods/core-dn2/locks.c	61fd029177a35201471ac37310c4bb42a840ea2f	2026-10-29 17:13	julian-kominiak	2026-12-01 10:07	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/base/fallback.s	349	0.8539	0.9140	0.402	mods/core-a4mk2/rows.s	2fde04d67470dc0a83764bdc55c693f6457ccf50	2026-11-10 14:41	Claude	2026-12-01 10:07	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/base/link.s	294	0.3707	0.5612	0.120	mods/core/system.s	bfe989ad70afc97519ca314e2ec26d4285b8808d	2026-11-04 14:26	root	2026-11-23 23:30	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/base/switches.s	558	0.5358	0.6756	0.190	mods/core-a4mk2/rows.s	2fde04d67470dc0a83764bdc55c693f6457ccf50	2026-11-10 14:41	Claude	2026-11-30 14:25	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/base/voice.c	2118	0.0647	0.6634	0.006	mods/core-ar2/lock.c	0893eb125a5ac7e5b5c1a3378b73e432b7108f33	2026-10-24 22:26	Claude	2026-12-01 15:23	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/core/core.s	562	0.3879	0.5267	0.069	mods/core-dn1/param_names.s	cf16d420fcbd194e06693bc6808aebbfdfa4ad1c	2026-10-25 23:23	Aurora Polnareff	2026-11-23 20:47	durchgemacht	elekloader first
-sdk/machines/model-cycles/elekloader/examples/frames.c	174	0.2069	0.7644	0.067	mods/smpl-machines/smpl.c	3c711e1c4d4c9530b55198ffe1e9af8500447eaa	2026-11-10 18:06	Iced-Cream	2026-11-24 15:52	durchgemacht	elekloader first
-sdk/machines/model-cycles/include/model-cycles/core.h	490	0.7449	0.8306	0.649	elekloader/sdk/include/model-cycles/core.h	677a98a034c5814be353b417543475d770dc20aa	2026-10-25 11:49	durchgemacht	2026-11-23 20:47	durchgemacht	elekloader first
-sdk/machines/octatrack/elekloader/core/bus.s	345	0.6928	0.8203	0.243	mods/core-ot/bus.s	223a1eb9887e4cc250c2e3da264a48f2e0ded44c	2026-10-04 14:24	irpina	2026-11-28 10:05	repeat98	elekloader first
-sdk/machines/octatrack/elekloader/core/core.s	214	0.4439	0.5374	0.148	mods/core-ot/core-ot.s	6f099d17d1e745eaf9e30fa87388c8a64513bac5	2026-09-30 17:36	irpina	2026-11-28 10:05	repeat98	elekloader first
-sdk/machines/octatrack/elekloader/examples/hello.c	194	0.5361	0.8814	0.317	examples/hello-marker-ot/hello.c	8807632fa82c9c1239160b3ae96f509b4b3e6c9c	2026-10-04 14:24	irpina	2026-10-10 12:49	repeat98	elekloader first
-sdk/machines/octatrack/elekloader/fxmap.s	272	0.6471	0.7574	0.146	mods/machine-pages/pages.s	41312963a3e9e76f05bff9ba72d0ca81c2fddd0f	2026-10-06 19:49	irpina	2026-10-11 01:45	repeat98	elekloader first
-sdk/machines/octatrack/elekloader/fxpage.s	700	0.2686	0.3586	0.086	mods/seq-events-dn1/seq.s	bad5363579bbc7523773438f45805b17bb7c82ca	2026-10-14 09:21	Per-Victor Persson	2026-10-11 10:11	repeat98	Modwerk first
-sdk/machines/octatrack/elekloader/journal_board.c	2268	0.0300	0.6539	0.002	mods/machines-dn2/machines.c	5239f8242e8cc90bef48ec75b6d6357a3e69b816	2026-10-25 18:40	Simon Johansson	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c	957	0.1411	0.6311	0.012	mods/core-dt2/store.c	9f1e85cd6c09b0f53e4d824daefc5cb259309b5f	2026-10-29 14:53	toonst	2026-11-26 05:32	Cursor Agent	elekloader first
-sdk/machines/octatrack/elekloader/machine_registry.s	1656	0.3726	0.4728	0.105	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/elekloader/midi_generators.s	399	0.4010	0.4561	0.157	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-10-21 19:10	repeat98	Modwerk first
-sdk/machines/octatrack/elekloader/runtime_events.s	8310	0.3992	0.4588	0.124	mods/core/events.s	e659bf6991be6308b321d40384734a3d04b977b9	2026-11-04 14:26	root	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/elekloader/settings.c	1908	0.0241	0.6578	0.002	tests/test_sdk_alpha_render.c	9b9c58c46618236182641d48b338607240a8e936	2026-11-05 14:26	Simon Johansson	2026-11-20 11:46	Jannik Aßfalg	elekloader first
-sdk/machines/octatrack/elekloader/volatile_service.c	4280	0.0444	0.6516	0.004	mods/core-dt2/store.c	9f1e85cd6c09b0f53e4d824daefc5cb259309b5f	2026-10-29 14:53	toonst	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/include/modwerk_sample_editor.h	345	0.1739	0.6174	0.048	elekloader/sdk/include/digitakt-mk1/core3.h	e02dda5a61ca158b35b0eaccd83fb8408ac89c1c	2026-10-06 19:49	irpina	2026-10-25 01:42	twwwy	elekloader first
-sdk/machines/octatrack/module-adapters/analog-bd-parts/part_roots_driver.c	412	0.0874	0.6408	0.007	mods/usb-audio-ot/usbaudio.c	1b5657e04d13c7a04f2d9d74bb0752d4e2b5ebe3	2026-10-23 09:14	irpina	2026-10-13 17:19	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/analog_bd_ui.c	1522	0.1005	0.6150	0.026	mods/core-dt2/store.c	9f1e85cd6c09b0f53e4d824daefc5cb259309b5f	2026-10-29 14:53	toonst	2026-10-13 15:12	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/analog_bd_write_lease_fixture.c	257	0.1284	0.6537	0.016	examples/save-check-ar2/check.c	05d7f7b7a9de2407d2d0d34476db187253334b7c	2026-11-04 21:06	Iced-Cream	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/module-adapters/controller-policy/controller_association.c	4004	0.0235	0.8464	0.003	mods/core-ar2/stepx.c	167f7b77e6a005b54d0993498fe547442a85d57f	2026-12-10 19:40	Iced-Cream	2026-10-13 14:43	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/controller-policy/controller_transport.c	2300	0.0135	0.8196	0.002	tests/fixtures/octatrack-dsp1/probe.c	fa322cdd567ec06ae6dbd3090a5eef3856b9968e	2026-11-13 18:16	irpina	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/module-adapters/machine_lifetime.c	1369	0.0373	0.6896	0.029	mods/core-ot/store.c	828282b07c43ff19710039fcb05f2b10c58cd41e	2026-10-23 13:48	irpina	2026-10-13 13:05	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/resident-runtime/stock_hook_driver.c	1655	0.0169	0.7517	0.003	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d	2026-10-24 19:08	irpina	2026-10-13 12:56	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/resident-runtime/stock_hooks.c	1779	0.0528	0.6880	0.015	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d	2026-10-24 19:08	irpina	2026-10-13 12:56	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/resident-runtime/test_stock_hook_driver.c	1192	0.0126	0.6334	0.003	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d	2026-10-24 19:08	irpina	2026-10-13 12:56	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/sample_editor_hooks.s	476	0.3403	0.4958	0.073	mods/core-dn1/names.s	baa3997e04094af51a7d46ddeae8719b1f4f5aa3	2026-11-03 10:09	Simon Johansson	2026-10-25 01:42	twwwy	Modwerk first
-sdk/machines/octatrack/module-adapters/sample_editor_service.c	3771	0.0382	0.7998	0.003	mods/core-ar2/slots.c	3c6c9505d4fc6cfba4171897b0c139d07f26ad7e	2026-12-09 17:50	Iced-Cream	2026-10-25 01:42	twwwy	Modwerk first
-sdk/machines/octatrack/module-adapters/sample_editor_snap.h	1207	0.0207	0.6984	0.003	mods/machines-dn2/sdk_alpha.c	5008ff46df5f430bd4c474f8dab7e4cc4d2f3727	2026-11-05 09:43	Simon Johansson	2026-11-02 21:11	twwwy	Modwerk first
-sdk/machines/octatrack/module-adapters/saved-set-export/saved_set_export.c	1001	0.0939	0.7493	0.022	mods/core-dt2/store.c	9f1e85cd6c09b0f53e4d824daefc5cb259309b5f	2026-10-29 14:53	toonst	2026-10-13 12:09	repeat98	Modwerk first
-sdk/machines/octatrack/module-adapters/saved-set-export/saved_set_session.c	610	0.0197	0.6754	0.002	mods/sdk-alpha/machine.c	77defa79678c9f7be5c46d075fa445b2717eaa52	2026-11-05 17:43	Simon Johansson	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/machines/octatrack/module-adapters/saved-set-export/test_saved_set_export.c	1916	0.0511	0.6456	0.023	mods/core-ot/store.c	828282b07c43ff19710039fcb05f2b10c58cd41e	2026-10-23 13:48	irpina	2026-10-13 12:09	repeat98	Modwerk first
-sdk/octabam/platform/dsp-dynload-transport/allocator.c	1612	0.0589	0.7320	0.009	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d	2026-10-24 19:08	irpina	2026-10-01 08:53	repeat98	Modwerk first
-sdk/octabam/platform/dsp-dynload-transport/buffers.c	1337	0.0740	0.7150	0.014	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d	2026-10-24 19:08	irpina	2026-10-01 08:53	repeat98	Modwerk first
-sdk/octabam/platform/dsp-dynload-transport/hooks.s	659	0.3217	0.4431	0.060	mods/sendbus-ar2/sendbus.s	c51bc5bcccbfd6ba75b665816b5272c63532edf4	2026-12-01 17:29	irpina	2026-10-01 08:53	repeat98	Modwerk first
-sdk/octabam/platform/dsp-dynload-transport/publication_hooks.s	746	0.6005	0.8525	0.189	mods/machine-pages/pages.s	0e1ef7290ad62713c3385f900dfe38fe216896c0	2026-10-06 19:49	irpina	2026-10-01 08:53	repeat98	Modwerk first
-sdk/octabam/tools/harness/blockdump.py	756	0.0198	0.6243	0.005	tests/test_sdk_alpha_render.py	0bb767a5eb218b61c0db523fe336fcd2aa2d0094	2026-11-05 14:26	Simon Johansson	2026-10-01 08:53	repeat98	Modwerk first
-sdk/octabam/tools/remix/stock_guard.py	914	0.0295	0.6269	0.004	elekloader/sharc.py	b5d7ae234631e75ffbda40437f68667cdc0eb6de	2026-10-24 16:52	Simon Johansson	2026-10-01 08:53	repeat98	Modwerk first
-sdk/octatrack/modules/analog-bassdrum/machine.s	1626	0.2755	0.3401	0.067	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651	2026-10-23 00:18	irpina	2026-11-12 10:37	Jannik Aßfalg	elekloader first
-sdk/octatrack/modules/arp-key-locks/unit.s	305	0.4000	0.5770	0.122	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/arr-rows/arr_rows.c	5231	0.0323	0.6343	0.001	mods/core-ot/store.c	828282b07c43ff19710039fcb05f2b10c58cd41e	2026-10-23 13:48	irpina	2026-11-29 16:29	Сидоркін Андрій Володимирович	elekloader first
-sdk/octatrack/modules/beat-slicer/grid_preview.c	552	0.0217	0.6486	0.002	mods/core-ar2/idle.c	d289d7528220abfcdcef95ca4909dfe7c18490ee	2026-11-19 18:48	Iced-Cream	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/euclid/hooks.s	187	0.2995	0.3262	0.131	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/midiverb/entry.s	308	0.3961	0.5292	0.138	mods/seq-events-dn1/seq.s	bad5363579bbc7523773438f45805b17bb7c82ca	2026-10-14 09:21	Per-Victor Persson	2026-11-25 21:16	repeat98	elekloader first
-sdk/octatrack/modules/pattern-mute/pattern_mute.c	3098	0.0323	0.6759	0.005	mods/core-ot/store.c	828282b07c43ff19710039fcb05f2b10c58cd41e	2026-10-23 13:48	irpina	2026-12-08 11:05	Jannik Aßfalg	elekloader first
-sdk/octatrack/modules/pattern-sample-locks/engine.c	1411	0.0687	0.7746	0.007	mods/machines-dn2/machines.c	5239f8242e8cc90bef48ec75b6d6357a3e69b816	2026-10-25 18:40	Simon Johansson	2026-11-12 10:37	Jannik Aßfalg	elekloader first
-sdk/octatrack/modules/pattern-sample-locks/font.c	2431	0.2608	0.4636	0.205	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91	2026-12-01 17:29	irpina	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/playmodes/hooks.s	1320	0.3758	0.5364	0.156	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/poly8/registration-hooks.s	1182	0.3257	0.4349	0.096	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651	2026-10-23 00:18	irpina	2026-11-12 10:37	Jannik Aßfalg	elekloader first
-sdk/octatrack/modules/poly8/shared-machine-hooks.s	1464	0.3087	0.4645	0.067	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/screen-off/screen_off.c	586	0.0205	0.6638	0.002	mods/core-ar2/idle.c	d289d7528220abfcdcef95ca4909dfe7c18490ee	2026-11-19 18:48	Iced-Cream	2026-11-19 14:21	jonathanwardle1992-beep	Modwerk first
-sdk/octatrack/modules/sidechain-compressor/ui_switch.s	793	0.2774	0.3897	0.116	mods/core-dn1/lanes.s	0450cca3ada3666acd98ccf0d48c7ff27655393c	2026-11-06 07:57	irpina	2026-11-12 10:37	Jannik Aßfalg	elekloader first
-sdk/octatrack/modules/songbook/songbook.c	24013	0.0209	0.6312	0.002	mods/core-ot/store.c	828282b07c43ff19710039fcb05f2b10c58cd41e	2026-10-23 13:48	irpina	2026-11-24 13:43	Сидоркін Андрій Володимирович	elekloader first
-sdk/octatrack/modules/track-solo/input.s	224	0.8304	0.9152	0.286	mods/core-a4mk2/ui.s	a5fe2e3e58cbc0cf0bc1c47cc5583dc835b43f41	2026-11-12 17:46	Claude	2026-11-12 10:37	Jannik Aßfalg	Modwerk first
-sdk/octatrack/modules/ungemach/test_ungemach.py	207	0.2077	0.6812	0.020	tests/test_sdk_alpha_render.py	0bb767a5eb218b61c0db523fe336fcd2aa2d0094	2026-11-05 14:26	Simon Johansson	2026-11-25 21:07	GnocchiBalboa	elekloader first
-sdk/octatrack/modules/vector/hooks.s	1320	0.3061	0.4189	0.077	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651	2026-10-23 00:18	irpina	2026-11-12 10:37	Jannik Aßfalg	elekloader first
-sdk/octatrack/modules/vector/persistence.c	311	0.4598	0.6495	0.203	mods/machines-ot/machines.c	12ce229215bd3db6e8d3876b2eba12c2986abe98	2026-10-23 00:18	irpina	2026-11-12 10:37	Jannik Aßfalg	elekloader first
-sdk/runtime/upload/sha256.c	1083	0.2650	0.5605	0.108	mods/drive-loader-a4mk2/sha256.c	6979ad486b4eecba4ef224fbf1cc5cc4c3c2c5cf	2026-11-16 14:38	Iced-Cream	2026-10-09 19:33	repeat98	Modwerk first
-sdk/runtime/upload/tests/host_test.c	5296	0.0079	0.6458	0.001	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74	2026-10-25 18:40	Simon Johansson	2026-10-09 19:33	repeat98	Modwerk first
-sdk/runtime/upload/upload.c	2701	0.0222	0.8678	0.004	mods/usb-audio-ot/usbaudio.c	1b5657e04d13c7a04f2d9d74bb0752d4e2b5ebe3	2026-10-23 09:14	irpina	2026-10-09 19:33	repeat98	Modwerk first
-sdk/runtime/upload/vendor.c	1448	0.0214	0.6775	0.003	mods/usb-audio-ot/usbaudio.c	1b5657e04d13c7a04f2d9d74bb0752d4e2b5ebe3	2026-10-23 09:14	irpina	2026-10-10 08:15	repeat98	Modwerk first
-sdk/runtime/upload/wire.c	1008	0.0992	0.6528	0.038	mods/core-dn1/projlist.c	ae2fc7d9ff1dc0e63ad9c4f249cc1aff2e9658b4	2026-11-28 18:26	irpina	2026-10-09 19:33	repeat98	Modwerk first
-sdk/tests/dt2_empty_menu_host.c	511	0.0235	0.6341	0.002	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74	2026-10-25 18:40	Simon Johansson	2026-12-12 14:16	repeat98	elekloader first
-sdk/tests/test_candidate_recipe_pins.py	151	0.1126	0.6159	0.043	tests/sdk_alpha_devices.py	3a0890569ffbe223bb02991d5a6ce071d31cd6e3	2026-11-03 10:09	Simon Johansson	2026-12-12 11:41	Jannik Aßfalg	elekloader first
-sdk/tests/test_controller_policy.py	516	0.4070	0.5465	0.150	tests/test_dn2_machines.py	ee46b33b87215f24edd5e0713b5aebefe84190db	2026-10-25 18:40	Simon Johansson	2026-10-13 14:43	repeat98	Modwerk first
-sdk/tests/test_controller_write_lease.py	185	0.3622	0.6324	0.086	tests/test_sdk_alpha_render.py	0f48ed2aa61f37aa2c3ab5a73f69ee765abb10d8	2026-11-05 14:26	Simon Johansson	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-sdk/tests/test_dsp_source_gates.py	760	0.0447	0.6316	0.009	tests/test_sdk_alpha.py	c91ae876ec089058197d8e2e2ea73cec989ac0ff	2026-10-30 12:41	Simon Johansson	2026-10-23 09:18	Jannik Aßfalg	Modwerk first
-sdk/tests/test_dt2_spiral.py	167	0.3713	0.7126	0.083	tests/test_sdk_alpha.py	f6ea791a70b3c4ed65c5612ca43a721422e3b956	2026-10-30 12:41	Simon Johansson	2026-12-12 18:02	repeat98	elekloader first
-sdk/tests/test_dt2_spiral_boot.py	170	0.3412	0.6235	0.075	tests/test_sdk_alpha.py	f6ea791a70b3c4ed65c5612ca43a721422e3b956	2026-10-30 12:41	Simon Johansson	2026-12-12 20:44	repeat98	elekloader first
-sdk/tests/test_dt2_spiral_lights.py	158	0.3924	0.6962	0.088	tests/test_sdk_alpha.py	f6ea791a70b3c4ed65c5612ca43a721422e3b956	2026-10-30 12:41	Simon Johansson	2026-12-12 19:18	repeat98	elekloader first
-sdk/tests/test_dt2_spiral_pacing.py	170	0.3412	0.6235	0.075	tests/test_sdk_alpha.py	f6ea791a70b3c4ed65c5612ca43a721422e3b956	2026-10-30 12:41	Simon Johansson	2026-12-12 20:44	repeat98	elekloader first
-sdk/tests/test_dt2_transfer.py	198	0.2929	0.7626	0.048	tests/test_sdk_alpha.py	f6ea791a70b3c4ed65c5612ca43a721422e3b956	2026-10-30 12:41	Simon Johansson	2026-12-12 16:28	repeat98	elekloader first
-sdk/tests/test_fract_grain_only.py	164	0.2622	0.4024	0.124	tests/test_sdk_alpha.py	f49ce5587093a105d2a58c43e55accfaa43afa63	2026-10-30 12:41	Simon Johansson	2026-11-04 12:20	ex1010	elekloader first
-sdk/tests/test_saved_set_export.py	229	0.3450	0.6900	0.087	tests/test_sdk_alpha.py	f49ce5587093a105d2a58c43e55accfaa43afa63	2026-10-30 12:41	Simon Johansson	2026-10-13 12:09	repeat98	Modwerk first
-sdk/tests/test_saved_set_session.py	230	0.3870	0.6913	0.087	tests/test_sdk_alpha.py	f49ce5587093a105d2a58c43e55accfaa43afa63	2026-10-30 12:41	Simon Johansson	2026-10-14 12:26	Jannik Aßfalg	Modwerk first
-src/community/page-traffic.ts	316	0.0411	0.6804	0.007	js/src/link.ts	b3a3656ed8cd4ef71d5f89c552448c530c48c7ae	2026-10-05 09:02	irpina	2026-10-08 21:45	repeat98	elekloader first
-src/engine/dsp-package.ts	843	0.0166	0.6667	0.004	js/src/drivestore.ts	fd5b985419c8096afa37dbfbc0351abe7c419e81	2026-11-10 20:22	elekloader	2026-10-01 08:53	repeat98	Modwerk first
-src/engine/elekloader/carried-devices.ts	390	0.1333	0.6974	0.079	js/src/devices.ts	dd41c8caf1ff0f44670f6c85fbb879c03a89a291	2026-10-05 09:02	irpina	2026-11-19 07:38	Lukas Schmolz	elekloader first
-src/engine/elektron/builder-bridge.ts	1835	0.8218	0.9771	0.618	js/src/bridge.ts	92f744eaf70141e9eba4e7612b33718f0b579279	2026-10-05 09:02	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-catalog.ts	1333	0.8942	0.9715	0.668	js/src/kit/catalog.ts	39b9880f1340bc1ca8b0df7c7505ac70550045a0	2026-10-05 13:00	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-client.ts	780	0.9577	0.9795	0.900	js/src/kit/client.ts	9be6b7bd3022d09c96fc0ac881fdecef88b0a572	2026-10-05 13:00	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-model.ts	3098	0.7046	0.9577	0.493	js/src/model.ts	a19b2d1affd534467ab91d7acecbcbacc9326e60	2026-10-05 09:02	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-protocol.ts	579	1.0000	1.0000	1.000	js/src/kit/protocol.ts	81befdd0cc57c40cd0851a5d13533c22423d63df	2026-10-05 13:00	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-service.ts	726	0.8939	0.9573	0.738	js/src/kit/serve.ts	a9b83c9e04aa502dfa0f009bfcb99dfc19224cb2	2026-10-05 13:00	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-steps.ts	801	0.7940	0.9101	0.596	js/src/kit/build.ts	5494b4d1b51a02f15f7f381277058287642e8273	2026-10-05 13:00	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/builder-worker.ts	395	0.9620	0.9620	0.961	js/src/kit/worker.ts	73ce7809ff3d501dc3218adf48fa1da1d5af6c38	2026-10-05 13:00	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/bytes.ts	1658	0.4439	0.8239	0.207	js/src/bytes.ts	dc3a659e1c296cbd103c2875d5efd419b077c23f	2026-10-05 09:02	irpina	2026-11-27 20:37	repeat98	elekloader first
-src/engine/elektron/codec/depack.ts	641	0.5694	0.7722	0.352	js/src/codec/elz.ts	25303ef25bb8f096136bd8ca5bd67284b66d4ed6	2026-10-05 09:02	irpina	2026-10-28 10:12	Jannik Aßfalg	elekloader first
-src/engine/elektron/codec/transport.ts	577	0.3033	0.6256	0.072	js/src/codec/transport.ts	525bffc2ec716e1a4f5edcd04ce263140500388d	2026-10-05 09:02	irpina	2026-10-28 10:12	Jannik Aßfalg	elekloader first
-src/engine/elektron/devices.ts	1830	0.8661	0.9295	0.689	js/src/devices.ts	dd41c8caf1ff0f44670f6c85fbb879c03a89a291	2026-10-05 09:02	irpina	2026-11-27 20:57	repeat98	elekloader first
-src/engine/elektron/dsp-payloads.ts	395	0.3899	0.9190	0.250	js/src/dsp.ts	2c241ec8c8b977f5ecc3e57a7f6d075ab6ed95bc	2026-10-06 11:48	irpina	2026-11-27 21:36	repeat98	elekloader first
-src/engine/elektron/ele2.ts	1580	0.0684	0.6759	0.020	js/src/devices.ts	1048057ed142980b5fc7cd578905b4edc6740b03	2026-10-05 09:02	irpina	2026-11-08 12:11	draadpiraat	elekloader first
-src/engine/elektron/ele3.ts	2751	0.0614	0.6114	0.005	js/src/devices.ts	1048057ed142980b5fc7cd578905b4edc6740b03	2026-10-05 09:02	irpina	2026-10-04 10:31	repeat98	Modwerk first
-src/engine/elektron/firmware-build.ts	1723	0.5067	0.8149	0.303	js/src/patch.ts	f7549c1e7cd6cd4019caf0f2b904ffd71e7a9979	2026-10-05 09:02	irpina	2026-11-27 22:17	repeat98	elekloader first
-src/engine/elektron/firmware-formats.ts	993	0.6425	0.8711	0.395	js/src/formats.ts	f80ea76a1363848956edd4b9c6366fe6205b02ee	2026-10-05 09:02	irpina	2026-11-27 21:36	repeat98	elekloader first
-src/engine/elektron/module-package.ts	4264	0.6867	0.9193	0.415	js/src/elemod.ts	0722df14e5a60ecc511a1ab8318b0927dbdbebc5	2026-10-05 09:02	irpina	2026-11-27 21:03	repeat98	elekloader first
-src/engine/elektron/octatrack-container.ts	2989	0.5323	0.9271	0.344	js/src/elek.ts	148019fff5ef01a2aa072852d299331106d8bbb0	2026-10-05 09:02	irpina	2026-11-27 21:31	repeat98	elekloader first
-src/engine/elektron/package-linker.ts	8721	0.6034	0.9540	0.386	js/src/link.ts	5825e93a094aab81a3c7928602f5f8911d1eb675	2026-10-05 09:02	irpina	2026-11-27 21:49	repeat98	elekloader first
-src/engine/elektron/py.ts	1635	0.4037	0.6006	0.212	js/src/py.ts	e913a52ca92c1a2c62ce644e5d585f6d34cd386c	2026-10-05 09:02	irpina	2026-11-27 20:40	repeat98	elekloader first
-src/engine/elektron/pyjson.ts	1420	0.2183	0.6070	0.088	js/src/pyjson.ts	4a9d5685d488a02d860589839791ab5d6dca150b	2026-10-05 09:02	irpina	2026-11-27 20:40	repeat98	elekloader first
-src/engine/elektron/store.ts	3785	0.5139	0.8626	0.269	js/src/store.ts	ce18b62a79432f4dd3e498b4b45b32eec3bf61d4	2026-10-19 12:41	irpina	2026-11-27 20:54	repeat98	elekloader first
-src/engine/elektron/sysex.ts	372	0.0860	0.8172	0.025	js/src/elek.ts	148019fff5ef01a2aa072852d299331106d8bbb0	2026-10-05 09:02	irpina	2026-10-04 10:31	repeat98	Modwerk first
-src/engine/elektron/syx-container.ts	2938	0.4462	0.8952	0.267	js/src/syx.ts	5a596076f5f3149abdb8d8b8c62a1e1b80459821	2026-10-05 09:02	irpina	2026-11-27 21:12	repeat98	elekloader first
-src/engine/elektron/zip.ts	867	0.7393	0.9389	0.620	js/src/zip.ts	278395e57b4b40afa48d20a6f78dc4f320e0bbd4	2026-10-05 09:02	irpina	2026-11-27 21:36	repeat98	elekloader first
-src/engine/stock-dsp.ts	970	0.0278	0.6866	0.003	js/src/drivestore.ts	fd5b985419c8096afa37dbfbc0351abe7c419e81	2026-11-10 20:22	elekloader	2026-10-01 08:53	repeat98	Modwerk first
+path	strong_match	tokens	el_raw	el_renamed	shared_as_written	elekloader_first_as_written	shared_runs	elekloader_first_runs	modwerk_first_runs	order	best_single_source	elekloader_path	elekloader_blob
+sdk/analog-four-mkii/modules/euclid-notes/src/apply_a4.c	yes	543	0.0239	0.7090	0.0239	0.0000	2	0	2	little shared as written	0.024	mods/machines-dn2/machines.c	0eb14adb9788e5ee69f8c4c6767345fc10817672
+sdk/analog-four-mkii/modules/euclid-notes/src/main.c	yes	1286	0.0505	0.6128	0.0505	0.0101	21	2	19	little shared as written	0.023	mods/core-a4mk2/extio.c	44cefd25f72569a2a0c872b5be91c2f58924a911
+sdk/analog-four-mkii/modules/euclid-notes/src/stock_a4.c	yes	1777	0.0855	0.6607	0.0855	0.0073	29	2	27	little shared as written	0.040	mods/drive-loader-ar2/page.c	016ea04a69eb1baf189a5da86a4dbd23ae2ed449
+sdk/analog-four-mkii/modules/euclid-notes/tests/native_ui.c	yes	466	0.1352	0.6309	0.1352	0.0279	19	2	17	Modwerk first	0.067	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74
+sdk/analog-rytm-mkii/modules/analog-bd/src/ab_dsp.c	yes	5365	0.0181	0.7139	0.0181	0.0022	15	1	14	little shared as written	0.006	elekloader/sdk/include/analog-rytm-mk2/modwerk/dsp.h	456e6f8946dc0f764b0b54d3098c92f114375b28
+sdk/analog-rytm-mkii/modules/analog-bd/src/ab_dsp.h	yes	229	0.0000	0.8297	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/analog-rytm-mkii/modules/analog-bd/src/machine.c	yes	490	0.2102	0.6388	0.2102	0.1469	26	17	9	mixed	0.145	examples/machine-ar2/machine.c	b112a502d99024d390728ff42231e501c4b1499f
+sdk/analog-rytm-mkii/modules/control-in-actions/src/main.c	yes	3839	0.0068	0.6168	0.0068	0.0036	4	3	1	little shared as written	0.004	examples/perform-direct/perform.c	5d199518b56e4dbc0e7c327dc752ad28aa458ade
+sdk/analog-rytm-mkii/modules/dice-lock/src/main.c	yes	7793	0.0980	0.6493	0.0980	0.0341	243	67	176	little shared as written	0.023	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/analog-rytm-mkii/modules/euclid-accents/src/euclid-accents.s	yes	1939	0.2991	0.5384	0.2991	0.1274	190	52	138	mixed	0.140	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/analog-rytm-mkii/modules/improved-amp/src/amp-write.s	yes	243	0.3704	0.3909	0.3704	0.1564	54	16	38	mixed	0.296	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/analog-rytm-mkii/modules/improved-comp/src/main.c	yes	646	0.2461	0.6796	0.2461	0.0294	90	8	82	Modwerk first	0.207	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/analog-rytm-mkii/modules/improved-machine-browser/src/main.c	yes	1257	0.0541	0.6985	0.0541	0.0223	24	6	18	little shared as written	0.024	mods/core-ar2/ext.c	4094864ac5b5676ecc3c65572c2a64d724550b5c
+sdk/analog-rytm-mkii/modules/light-taps/src/hooks.s	yes	153	0.5098	0.6928	0.5098	0.4183	29	14	15	mixed	0.346	mods/core-dt2/rows.s	05c7ee18d1cee51b08c52713fcbc36765c915e26
+sdk/analog-rytm-mkii/modules/light-taps/tests/test_tap_timing.py	yes	169	0.2781	0.5503	0.2781	0.2485	12	9	3	elekloader first	0.166	tests/test_voices_ar2_host.py	d88699cc2de07fca1ac5ee1b813b494d22112a1c
+sdk/analog-rytm-mkii/modules/live-rec-retrig-fix/src/live-rec-retrig-fix.s	yes	317	0.5174	0.7413	0.5174	0.3659	76	55	21	mixed	0.375	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/analog-rytm-mkii/modules/loop-sync/src/loop-sync.c	yes	5981	0.1090	0.6377	0.1090	0.0247	392	67	325	Modwerk first	0.088	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/analog-rytm-mkii/modules/midi-engine/src/midi-engine.c	yes	5105	0.0938	0.6345	0.0938	0.0360	186	74	112	little shared as written	0.027	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/analog-rytm-mkii/modules/midi-feedback/src/feedback.c	yes	850	0.0612	0.7224	0.0612	0.0612	8	8	0	little shared as written	0.031	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/analog-rytm-mkii/modules/midi-feedback/src/feedback.h	yes	201	0.0000	0.7662	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/analog-rytm-mkii/modules/midi-feedback/src/main.c	yes	1369	0.1227	0.7327	0.1227	0.0570	52	12	40	Modwerk first	0.045	mods/core-ar2/rows.c	0c66fa59551030a20ff6b9289092ed3066da2ace
+sdk/analog-rytm-mkii/modules/midi-mute/src/main.c	yes	1215	0.0881	0.7794	0.0881	0.0272	30	9	21	little shared as written	0.044	mods/core-ar2/seq.c	05adf6b6eb83f83bc6e260659bed48b06a12726b
+sdk/analog-rytm-mkii/modules/mono-synth/src/machine.c	yes	652	0.1365	0.6227	0.1365	0.1089	23	16	7	mixed	0.089	examples/machine-ar2/machine.c	b112a502d99024d390728ff42231e501c4b1499f
+sdk/analog-rytm-mkii/modules/mono-synth/src/ms_dsp.h	yes	181	0.0000	0.6409	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/analog-rytm-mkii/modules/quick-fill-trig-condition/src/main.c	yes	1645	0.0340	0.7678	0.0340	0.0079	12	2	10	little shared as written	0.019	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign/src/main.c	yes	10911	0.0675	0.6383	0.0675	0.0217	238	44	194	little shared as written	0.030	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/analog-rytm-mkii/modules/quick-velocity-aftertouch-assign/src/qperf.c	yes	17683	0.0541	0.6301	0.0541	0.0152	223	36	187	little shared as written	0.012	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/analog-rytm-mkii/modules/rave-stab/src/ra_dsp.h	yes	259	0.0000	0.6448	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/analog-rytm-mkii/modules/rave-stab/src/ra_gate.c	yes	349	0.0000	0.6390	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/analog-rytm-mkii/modules/sample-layer/src/tables.h	yes	1586	0.3398	0.3398	0.3398	0.3398	517	517	0	elekloader first	0.322	mods/digiswarm-dn1/tables.h	596e4d20391f7174e904048ddb3c54fa0b18e785
+sdk/analog-rytm-mkii/modules/sample-rate/src/audio.s	yes	381	0.3228	0.4226	0.3228	0.2782	57	39	18	mixed	0.247	mods/core-a4mk2/rows.s	07e49f175d0194ff83b41cadf4df25b6b9e634ce
+sdk/analog-rytm-mkii/modules/sample-rate/src/pipo.c	yes	1697	0.0513	0.7154	0.0513	0.0147	32	3	29	little shared as written	0.029	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/analog-rytm-mkii/modules/sample-rate/src/pipo.s	yes	1211	0.3757	0.5516	0.3757	0.1775	203	49	154	Modwerk first	0.232	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/analog-rytm-mkii/modules/sample-rate/src/snap.c	yes	1779	0.0585	0.6470	0.0585	0.0146	16	4	12	little shared as written	0.022	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/analog-rytm-mkii/modules/scene-mutes/src/scene-mutes.s	yes	1664	0.2608	0.5649	0.2608	0.0769	166	33	133	Modwerk first	0.115	mods/core-dn1/menu.s	2c2bf3b64301a21bf4ce25595cb91cddfcaf4a8a
+sdk/analog-rytm-mkii/modules/temp-save/src/main.c	yes	1443	0.0936	0.8157	0.0936	0.0083	47	1	46	little shared as written	0.064	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/analog-rytm-mkii/modules/wavefolder/src/wavefolder.c	yes	2658	0.2946	0.5241	0.2946	0.2487	684	639	45	elekloader first	0.244	examples/sound-check-a4/tone.c	11dd26416b9c15068162795e169120f182157649
+sdk/digitakt-ii/modules/track-names/src/track_names.c	yes	2962	0.0641	0.6546	0.0641	0.0344	51	35	16	little shared as written	0.018	elekloader/sdk/include/mk2/core.h	a9bdc600f785892460ee291974be9c24e44a354d
+sdk/digitakt-ii/scat-johnson/src/fx_scat_johnson.h	yes	203	0.0000	0.8424	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/digitakt/dependencies/machine-pages/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/dependencies/machine-pages/src/pages.c	yes	1616	0.9740	0.9827	0.9740	0.9623	1552	1497	55	elekloader first	0.974	mods/machine-pages/pages.c	63c1530aa2256c410030b04cd082b6f9564e6a48
+sdk/digitakt/dependencies/machine-pages/src/pages.s	yes	1320	0.9992	1.0000	0.9992	0.8136	1297	778	519	mixed	0.999	mods/machine-pages/pages.s	fcc3a773e9352325bf30448b4a9011bf78802bc4
+sdk/digitakt/modules/boomkick/src/boomkick.h	yes	194	0.0000	0.8763	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/digitakt/modules/boomkick/src/cm_ui.h	yes	295	0.6441	0.8746	0.6441	0.6441	157	157	0	elekloader first	0.644	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/cc-names/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/cc-names/src/release-153/ccnames.s	yes	150	0.6533	0.8333	0.6533	0.0867	32	2	30	Modwerk first	0.407	mods/core-ot/screen.s	495ad8df89eb481c1a25f1c7e0f525d4908f6e01
+sdk/digitakt/modules/cc-names/src/release-154/ccnames.s	yes	150	0.6533	0.8333	0.6533	0.0867	32	2	30	Modwerk first	0.407	mods/core-ot/screen.s	495ad8df89eb481c1a25f1c7e0f525d4908f6e01
+sdk/digitakt/modules/cc-recall/src/ccrecall.s	yes	890	0.2742	0.4730	0.2742	0.0697	101	9	92	Modwerk first	0.124	mods/smpl-machines/gate.s	3a95952bc1d88c03f8d36c0fa9c78b283c5c7e2a
+sdk/digitakt/modules/crossfader/src/xfade_glue.s	yes	303	0.4785	0.6502	0.4785	0.1254	67	5	62	Modwerk first	0.261	mods/core-dn1/param_names.s	79ade5c6201a80d10faa100fcd94b1dc21622b28
+sdk/digitakt/modules/digiperform/src/perf_glue.s	yes	283	0.4523	0.7314	0.4523	0.1413	40	7	33	Modwerk first	0.230	mods/smpl-machines/gate.s	862dde529603cd47d29e5e428692410b87e7f7ce
+sdk/digitakt/modules/digistring/src/cm_ui.h	yes	290	0.6552	0.8655	0.6552	0.6552	157	157	0	elekloader first	0.655	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/digistring/src/karplus.h	yes	260	0.0000	0.7077	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/digitakt/modules/euclidean/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/live-looper/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/midi-expression/src/audio.c	yes	1023	0.0499	0.6676	0.0499	0.0000	7	0	7	little shared as written	0.038	mods/machine-pages/pages.c	0699522bf179a4743e1542c688cc1a3b67245755
+sdk/digitakt/modules/midi-expression/src/expr.h	yes	416	0.0000	0.6274	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/digitakt/modules/midi-retrig/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/midi-retrig/src/release-153/retrig.s	yes	210	0.3952	0.5048	0.3952	0.1190	31	3	28	Modwerk first	0.314	mods/core/stdev.s	674e61b6e7b699a1e75afab0b4e334a90cd76841
+sdk/digitakt/modules/midi-retrig/src/release-154/retrig.s	yes	210	0.3952	0.5048	0.3952	0.1190	31	3	28	Modwerk first	0.314	mods/core/stdev.s	674e61b6e7b699a1e75afab0b4e334a90cd76841
+sdk/digitakt/modules/midi-velocity-lfo/src/selector.c	yes	310	0.2903	0.5387	0.2903	0.2194	24	13	11	mixed	0.129	mods/fxkit-dn1/fxkit.c	2c3971a90c30973e36d36cbe5faf23cb8382a25b
+sdk/digitakt/modules/note-accumulator/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/note-accumulator/src/release-153/accumulator.s	yes	296	0.5135	0.5777	0.5135	0.1453	64	10	54	Modwerk first	0.446	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/digitakt/modules/note-accumulator/src/release-154/accumulator.s	yes	296	0.5135	0.5777	0.5135	0.1453	64	10	54	Modwerk first	0.446	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/digitakt/modules/ram-machines/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/digitakt/modules/sample-tools/src/digitakt-mk1/core3.h	yes	559	1.0000	1.0000	1.0000	1.0000	548	548	0	elekloader first	1.000	elekloader/sdk/include/digitakt-mk1/core3.h	30dde5ded0b9c1bc16f2fa3951f2f32cdf1412a1
+sdk/drafts/analog-bassdrum-engine-copy/machine.s	yes	2000	0.2730	0.3430	0.2730	0.0190	193	5	188	Modwerk first	0.189	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651
+sdk/drafts/analog-bassdrum-flex-restore/machine.s	yes	1719	0.2955	0.3595	0.2955	0.0140	188	2	186	Modwerk first	0.213	mods/machines-ot/seams.s	5fdecfffa24a78d3f04a0303b982c60712e4e067
+sdk/drafts/beat-slicer/edit_candidate.c	yes	1437	0.0000	0.7884	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/edit_transaction.c	yes	2120	0.0132	0.8042	0.0132	0.0057	6	1	5	little shared as written	0.012	mods/drive-loader-ar2/dstore.c	0f5b96adfed1bc0ea580e6f36787c33fbe26e6b0
+sdk/drafts/beat-slicer/editor_menu.c	yes	1123	0.0223	0.6723	0.0223	0.0116	3	2	1	little shared as written	0.012	mods/drive-loader-ar2/dstore.c	03289775d720bebdc26a600ab021c216977a9192
+sdk/drafts/beat-slicer/engine_boundary.c	yes	311	0.0000	0.9582	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/flex_source.c	yes	606	0.0000	0.9274	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/marker_edit.c	yes	1040	0.0115	0.7567	0.0115	0.0115	1	1	0	little shared as written	0.012	mods/drive-loader-a4mk2/page.c	00d948ec0e1111c101b406c1cd0dd62ac240c3b9
+sdk/drafts/beat-slicer/menu_owner.c	yes	307	0.0423	0.8762	0.0423	0.0000	2	0	2	little shared as written	0.042	mods/machines-dn2/machines.c	0eb14adb9788e5ee69f8c4c6767345fc10817672
+sdk/drafts/beat-slicer/menu_owner_backend.c	yes	928	0.0636	0.7629	0.0636	0.0000	10	0	10	little shared as written	0.042	mods/machine-pages/sdk_alpha.c	436f37fc1d8e506e56cd7eade8a1a78b8f5ef743
+sdk/drafts/beat-slicer/menu_package.c	yes	753	0.0637	0.7251	0.0637	0.0186	37	3	34	little shared as written	0.064	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/drafts/beat-slicer/pcm_reader.c	yes	1202	0.0000	0.7795	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/planner.c	yes	1325	0.0400	0.6272	0.0400	0.0000	9	0	9	little shared as written	0.018	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/drafts/beat-slicer/planner_job.c	yes	1876	0.0245	0.7180	0.0245	0.0000	13	0	13	little shared as written	0.010	elekloader/sdk/include/elekloader/sdk_alpha_machine.h	052bd42f17f9649954bf37c0ccc4c54caa672fac
+sdk/drafts/beat-slicer/preview_async.c	yes	2042	0.0000	0.8320	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/preview_guard.c	yes	636	0.0786	0.9198	0.0786	0.0000	6	0	6	little shared as written	0.041	mods/machine-pages/sdk_alpha.c	436f37fc1d8e506e56cd7eade8a1a78b8f5ef743
+sdk/drafts/beat-slicer/preview_owner.c	yes	432	0.0648	0.7477	0.0648	0.0000	6	0	6	little shared as written	0.065	mods/machines-dn2/sdk_alpha.c	087087843ae59c9b44a4b2470382bbca21f03e5f
+sdk/drafts/beat-slicer/preview_session.c	yes	2130	0.0117	0.7887	0.0117	0.0000	3	0	3	little shared as written	0.006	mods/drive-loader-ar2/dstore.c	03289775d720bebdc26a600ab021c216977a9192
+sdk/drafts/beat-slicer/recorder_boundary.c	yes	576	0.0000	0.8837	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/resident_menu.c	yes	572	0.0000	0.7902	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/selection_context.c	yes	659	0.0000	0.8710	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/stock-ui/grid_preview.c	yes	552	0.0217	0.6486	0.0217	0.0000	1	0	1	little shared as written	0.022	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/drafts/beat-slicer/test_async_boot.c	yes	621	0.1385	0.6940	0.1385	0.0225	41	3	38	Modwerk first	0.114	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/drafts/beat-slicer/test_async_tick.c	yes	319	0.0000	0.7022	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/test_async_ui.c	yes	1959	0.0123	0.6468	0.0123	0.0000	2	0	2	little shared as written	0.012	mods/drive-loader-a4mk2/page.c	00d948ec0e1111c101b406c1cd0dd62ac240c3b9
+sdk/drafts/beat-slicer/test_engine_boot.c	yes	184	0.0000	0.8261	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/test_engine_service.c	yes	954	0.0409	0.7369	0.0409	0.0000	5	0	5	little shared as written	0.025	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/drafts/beat-slicer/test_grid_ui_boot.c	yes	1814	0.0132	0.6841	0.0132	0.0000	2	0	2	little shared as written	0.013	mods/drive-loader-a4mk2/page.c	00d948ec0e1111c101b406c1cd0dd62ac240c3b9
+sdk/drafts/beat-slicer/test_menu_owner_target.c	yes	943	0.0668	0.6045	0.0668	0.0000	8	0	8	little shared as written	0.027	mods/core-ar2/stepx.c	167f7b77e6a005b54d0993498fe547442a85d57f
+sdk/drafts/beat-slicer/test_recorder_service.c	yes	955	0.0670	0.6408	0.0670	0.0000	9	0	9	little shared as written	0.027	mods/smpl-machines/smpl.c	0cdf06e79d832b1089fc58a69c47146d22489329
+sdk/drafts/beat-slicer/test_resident_menu_boot.c	yes	1214	0.0527	0.6079	0.0527	0.0000	26	0	26	little shared as written	0.035	mods/core-ar2/lock.c	00a3fd534513759cdaa4d3239ef27301613816c2
+sdk/drafts/beat-slicer/test_resident_ui.c	yes	2369	0.0177	0.6319	0.0177	0.0000	4	0	4	little shared as written	0.010	mods/drive-loader-a4mk2/page.c	00d948ec0e1111c101b406c1cd0dd62ac240c3b9
+sdk/drafts/beat-slicer/test_selection_context.c	yes	1517	0.0402	0.6144	0.0402	0.0000	17	0	17	little shared as written	0.032	mods/usb-audio-ot/usbaudio.c	0f3d996e3e06d69ca29502e8487a6a929f5380a3
+sdk/drafts/beat-slicer/test_selection_ui.c	yes	2316	0.0181	0.6287	0.0181	0.0000	4	0	4	little shared as written	0.010	mods/drive-loader-a4mk2/page.c	00d948ec0e1111c101b406c1cd0dd62ac240c3b9
+sdk/drafts/beat-slicer/usb_probe.c	yes	1018	0.4194	0.5923	0.4194	0.0236	373	2	371	Modwerk first	0.399	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/drafts/beat-slicer/worker_boundary.c	yes	261	0.0000	0.9080	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/drafts/beat-slicer/zero-cross/grid_preview.c	yes	552	0.0217	0.6486	0.0217	0.0000	1	0	1	little shared as written	0.022	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/drafts/fract-machine/start.c	yes	183	0.1475	0.6120	0.1475	0.0000	5	0	5	Modwerk first	0.082	mods/machine-pages/sdk_alpha.c	5db03d810e62ed1427efaef8f4ed359c7f0f1936
+sdk/drafts/fract-machine/support/sizes.h	yes	441	0.4082	0.4399	0.4082	0.3968	124	108	16	elekloader first	0.340	mods/digihabit-dn1/tables.h	44afb84bdb5a954a16cc9719040e782ed9dba538
+sdk/drafts/midi-cc-slots/profile.h	yes	168	0.0000	0.6071	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/effects/mackity/tests/host_driver.c	yes	442	0.0747	0.6538	0.0747	0.0000	11	0	11	little shared as written	0.072	tests/core_ar2_ext_host.c	08b115fb50d53694a3145a1dc8efc2e73ecf2580
+sdk/effects/resonator/tests/sim_vectors.c	yes	387	0.0310	0.6150	0.0310	0.0000	1	0	1	little shared as written	0.031	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/effects/vibrato/src/fx_vibrato.h	yes	204	0.0000	0.7157	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/effects/vibrato/tests/host_run.c	yes	488	0.0246	0.7357	0.0246	0.0000	1	0	1	little shared as written	0.025	tests/test_sdk_alpha_render.c	0634de2da273c9436388a1ec97227c3c11848fff
+sdk/elemod/core/core-api.h	yes	506	0.2194	0.7312	0.2194	0.0316	34	5	29	Modwerk first	0.099	elekloader/sdk/include/digitone-mk1/core3.h	011e3a808253a519bd132e4e76f0a8412e17268a
+sdk/elemod/core/event-bus.c	yes	608	0.0230	0.7747	0.0230	0.0230	3	3	0	little shared as written	0.023	mods/digichroma-dn1/ui.c	03fe8931f54951b673001dc96d71ca4e346802fd
+sdk/elemod/core/event-bus.h	yes	285	0.0491	0.6211	0.0491	0.0491	3	3	0	little shared as written	0.049	elekloader/sdk/include/std1.h	00a81a6445d4cd6541bb1a10995e5a055dd2e919
+sdk/elemod/core/settings-api.c	yes	343	0.0875	0.6268	0.0875	0.0000	8	0	8	little shared as written	0.047	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74
+sdk/elemod/core/tests/event-bus-test.c	yes	870	0.0414	0.6678	0.0414	0.0000	3	0	3	little shared as written	0.041	tests/core_dn1_selection.c	9080dfec408f130f553eeaae48d54b07a3c05481
+sdk/elemod/core/tests/event-fixtures.s	yes	166	0.3012	0.4277	0.3012	0.0000	39	0	39	Modwerk first	0.301	mods/core-ot/bus.s	09e8c7ec4ce59ecb4aab6ff3eac8c158eceed0f8
+sdk/elemod/core/tests/settings-test.c	yes	595	0.0992	0.6134	0.0992	0.0639	9	5	4	little shared as written	0.064	mods/digichroma-dn1/ui.c	03fe8931f54951b673001dc96d71ca4e346802fd
+sdk/elemod/core/ui-hooks.s	yes	256	0.2617	0.5273	0.2617	0.0859	23	11	12	mixed	0.203	mods/machine-pages/pages.s	0e1ef7290ad62713c3385f900dfe38fe216896c0
+sdk/firmware_builder/__init__.py	no	4	0.0000	0.0000	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/firmware_builder/codec/__init__.py	no	1	0.0000	0.0000	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/firmware_builder/codec/aplib.py	no	44	0.3409	0.4091	0.3409	0.2955	4	2	2	mixed	0.341	js/tools/isa_parity.py	8e206d15af239b31af4dac4e6158af13e4ba7c33
+sdk/firmware_builder/codec/elz.py	no	44	0.3409	0.4091	0.3409	0.2955	4	2	2	mixed	0.341	js/tools/isa_parity.py	8e206d15af239b31af4dac4e6158af13e4ba7c33
+sdk/firmware_builder/codec/transport.py	no	44	0.3409	0.4091	0.3409	0.2955	4	2	2	mixed	0.341	js/tools/isa_parity.py	8e206d15af239b31af4dac4e6158af13e4ba7c33
+sdk/firmware_builder/devices/__init__.py	yes	820	0.5122	0.7817	0.5122	0.5122	277	277	0	elekloader first	0.512	elekloader/devices/__init__.py	16bf9280deaefbdf3e5eb9fdbb6849394bdb18d9
+sdk/firmware_builder/devices/analog_four_mk2.py	no	143	1.0000	1.0000	1.0000	1.0000	132	132	0	elekloader first	1.000	elekloader/devices/analog_four_mk2.py	089ce0cdf4d433b916e7415b0c230a575bad7a29
+sdk/firmware_builder/devices/analog_rytm_mk2.py	yes	173	0.9884	1.0000	0.9884	0.9884	149	149	0	elekloader first	0.988	elekloader/devices/analog_rytm_mk2.py	244f654fc55555c4771a8d377c5c3fe117dfd6fc
+sdk/firmware_builder/devices/digitakt_mk1.py	yes	204	0.9706	0.9706	0.9706	0.9706	176	176	0	elekloader first	0.961	elekloader/devices/digitakt_mk1.py	31032143994b295ee2ecee94db6fcb0a59cd1311
+sdk/firmware_builder/devices/digitakt_mk2.py	yes	179	0.9665	0.9665	0.9665	0.9665	150	150	0	elekloader first	0.955	elekloader/devices/digitakt_mk2.py	0809445840d6c5c6b8683f0b2dfa78ef8c6e350b
+sdk/firmware_builder/devices/digitone_mk1.py	yes	215	0.9581	1.0000	0.9581	0.9581	184	184	0	elekloader first	0.958	elekloader/devices/digitone_mk1.py	213eba2b6e2f904d7840d017e7983c7b481accd0
+sdk/firmware_builder/devices/model_cycles.py	yes	189	0.9947	1.0000	0.9947	0.9947	155	155	0	elekloader first	0.995	elekloader/devices/model_cycles.py	049db43eeeeac4e97c6f68e1bad2cbc2cbc3872c
+sdk/firmware_builder/devices/model_samples.py	no	135	0.7556	1.0000	0.7556	0.7556	80	80	0	elekloader first	0.756	elekloader/devices/model_samples.py	48abb13ecc38cdf01b3b20b6e6e412e7b3e01323
+sdk/firmware_builder/devices/octatrack.py	yes	305	0.9770	0.9770	0.9770	0.9770	276	276	0	elekloader first	0.977	elekloader/devices/octatrack.py	0135b2e3dfc393df36152c78865815b7badfaf62
+sdk/firmware_builder/dsp.py	yes	316	0.3101	0.9146	0.3101	0.2975	43	39	4	elekloader first	0.310	elekloader/dsp.py	632cd8d88ff7278834e5e9e867fc456247c63ae9
+sdk/firmware_builder/elek.py	yes	2431	0.7882	0.9679	0.7882	0.7882	1459	1459	0	elekloader first	0.788	elekloader/elek.py	a71e349ae751b3706055a04f25fc3e093280d446
+sdk/firmware_builder/elemod.py	yes	3345	0.6155	0.9516	0.6155	0.6155	1224	1224	0	elekloader first	0.606	elekloader/elemod.py	086d6d4f114c057653fb6025c96757a47b229771
+sdk/firmware_builder/formats.py	yes	850	0.6765	0.9306	0.6765	0.6765	443	443	0	elekloader first	0.676	elekloader/formats.py	115221f4d0f0a526faedd39ef3c63747650fcb84
+sdk/firmware_builder/isa/__init__.py	no	1	0.0000	0.0000	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/firmware_builder/isa/coldfire.py	no	44	0.3409	0.4091	0.3409	0.2955	4	2	2	mixed	0.341	js/tools/isa_parity.py	8e206d15af239b31af4dac4e6158af13e4ba7c33
+sdk/firmware_builder/link.py	yes	6903	0.6849	0.9699	0.6849	0.6848	3005	3004	1	elekloader first	0.678	elekloader/link.py	64ec6fcdacc704df58bf33daf6be71642b6a3041
+sdk/firmware_builder/mkmod.py	yes	233	0.5322	0.9957	0.5322	0.5322	58	58	0	elekloader first	0.532	elekloader/mkmod.py	66dcca5998c10c60ee199004f7f38f49f60d23c8
+sdk/firmware_builder/patch.py	yes	1909	0.7936	0.9602	0.7936	0.7936	1129	1129	0	elekloader first	0.792	elekloader/patch.py	8275d360b73ef59c6887caa28689a1a8bd979ecf
+sdk/firmware_builder/sdk/__init__.py	no	1	0.0000	0.0000	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/firmware_builder/sdk/build.py	yes	4576	0.7616	0.9360	0.7616	0.7566	2525	2511	14	elekloader first	0.752	elekloader/sdk/build.py	2a82d5d2116c1c7d9c4a12a0df139d1edc4e13cc
+sdk/firmware_builder/sdk/elf.py	yes	756	0.4339	0.9259	0.4339	0.4339	207	207	0	elekloader first	0.434	elekloader/sdk/elf.py	23f1c35fd534319bbdcd97a2814accb3f66c5bf0
+sdk/firmware_builder/sdk/octabam.py	yes	10033	0.6866	0.9502	0.6866	0.6866	4199	4199	0	elekloader first	0.679	elekloader/sdk/octabam.py	9ff62abf574edf1281cb86abc0c6b34365f89b42
+sdk/firmware_builder/store.py	yes	3528	0.6891	0.9371	0.6891	0.6851	1542	1539	3	elekloader first	0.679	elekloader/store.py	a69d077a43bcf4b7b970bfdcfbc292d5f5105442
+sdk/firmware_builder/syx.py	yes	2438	0.6362	0.9434	0.6362	0.6362	1034	1034	0	elekloader first	0.636	elekloader/syx.py	8f8f2c223b088b771ba282ea6f5e873b9b73b854
+sdk/firmware_codec/__init__.py	no	629	0.0254	0.4690	0.0254	0.0000	5	0	5	little shared as written	0.025	examples/sharc-sine/rebuild.py	32f84ea06d51d4824ca738a99c756fab648a537f
+sdk/firmware_codec/aplib.py	no	792	0.0328	0.3813	0.0328	0.0328	4	4	0	little shared as written	0.033	elekloader/codec/aplib.py	3c64dee356500de97ea8106f1557484b80a78012
+sdk/firmware_codec/coldfire.py	no	3093	0.1536	0.4539	0.1536	0.1532	180	179	1	elekloader first	0.149	elekloader/isa/coldfire.py	62387e61824e5ad80b96ed75a2f0ad71512e379e
+sdk/firmware_codec/elz.py	yes	435	0.3839	0.6046	0.3839	0.3839	68	68	0	elekloader first	0.384	elekloader/codec/elz.py	7f5d50c4d1b84706962dfdd973c55d6dcbb3ff2c
+sdk/firmware_codec/transport.py	no	533	0.1276	0.5084	0.1276	0.1276	24	24	0	elekloader first	0.128	elekloader/codec/transport.py	5aec7cad4dd3dc2683d25915c937012c4fb3eda4
+sdk/machines/analog-four-mkii/elekloader/core-a4/dests.c	yes	3744	1.0000	1.0000	1.0000	1.0000	3733	3684	49	elekloader first	1.000	mods/core-a4/dests.c	494dd60ba97cc4e2f7d1bd28972ec7d519f8ee6b
+sdk/machines/analog-four-mkii/elekloader/core-a4/dests.s	yes	798	1.0000	1.0000	1.0000	0.9749	787	682	105	elekloader first	1.000	mods/core-a4/dests.s	833d78fbfb6a01abf9432e929964ac162d52ec82
+sdk/machines/analog-four-mkii/elekloader/core-a4/lock.c	yes	1212	1.0000	1.0000	1.0000	0.9959	1201	1183	18	elekloader first	1.000	mods/core-a4mk2/lock.c	2d871314bfe892bfcb5c4bc8550eaae6b2bf4759
+sdk/machines/analog-four-mkii/elekloader/core-a4/midi.c	yes	1027	1.0000	1.0000	1.0000	1.0000	1016	1008	8	elekloader first	1.000	mods/core-a4/midi.c	1658e07428e9aabf297882bab64cd6d1dea82403
+sdk/machines/analog-four-mkii/elekloader/core-a4/midi.s	yes	195	1.0000	1.0000	1.0000	0.7128	184	95	89	mixed	1.000	mods/core-a4mk2/midi.s	05e7c4247f5dbff384c577fda949d3afdd31d2ba
+sdk/machines/analog-four-mkii/elekloader/core-a4/pages.s	yes	1327	1.0000	1.0000	1.0000	0.9849	1316	1214	102	elekloader first	1.000	mods/core-a4mk2/pages.s	40ef6f4bc2cf862e4d3a756b573d5c4e2188a2e3
+sdk/machines/analog-four-mkii/elekloader/core-a4/rows.c	yes	8987	1.0000	1.0000	1.0000	1.0000	8976	8878	98	elekloader first	1.000	mods/core-a4mk2/rows.c	171a33f247dd7f77d2d6a28d9abde66686c598e5
+sdk/machines/analog-four-mkii/elekloader/core-a4/rows.s	yes	1511	1.0000	1.0000	1.0000	0.9848	1500	1249	251	elekloader first	1.000	mods/core-a4mk2/rows.s	07e49f175d0194ff83b41cadf4df25b6b9e634ce
+sdk/machines/analog-four-mkii/elekloader/core-a4/store.c	yes	5655	1.0000	1.0000	1.0000	0.9956	5644	5569	75	elekloader first	1.000	mods/core-a4/store.c	3c70dd6129987adc4c85c7aedf097abe1730495a
+sdk/machines/analog-four-mkii/elekloader/core-a4/store.s	yes	355	1.0000	1.0000	1.0000	1.0000	344	261	83	elekloader first	1.000	mods/core-a4mk2/store.s	2226bb274a0cec6c5ef7390160b837d5d373c0e5
+sdk/machines/analog-four-mkii/elekloader/core-a4/value.c	yes	4830	1.0000	1.0000	1.0000	1.0000	4819	4768	51	elekloader first	1.000	mods/core-a4/value.c	24bd69a29162f66a54c501f1ce12b69d66b56ff3
+sdk/machines/analog-four-mkii/elekloader/core-ar2/finish.s	no	52	1.0000	1.0000	1.0000	1.0000	41	41	0	elekloader first	1.000	mods/core-a4mk2/finish.s	07cacc5cd44e6dbdb4130061c518178fa193a20c
+sdk/machines/analog-four-mkii/elekloader/core-ar2/load.s	no	122	1.0000	1.0000	1.0000	1.0000	111	111	0	elekloader first	1.000	mods/core-a4mk2/load.s	ac37412b6b7cdeb06ecc9e23fefb53d9fff8da5a
+sdk/machines/analog-four-mkii/elekloader/core/core.s	yes	454	1.0000	1.0000	1.0000	1.0000	443	443	0	elekloader first	1.000	mods/core/core.s	0545d28d488f7ee8b3fa8cbe39340e0a4aeb3114
+sdk/machines/analog-four-mkii/elekloader/core/render.s	no	126	1.0000	1.0000	1.0000	1.0000	115	115	0	elekloader first	1.000	mods/core/render.s	6c922a708ca991a532a949840e284d2609f1c9ea
+sdk/machines/analog-four-mkii/elekloader/core/settings.s	yes	400	1.0000	1.0000	1.0000	1.0000	389	389	0	elekloader first	1.000	mods/core/settings.s	97f01e71dc5c3f8e265cbccb437451ed0455facb
+sdk/machines/analog-four-mkii/include/analog-four-mk2/pages.h	yes	200	1.0000	1.0000	1.0000	1.0000	189	189	0	elekloader first	1.000	elekloader/sdk/include/analog-four-mk2/pages.h	2ad22f8fc0084e3e85e55cc10c263ec3c3ae9eec
+sdk/machines/analog-four-mkii/include/analog-four-mk2/store.h	yes	154	1.0000	1.0000	1.0000	1.0000	143	143	0	elekloader first	1.000	elekloader/sdk/include/analog-four-mk2/store.h	231513c1bda4f40a330cfc2c6eff17a5ae608797
+sdk/machines/analog-rytm-mkii/elekloader/base/clock.c	yes	957	0.9969	0.9969	0.9969	0.0460	943	13	930	Modwerk first	0.997	mods/sendbus-ar2/clock.c	a90aa5e2fb87cbf6d996b17d728e0bb9e806117a
+sdk/machines/analog-rytm-mkii/elekloader/base/diag.c	yes	1104	0.0489	0.7083	0.0489	0.0245	13	5	8	little shared as written	0.024	mods/core-dn2/params.c	0b99f7360f6b4f5a20835df32fd10c9445ad0e92
+sdk/machines/analog-rytm-mkii/elekloader/base/fx-tables.h	yes	1938	1.0000	1.0000	1.0000	0.4479	1927	654	1273	mixed	1.000	mods/sendbus-ar2/fx-tables.h	d586b736dad0705f330179b3468e51e60b237ae8
+sdk/machines/analog-rytm-mkii/elekloader/base/link-dev.s	yes	320	0.2844	0.5437	0.2844	0.2219	24	14	10	mixed	0.131	mods/core-dt2/stdui.s	d825ea55e4eed9b2c3ee390d85dab63af4028ef2
+sdk/machines/analog-rytm-mkii/elekloader/base/load.c	yes	153	0.0000	0.6209	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/analog-rytm-mkii/elekloader/base/locks.c	yes	1167	0.1148	0.7121	0.1148	0.0000	35	0	35	Modwerk first	0.067	mods/core-dn2/locks.c	61fd029177a35201471ac37310c4bb42a840ea2f
+sdk/machines/analog-rytm-mkii/elekloader/base/perf-cpu-mark.c	yes	816	0.1164	0.6054	0.1164	0.0380	29	8	21	mixed	0.078	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/machines/analog-rytm-mkii/elekloader/base/sections.c	yes	306	1.0000	1.0000	1.0000	0.0000	295	0	295	Modwerk first	1.000	mods/voices-ar2/sections.c	4010106402404a245780e5fb22668fdaf469668a
+sdk/machines/analog-rytm-mkii/elekloader/base/sendbus.c	yes	13596	0.8442	0.9339	0.8442	0.0536	10707	212	10495	Modwerk first	0.832	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/machines/analog-rytm-mkii/elekloader/base/sendbus.s	yes	2020	1.0000	1.0000	1.0000	0.0208	2009	9	2000	Modwerk first	1.000	mods/sendbus-ar2/sendbus.s	c51bc5bcccbfd6ba75b665816b5272c63532edf4
+sdk/machines/analog-rytm-mkii/elekloader/base/voice.c	yes	4475	0.9486	0.9752	0.9486	0.0458	4113	72	4041	Modwerk first	0.948	mods/voices-ar2/voice.c	e838e5ad4351cbac8c87010b3891ebf0292b5e79
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/finish.s	no	67	0.7761	0.7761	0.7761	0.7761	41	41	0	elekloader first	0.776	mods/core-a4mk2/finish.s	07cacc5cd44e6dbdb4130061c518178fa193a20c
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/load.s	no	123	0.0000	0.4797	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/machines.c	no	465	0.0387	0.5011	0.0387	0.0387	7	7	0	little shared as written	0.039	mods/core-ar2/machines.c	0d926e9b809c846fda4f7909e8b9fc52ddf20149
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/pages.s	yes	1315	0.3057	0.4624	0.3057	0.2312	156	83	73	mixed	0.129	mods/core-ar2/pages.s	4b626bce1aedb5c73f8b0b2cd22be5fc3e82e671
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/route.s	yes	399	0.2982	0.5363	0.2982	0.2030	36	15	21	mixed	0.130	mods/core-ar2/route.s	4e85dd8db2abef4a9545561e00adb5e7ae826765
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.c	yes	5710	0.2676	0.6459	0.2676	0.2412	518	444	74	elekloader first	0.223	mods/core-ar2/store.c	0189cf077b8d8d7a38101589942edb65445c21b1
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.s	no	233	0.0515	0.1159	0.0515	0.0515	1	1	0	little shared as written	0.052	mods/core-ar2/store.s	296fa402c39133191d81b35a2ac7f978cae4a1bd
+sdk/machines/analog-rytm-mkii/elekloader/core/core.s	yes	562	0.3879	0.5267	0.3879	0.3185	83	36	47	mixed	0.174	mods/core/core.s	0545d28d488f7ee8b3fa8cbe39340e0a4aeb3114
+sdk/machines/analog-rytm-mkii/elekloader/core/render.s	no	127	0.6142	0.6142	0.6142	0.6142	45	45	0	elekloader first	0.614	mods/core/render.s	6c922a708ca991a532a949840e284d2609f1c9ea
+sdk/machines/analog-rytm-mkii/elekloader/core/settings.s	no	363	0.2479	0.2507	0.2479	0.2479	36	31	5	elekloader first	0.190	mods/core/settings.s	02c4c7d3da68c1341cd39cf2fdb90c7af2052593
+sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/load.h	no	18	1.0000	1.0000	1.0000	1.0000	7	7	0	elekloader first	1.000	elekloader/sdk/include/analog-rytm-mk2/load.h	12c28c93d9873a393ab3cbb43f46bcc40eec946c
+sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/machines.h	yes	175	1.0000	1.0000	1.0000	1.0000	164	164	0	elekloader first	1.000	elekloader/sdk/include/analog-rytm-mk2/machines.h	bc74daae91fbdd969bd3024b52b621669acd67e1
+sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/pages.h	yes	202	1.0000	1.0000	1.0000	1.0000	191	191	0	elekloader first	1.000	elekloader/sdk/include/analog-rytm-mk2/pages.h	23042a3e5c73dfce2f4795f037b3b0b6ac8e09f0
+sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/store.h	yes	156	0.9551	0.9872	0.9551	0.9551	127	127	0	elekloader first	0.955	elekloader/sdk/include/analog-rytm-mk2/store.h	01e2e2d390004989cbe02cb4242411b748d87891
+sdk/machines/analog-rytm-mkii/include/modwerk/dsp.h	yes	678	1.0000	1.0000	1.0000	0.0944	667	21	646	Modwerk first	1.000	elekloader/sdk/include/analog-rytm-mk2/modwerk/dsp.h	456e6f8946dc0f764b0b54d3098c92f114375b28
+sdk/machines/analog-rytm-mkii/include/modwerk/fx.h	yes	420	1.0000	1.0000	1.0000	0.0000	409	0	409	Modwerk first	1.000	elekloader/sdk/include/analog-rytm-mk2/modwerk/fx.h	ef446316d21c75b054f31829bbd5e5b526f83a44
+sdk/machines/analog-rytm-mkii/include/modwerk/voice.h	yes	200	0.9000	0.9650	0.9000	0.0700	147	3	144	Modwerk first	0.900	elekloader/sdk/include/analog-rytm-mk2/modwerk/voice.h	d0f2406757f9bce16120b44cd71cc0cd9deda65f
+sdk/machines/digitakt-ii/elekloader/base/fx-kit-edit.h	yes	259	0.1158	0.6293	0.1158	0.1158	8	8	0	elekloader first	0.116	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/machines/digitakt-ii/elekloader/base/link-dev.s	yes	320	0.2875	0.5437	0.2875	0.2281	36	26	10	mixed	0.131	mods/core-dt2/stdui.s	d825ea55e4eed9b2c3ee390d85dab63af4028ef2
+sdk/machines/digitakt-ii/elekloader/base/load.c	yes	301	0.0000	0.6412	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/digitakt-ii/elekloader/base/setstore.h	yes	260	0.0500	0.6692	0.0500	0.0500	2	2	0	little shared as written	0.050	mods/drive-loader-ar2/fs.h	12786d2fafb5f14a5d2012ba3f9d66066a09dc77
+sdk/machines/digitakt-ii/elekloader/base/settings-proxy.s	yes	311	0.5627	0.6174	0.5627	0.2347	108	18	90	Modwerk first	0.235	mods/core-dn1/param_names.s	79ade5c6201a80d10faa100fcd94b1dc21622b28
+sdk/machines/digitakt-ii/elekloader/core-dt2/frame.s	no	102	0.1667	0.1667	0.1667	0.1176	6	1	5	Modwerk first	0.167	mods/core-mc/events.s	c259828be47218cfed4146b0ee6c81809c47dd83
+sdk/machines/digitakt-ii/elekloader/core-dt2/fw.s	no	35	1.0000	1.0000	1.0000	1.0000	24	24	0	elekloader first	1.000	mods/core-dt2/fw.s	082a31e03a5a5d2a9d122effda82050921a78007
+sdk/machines/digitakt-ii/elekloader/core-dt2/leds.s	no	97	0.6289	0.7423	0.6289	0.5979	26	18	8	mixed	0.402	mods/core/master.s	4b5ca48a6a7352ad762eae59162894473bfcfee4
+sdk/machines/digitakt-ii/elekloader/core-dt2/personalize.s	no	68	0.5441	0.5441	0.5441	0.5000	15	12	3	elekloader first	0.324	mods/core-dt2/personalize.s	02dff23eaa9deeee14f846d3b8b9d75cadbdde44
+sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	yes	697	0.2353	0.6772	0.2353	0.2138	48	44	4	elekloader first	0.204	mods/core-dt2/rows.c	3945d1e6d181c1252e5004d5f86dd2097505775d
+sdk/machines/digitakt-ii/elekloader/core-dt2/rows.s	no	92	0.4457	0.7065	0.4457	0.4348	13	12	1	elekloader first	0.413	mods/core-dt2/rows.s	05c7ee18d1cee51b08c52713fcbc36765c915e26
+sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	yes	2652	0.1825	0.6373	0.1825	0.1124	166	78	88	mixed	0.151	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	yes	281	0.8470	0.8968	0.8470	0.7900	140	91	49	mixed	0.776	mods/core-dt2/store.s	286a92a2feaec76d9fbc804dadbcf86c5aad5a4a
+sdk/machines/digitakt-ii/elekloader/core/core.s	yes	562	0.3879	0.5267	0.3879	0.3185	83	36	47	mixed	0.174	mods/core/core.s	0545d28d488f7ee8b3fa8cbe39340e0a4aeb3114
+sdk/machines/digitakt-ii/elekloader/core/fast.s	no	122	0.1393	0.1393	0.1393	0.1230	6	4	2	mixed	0.139	mods/core-dn1/projdata.s	08af8134cf66a23a4302f43304bc9a6bfec9e593
+sdk/machines/digitakt-ii/elekloader/core/settings.s	no	363	0.2479	0.2507	0.2479	0.2479	36	31	5	elekloader first	0.190	mods/core/settings.s	02c4c7d3da68c1341cd39cf2fdb90c7af2052593
+sdk/machines/digitakt-ii/elekloader/modwerk/machines-entry.s	yes	995	0.5256	0.6915	0.5256	0.3317	159	55	104	mixed	0.264	mods/core-ar2/idle.s	6a51c8130c779db95db567e09dbbbce0e7f92ba7
+sdk/machines/digitakt-ii/elekloader/modwerk/mixer-entry.s	yes	354	0.6723	0.8277	0.6723	0.3983	139	62	77	mixed	0.449	mods/core-dn1/events.s	1cc1f2f658a23dc1caa4ec361b418dfb3195dfed
+sdk/machines/digitakt-ii/elekloader/modwerk/seq-note-entry.s	yes	430	0.7209	0.8395	0.7209	0.1674	155	17	138	Modwerk first	0.595	mods/core-ot/seq.s	1133d504ec3db347e492693af663afc79839b4bb
+sdk/machines/digitakt-ii/elekloader/modwerk/seq-phrase-entry.s	yes	190	0.7421	0.8789	0.7421	0.2211	76	19	57	Modwerk first	0.579	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	yes	165	0.9212	1.0000	0.9212	0.9212	91	85	6	elekloader first	0.921	elekloader/sdk/include/digitakt-mk2/core.h	061dcac25bea70642638cea85010eca47c61bc10
+sdk/machines/digitakt-ii/include/mk2/core.h	yes	224	0.6830	0.8348	0.6830	0.6786	88	82	6	elekloader first	0.679	elekloader/sdk/include/mk2/core.h	a9bdc600f785892460ee291974be9c24e44a354d
+sdk/machines/digitakt/base/base.h	yes	405	0.0617	0.6198	0.0617	0.0617	3	3	0	little shared as written	0.032	elekloader/sdk/include/digitakt-mk1/core3.h	032aba2c5e17a6d6c77d0c8fd172b8937770e000
+sdk/machines/digitakt/base/machines.c	no	550	0.0545	0.5927	0.0545	0.0255	8	3	5	little shared as written	0.027	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74
+sdk/machines/digitakt/base/machines.s	yes	853	0.3154	0.6471	0.3154	0.2380	125	59	66	mixed	0.199	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/machines/digitakt/base/pages.c	yes	1551	0.0638	0.6325	0.0638	0.0251	22	6	16	little shared as written	0.027	mods/machines-dn2/machines.c	0eb14adb9788e5ee69f8c4c6767345fc10817672
+sdk/machines/digitakt/base/pages.s	yes	968	0.4773	0.7707	0.4773	0.3636	172	99	73	mixed	0.293	mods/machine-pages/pages.s	399db30b333242c8a7500a5319aa9f791bde61c4
+sdk/machines/digitakt/base/resumes.s	no	49	0.0000	0.2653	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/digitone/base/audio.c	yes	559	0.0215	0.6852	0.0215	0.0215	1	1	0	little shared as written	0.021	mods/usb-audio-ot/usbaudio.c	133571b17a8136e0420dcb19ba1cf013ac2f1b64
+sdk/machines/digitone/base/base.h	no	476	0.1387	0.4328	0.1387	0.0924	33	22	11	mixed	0.134	mods/digichroma-dn1/ui.c	03fe8931f54951b673001dc96d71ca4e346802fd
+sdk/machines/digitone/base/menu.c	yes	1101	0.0500	0.6585	0.0500	0.0372	11	8	3	little shared as written	0.014	mods/machines-dn1/pages.c	cd13a99eb04536c05b93e847136118137b740ba7
+sdk/machines/digitone/base/pages.c	no	613	0.0196	0.5269	0.0196	0.0196	1	1	0	little shared as written	0.020	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/machines/digitone/base/params.c	no	306	0.0000	0.5817	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/digitone/base/projdata.c	yes	941	0.0489	0.6419	0.0489	0.0276	13	4	9	little shared as written	0.036	mods/core-dn1/projlist.c	ae2fc7d9ff1dc0e63ad9c4f249cc1aff2e9658b4
+sdk/machines/digitone/base/sites.s	yes	982	0.6202	0.8248	0.6202	0.3931	330	90	240	mixed	0.408	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/machines/model-cycles/elekloader/base/diag.c	yes	1333	0.0458	0.6189	0.0458	0.0443	17	15	2	little shared as written	0.020	mods/core-dn2/params.c	0b99f7360f6b4f5a20835df32fd10c9445ad0e92
+sdk/machines/model-cycles/elekloader/base/diag.h	yes	350	0.0000	0.6229	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/model-cycles/elekloader/base/fallback.c	yes	1084	0.0720	0.6375	0.0720	0.0351	12	5	7	little shared as written	0.046	tests/core_a4mk2_stepkeep_host.c	887aa2626c18c119c8212b29763182157bc54c4e
+sdk/machines/model-cycles/elekloader/base/fallback.s	yes	349	0.8539	0.9140	0.8539	0.6676	166	105	61	mixed	0.736	mods/core-a4mk2/rows.s	07e49f175d0194ff83b41cadf4df25b6b9e634ce
+sdk/machines/model-cycles/elekloader/base/link.s	yes	294	0.3707	0.5612	0.3707	0.2721	46	18	28	mixed	0.228	mods/core/system.s	01c978be81a80bc5c07e6b6ccf010cbce7ffc23f
+sdk/machines/model-cycles/elekloader/base/switches.s	yes	558	0.5358	0.6756	0.5358	0.4552	140	111	29	elekloader first	0.423	mods/core-a4mk2/rows.s	07e49f175d0194ff83b41cadf4df25b6b9e634ce
+sdk/machines/model-cycles/elekloader/base/voice.c	yes	2118	0.0647	0.6634	0.0647	0.0359	37	20	17	little shared as written	0.025	mods/core-ar2/machines.c	2bca5b74db5fbd715cd2dfcc315888ae793a5eef
+sdk/machines/model-cycles/elekloader/core-mc/boot.s	no	52	1.0000	1.0000	1.0000	1.0000	41	41	0	elekloader first	1.000	mods/core-mc/boot.s	94b4b4b452cd123faa2d7dd994ef23ce3acaca4c
+sdk/machines/model-cycles/elekloader/core-mc/fw.s	no	115	0.0000	0.1565	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/model-cycles/elekloader/core/core.s	yes	562	0.3879	0.5267	0.3879	0.3185	83	36	47	mixed	0.174	mods/core/core.s	0545d28d488f7ee8b3fa8cbe39340e0a4aeb3114
+sdk/machines/model-cycles/elekloader/examples/frames.c	yes	174	0.2069	0.7644	0.2069	0.0000	12	0	12	Modwerk first	0.190	mods/smpl-machines/smpl.c	0cdf06e79d832b1089fc58a69c47146d22489329
+sdk/machines/model-cycles/include/model-cycles/core.h	yes	490	0.7449	0.8306	0.7449	0.7449	311	311	0	elekloader first	0.745	elekloader/sdk/include/model-cycles/core.h	29554acbfb9aa593d1a167152d775a7865219b33
+sdk/machines/model-cycles/include/model-cycles/core.inc	no	40	1.0000	1.0000	1.0000	1.0000	29	29	0	elekloader first	1.000	elekloader/sdk/include/model-cycles/core.inc	f83b413d905f4ccd9b894df3055e551fc3a91c3f
+sdk/machines/octatrack/elekloader/core/bus.s	yes	345	0.6928	0.8203	0.6928	0.6841	125	98	27	elekloader first	0.626	mods/core-ot/bus.s	223a1eb9887e4cc250c2e3da264a48f2e0ded44c
+sdk/machines/octatrack/elekloader/core/core.s	yes	214	0.4439	0.5374	0.4439	0.3084	51	33	18	mixed	0.276	mods/core-dn2/params.s	ff394bfbef99b94d4e3975ff156fb14ec594914f
+sdk/machines/octatrack/elekloader/core/drawgate.s	no	32	0.0000	0.0000	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/elekloader/crash.c	yes	298	0.0000	0.6711	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/elekloader/examples/hello.c	yes	194	0.5361	0.8814	0.5361	0.4691	60	58	2	elekloader first	0.469	examples/hello-marker-ot/hello.c	8807632fa82c9c1239160b3ae96f509b4b3e6c9c
+sdk/machines/octatrack/elekloader/fxids.h	yes	416	0.0000	0.6587	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/elekloader/fxmap.s	yes	272	0.6471	0.7574	0.6471	0.0882	73	2	71	Modwerk first	0.338	mods/core/stdev.s	674e61b6e7b699a1e75afab0b4e334a90cd76841
+sdk/machines/octatrack/elekloader/fxpage.s	yes	700	0.2686	0.3586	0.2686	0.0900	83	14	69	Modwerk first	0.209	mods/seq-events-dn1/seq.s	bad5363579bbc7523773438f45805b17bb7c82ca
+sdk/machines/octatrack/elekloader/journal_board.c	yes	2268	0.0300	0.6539	0.0300	0.0000	9	0	9	little shared as written	0.021	mods/usb-audio-ot/usbaudio.c	0f3d996e3e06d69ca29502e8487a6a929f5380a3
+sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c	yes	957	0.1411	0.6311	0.1411	0.0345	25	11	14	mixed	0.069	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/machines/octatrack/elekloader/machine_registry.s	yes	1656	0.3726	0.4728	0.3726	0.1027	269	32	237	Modwerk first	0.265	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/machines/octatrack/elekloader/midi_generators.s	yes	399	0.4010	0.4561	0.4010	0.1353	83	11	72	Modwerk first	0.318	mods/machines-dn2/hooks.s	0210b7e1b8022c2e5adcde8cfec198de00cf46be
+sdk/machines/octatrack/elekloader/runtime_events.s	yes	8310	0.3992	0.4588	0.3992	0.3241	1334	752	582	mixed	0.339	mods/core-ot/voice.s	6775424565a2fcd4f9c5b06e2367364dce8ce15f
+sdk/machines/octatrack/elekloader/selftest.h	yes	213	0.0000	0.6620	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/elekloader/settings.c	yes	1908	0.0241	0.6578	0.0241	0.0000	8	0	8	little shared as written	0.007	tests/test_sdk_alpha_render.c	0634de2da273c9436388a1ec97227c3c11848fff
+sdk/machines/octatrack/elekloader/test_usb_attach.c	yes	1355	0.0000	0.6244	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/elekloader/volatile_service.c	yes	4280	0.0444	0.6516	0.0444	0.0000	40	0	40	little shared as written	0.013	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/machines/octatrack/include/modwerk_sample_editor.h	yes	345	0.1739	0.6174	0.1739	0.1739	16	16	0	elekloader first	0.174	elekloader/sdk/include/digitakt-mk1/core3.h	032aba2c5e17a6d6c77d0c8fd172b8937770e000
+sdk/machines/octatrack/module-adapters/analog-bd-parts/part_roots_driver.c	yes	412	0.0874	0.6408	0.0874	0.0000	3	0	3	little shared as written	0.087	mods/usb-audio-ot/usbaudio.c	0f3d996e3e06d69ca29502e8487a6a929f5380a3
+sdk/machines/octatrack/module-adapters/analog_bd_ui.c	yes	1522	0.1005	0.6150	0.1005	0.0381	85	8	77	Modwerk first	0.046	mods/core-ar2/ext.c	18a786864f754ff5d016eda7be832071d989cee3
+sdk/machines/octatrack/module-adapters/analog_bd_write_lease_fixture.c	yes	257	0.1284	0.6537	0.1284	0.0000	6	0	6	Modwerk first	0.101	examples/save-check-ar2/check.c	05d7f7b7a9de2407d2d0d34476db187253334b7c
+sdk/machines/octatrack/module-adapters/controller-policy/controller_association.c	yes	4004	0.0235	0.8464	0.0235	0.0000	25	0	25	little shared as written	0.009	mods/core-ar2/stepx.c	167f7b77e6a005b54d0993498fe547442a85d57f
+sdk/machines/octatrack/module-adapters/controller-policy/controller_transport.c	yes	2300	0.0135	0.8196	0.0135	0.0000	9	0	9	little shared as written	0.007	tests/fixtures/octatrack-dsp1/probe.c	fa322cdd567ec06ae6dbd3090a5eef3856b9968e
+sdk/machines/octatrack/module-adapters/machine_lifetime.c	yes	1369	0.0373	0.6896	0.0373	0.0102	40	3	37	little shared as written	0.037	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/machines/octatrack/module-adapters/resident-runtime/stock_hook_driver.c	yes	1655	0.0169	0.7517	0.0169	0.0000	6	0	6	little shared as written	0.010	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d
+sdk/machines/octatrack/module-adapters/resident-runtime/stock_hook_resources.h	yes	195	0.0000	0.6923	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/module-adapters/resident-runtime/stock_hooks.c	yes	1779	0.0528	0.6880	0.0528	0.0000	28	0	28	little shared as written	0.046	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d
+sdk/machines/octatrack/module-adapters/resident-runtime/stock_hooks.h	yes	291	0.0000	0.6426	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/module-adapters/resident-runtime/test_stock_hook_driver.c	yes	1192	0.0126	0.6334	0.0126	0.0000	4	0	4	little shared as written	0.013	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d
+sdk/machines/octatrack/module-adapters/resident-runtime/test_stock_hooks.c	yes	985	0.0000	0.7756	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/machines/octatrack/module-adapters/sample_editor_hooks.s	yes	476	0.3403	0.4958	0.3403	0.0000	41	0	41	Modwerk first	0.279	mods/core-ot/bus.s	09e8c7ec4ce59ecb4aab6ff3eac8c158eceed0f8
+sdk/machines/octatrack/module-adapters/sample_editor_service.c	yes	3771	0.0382	0.7998	0.0382	0.0000	36	0	36	little shared as written	0.010	mods/machine-pages/sdk_alpha.c	436f37fc1d8e506e56cd7eade8a1a78b8f5ef743
+sdk/machines/octatrack/module-adapters/sample_editor_snap.h	yes	1207	0.0207	0.6984	0.0207	0.0000	3	0	3	little shared as written	0.021	mods/machines-dn2/sdk_alpha.c	087087843ae59c9b44a4b2470382bbca21f03e5f
+sdk/machines/octatrack/module-adapters/saved-set-export/saved_set_export.c	yes	1001	0.0939	0.7493	0.0939	0.0000	28	0	28	little shared as written	0.066	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/machines/octatrack/module-adapters/saved-set-export/saved_set_session.c	yes	610	0.0197	0.6754	0.0197	0.0000	1	0	1	little shared as written	0.020	mods/sdk-alpha/machine.c	0131c4c2e21cf2fadf25c951c9fea6fba41cbac9
+sdk/machines/octatrack/module-adapters/saved-set-export/test_saved_set_export.c	yes	1916	0.0511	0.6456	0.0511	0.0073	50	3	47	little shared as written	0.034	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/octabam/platform/dsp-dynload-transport/allocator.c	yes	1612	0.0589	0.7320	0.0589	0.0000	18	0	18	little shared as written	0.029	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d
+sdk/octabam/platform/dsp-dynload-transport/buffers.c	yes	1337	0.0740	0.7150	0.0740	0.0000	23	0	23	little shared as written	0.046	mods/usb-audio-in-ot/usbin.c	f0791f7c55c6265f42b8971c8b9685700c38205d
+sdk/octabam/platform/dsp-dynload-transport/hooks.s	yes	659	0.3217	0.4431	0.3217	0.0182	91	1	90	Modwerk first	0.143	mods/sendbus-ar2/sendbus.s	c51bc5bcccbfd6ba75b665816b5272c63532edf4
+sdk/octabam/platform/dsp-dynload-transport/publication_hooks.s	yes	746	0.6005	0.8525	0.6005	0.0617	186	13	173	Modwerk first	0.458	mods/machine-pages/pages.s	0e1ef7290ad62713c3385f900dfe38fe216896c0
+sdk/octabam/platform/dsp-dynload-transport/selection.h	yes	185	0.0000	0.6757	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/octabam/tools/harness/blockdump.py	yes	756	0.0198	0.6243	0.0198	0.0000	4	0	4	little shared as written	0.020	tests/test_sdk_alpha_render.py	00928ce765202b7e3fcf3560b3228457d33523e4
+sdk/octabam/tools/remix/stock_guard.py	yes	914	0.0295	0.6269	0.0295	0.0131	5	1	4	little shared as written	0.016	elekloader/sharc.py	7b83bb2c7bd39dfde442b9039a9375256dfa5d9b
+sdk/octatrack/modules/analog-bassdrum/machine.s	yes	1626	0.2755	0.3401	0.2755	0.0148	161	2	159	Modwerk first	0.188	mods/machines-ot/seams.s	5fdecfffa24a78d3f04a0303b982c60712e4e067
+sdk/octatrack/modules/arp-key-locks/unit.s	yes	305	0.4000	0.5770	0.4000	0.2328	64	24	40	mixed	0.266	mods/core-ot/seq.s	060ba86f065b89fcb511ba322a4fe4d95703ec93
+sdk/octatrack/modules/arr-rows/arr_rows.c	yes	5231	0.0323	0.6343	0.0323	0.0141	26	8	18	little shared as written	0.007	mods/usb-audio-ot/usbaudio.c	0f3d996e3e06d69ca29502e8487a6a929f5380a3
+sdk/octatrack/modules/beat-slicer/grid_preview.c	yes	552	0.0217	0.6486	0.0217	0.0000	1	0	1	little shared as written	0.022	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/octatrack/modules/euclid/hooks.s	yes	187	0.2995	0.3262	0.2995	0.0000	23	0	23	Modwerk first	0.299	mods/core-a4mk2/ui.s	0114d1162bccca42fbeee593cf896ea5c10eda7c
+sdk/octatrack/modules/midiverb/entry.s	yes	308	0.3961	0.5292	0.3961	0.2273	54	19	35	mixed	0.354	mods/seq-events-dt1/seq.s	47944a42f343f75c592c4b370eb5d5dbcadce6a3
+sdk/octatrack/modules/pattern-mute/pattern_mute.c	yes	3098	0.0323	0.6759	0.0323	0.0187	23	12	11	little shared as written	0.015	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/octatrack/modules/pattern-sample-locks/engine.c	yes	1411	0.0687	0.7746	0.0687	0.0184	20	4	16	little shared as written	0.034	examples/seq-check-a4mk2/seq.c	9e34576d09ff2d6d49abe22ee610582db05eff83
+sdk/octatrack/modules/pattern-sample-locks/font.c	yes	2431	0.2608	0.4636	0.2608	0.0099	508	2	506	Modwerk first	0.233	mods/sendbus-ar2/sendbus.c	0140fc58612f43e6949792a9e01f65ffb69a2e91
+sdk/octatrack/modules/playmodes/hooks.s	yes	1320	0.3758	0.5364	0.3758	0.1174	264	25	239	Modwerk first	0.264	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/octatrack/modules/playmodes/playmode.h	yes	289	0.0000	0.6125	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/octatrack/modules/poly8/registration-hooks.s	yes	1182	0.3257	0.4349	0.3257	0.0102	150	1	149	Modwerk first	0.245	mods/machines-ot/seams.s	7257c94e71b59677e4c677da3daf1eee5fa99651
+sdk/octatrack/modules/poly8/shared-machine-hooks.s	yes	1464	0.3087	0.4645	0.3087	0.0342	174	6	168	Modwerk first	0.216	mods/machines-ot/seams.s	5fdecfffa24a78d3f04a0303b982c60712e4e067
+sdk/octatrack/modules/screen-off/screen_off.c	yes	586	0.0205	0.6638	0.0205	0.0000	1	0	1	little shared as written	0.020	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/octatrack/modules/sidechain-compressor/ui_switch.s	yes	793	0.2774	0.3897	0.2774	0.0618	115	5	110	Modwerk first	0.180	mods/core/events.s	540f96f253719d793a2acc16c4ddaf8ee1271b0d
+sdk/octatrack/modules/songbook/songbook.c	yes	24013	0.0209	0.6312	0.0209	0.0104	111	35	76	little shared as written	0.005	mods/core-ot/store.c	169a9fb8d4d98449274e09ab85049b38eda8a3a5
+sdk/octatrack/modules/syntiz/engine.h	yes	323	0.0000	0.6316	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/octatrack/modules/track-solo/input.s	yes	224	0.8304	0.9152	0.8304	0.3661	97	24	73	Modwerk first	0.598	mods/core-a4mk2/ui.s	15fa31ceba8051ce74d8e45b93d5a51a21b9db4d
+sdk/octatrack/modules/ungemach/test_ungemach.py	yes	207	0.2077	0.6812	0.2077	0.1353	10	6	4	mixed	0.072	tests/test_sdk_alpha_render.py	00928ce765202b7e3fcf3560b3228457d33523e4
+sdk/octatrack/modules/vector/hooks.s	yes	1320	0.3061	0.4189	0.3061	0.0106	143	3	140	Modwerk first	0.227	mods/machines-ot/seams.s	5fdecfffa24a78d3f04a0303b982c60712e4e067
+sdk/octatrack/modules/vector/persistence.c	yes	311	0.4598	0.6495	0.4598	0.0000	72	0	72	Modwerk first	0.431	mods/machines-ot/machines.c	12ce229215bd3db6e8d3876b2eba12c2986abe98
+sdk/runtime/logging/octamod_log.h	yes	330	0.0000	0.6303	0.0000	0.0000	0	0	0	little shared as written	0.000		
+sdk/runtime/upload/sha256.c	yes	1083	0.2650	0.5605	0.2650	0.1616	177	76	101	mixed	0.149	js/src/bytes.ts	4373c8db197e9b7ff0b3876188b87e5045c062ed
+sdk/runtime/upload/tests/host_test.c	yes	5296	0.0079	0.6458	0.0079	0.0000	9	0	9	little shared as written	0.003	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74
+sdk/runtime/upload/upload.c	yes	2701	0.0222	0.8678	0.0222	0.0000	16	0	16	little shared as written	0.014	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/runtime/upload/vendor.c	yes	1448	0.0214	0.6775	0.0214	0.0000	8	0	8	little shared as written	0.017	mods/core-ar2/idle.c	210f480238028f2fc2ac981aa24b94fbb5f0d521
+sdk/runtime/upload/wire.c	yes	1008	0.0992	0.6528	0.0992	0.0139	46	3	43	little shared as written	0.049	mods/core-dt2/store.c	0220dffb426087a409dad657e94e3e4552bc5265
+sdk/tests/dt2_empty_menu_host.c	yes	511	0.0235	0.6341	0.0235	0.0000	1	0	1	little shared as written	0.023	tests/test_dn2_machines.c	0df1a3fb27bea968214d4717aa07534fbac82a74
+sdk/tests/test_candidate_recipe_pins.py	yes	151	0.1126	0.6159	0.1126	0.0861	6	2	4	mixed	0.113	tests/sdk_alpha_devices.py	0350daf7c519922b4305ca34eb293abf3230b1f3
+sdk/tests/test_controller_policy.py	yes	516	0.4070	0.5465	0.4070	0.0271	100	3	97	Modwerk first	0.297	tests/test_dn2_machines.py	4d494b56292caff3ef398915bf93de2f6b4f62a1
+sdk/tests/test_controller_write_lease.py	yes	185	0.3622	0.6324	0.3622	0.0000	23	0	23	Modwerk first	0.259	tests/test_sdk_alpha_render.py	0f48ed2aa61f37aa2c3ab5a73f69ee765abb10d8
+sdk/tests/test_dsp_source_gates.py	yes	760	0.0447	0.6316	0.0447	0.0171	9	2	7	little shared as written	0.038	tests/test_sdk_alpha.py	06313b9a011431f24e881735037f506b56ce1ecc
+sdk/tests/test_dt2_spiral.py	yes	167	0.3713	0.7126	0.3713	0.0838	18	3	15	Modwerk first	0.263	tests/test_sdk_alpha.py	06313b9a011431f24e881735037f506b56ce1ecc
+sdk/tests/test_dt2_spiral_boot.py	yes	170	0.3412	0.6235	0.3412	0.0882	14	4	10	mixed	0.265	tests/test_sdk_alpha.py	52f910af5974a488adc7400947fb26cffae0dc13
+sdk/tests/test_dt2_spiral_lights.py	yes	158	0.3924	0.6962	0.3924	0.0886	18	3	15	Modwerk first	0.278	tests/test_sdk_alpha.py	06313b9a011431f24e881735037f506b56ce1ecc
+sdk/tests/test_dt2_spiral_pacing.py	yes	170	0.3412	0.6235	0.3412	0.0882	14	4	10	mixed	0.265	tests/test_sdk_alpha.py	52f910af5974a488adc7400947fb26cffae0dc13
+sdk/tests/test_dt2_transfer.py	yes	198	0.2929	0.7626	0.2929	0.0657	14	2	12	Modwerk first	0.157	tests/test_sdk_alpha.py	52f910af5974a488adc7400947fb26cffae0dc13
+sdk/tests/test_fract_grain_only.py	yes	164	0.2622	0.4024	0.2622	0.0000	21	0	21	Modwerk first	0.250	tests/test_sdk_alpha.py	06313b9a011431f24e881735037f506b56ce1ecc
+sdk/tests/test_saved_set_export.py	yes	229	0.3450	0.6900	0.3450	0.0000	35	0	35	Modwerk first	0.201	tests/test_sdk_alpha.py	52f910af5974a488adc7400947fb26cffae0dc13
+sdk/tests/test_saved_set_session.py	yes	230	0.3870	0.6913	0.3870	0.0000	34	0	34	Modwerk first	0.226	tests/test_sdk_alpha.py	06313b9a011431f24e881735037f506b56ce1ecc
+server/platform.ts	yes	646	0.0000	0.7152	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/catalog/resource-impact.ts	yes	366	0.0000	0.7377	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/catalog/resources.ts	yes	164	0.0000	0.6646	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/catalog/usb-only.ts	yes	199	0.0000	0.6834	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/community/admin-activity-contract.ts	yes	165	0.0000	0.8424	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/community/admin-insights-contract.ts	yes	284	0.0000	0.8627	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/community/admin-octatrack-contract.ts	yes	150	0.0000	0.7933	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/community/configuration-report.ts	yes	348	0.0000	0.6638	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/community/page-traffic.ts	yes	316	0.0411	0.6804	0.0411	0.0000	2	0	2	little shared as written	0.041	js/src/link.ts	00f2a1d5d80a53c67794ac99d2106611c996bc63
+src/engine/dsp-package.ts	yes	843	0.0166	0.6667	0.0166	0.0000	3	0	3	little shared as written	0.017	js/test/link.test.ts	09877a717b1d1757a2ddc223435eadf765e32815
+src/engine/elek.ts	yes	475	0.0000	0.6042	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/engine/elekloader/carried-devices.ts	yes	390	0.1333	0.6974	0.1333	0.1333	30	30	0	elekloader first	0.133	js/src/devices.ts	055471eb71880d9c91931f5565586c73e36c6614
+src/engine/elektron/builder-bridge.ts	yes	1835	0.8218	0.9771	0.8218	0.8196	1146	1123	23	elekloader first	0.812	js/src/bridge.ts	92f744eaf70141e9eba4e7612b33718f0b579279
+src/engine/elektron/builder-catalog.ts	yes	1333	0.8942	0.9715	0.8942	0.8942	887	877	10	elekloader first	0.884	js/src/kit/catalog.ts	39b9880f1340bc1ca8b0df7c7505ac70550045a0
+src/engine/elektron/builder-client.ts	yes	780	0.9577	0.9795	0.9577	0.8500	692	518	174	mixed	0.958	js/src/kit/client.ts	0ce4eedef241ce4738855ba2feaa079381670541
+src/engine/elektron/builder-model.ts	yes	3098	0.7046	0.9577	0.7046	0.7034	1523	1518	5	elekloader first	0.705	js/src/model.ts	a19b2d1affd534467ab91d7acecbcbacc9326e60
+src/engine/elektron/builder-protocol.ts	yes	579	1.0000	1.0000	1.0000	0.9879	568	526	42	elekloader first	1.000	js/src/kit/protocol.ts	81befdd0cc57c40cd0851a5d13533c22423d63df
+src/engine/elektron/builder-service.ts	yes	726	0.8939	0.9573	0.8939	0.8939	528	524	4	elekloader first	0.894	js/src/kit/serve.ts	3bbfa103f8f038948980257c0c5b065ecf6d5359
+src/engine/elektron/builder-steps.ts	yes	801	0.7940	0.9101	0.7940	0.7253	481	416	65	elekloader first	0.739	js/src/kit/build.ts	5494b4d1b51a02f15f7f381277058287642e8273
+src/engine/elektron/builder-version.ts	no	5	0.0000	0.0000	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/engine/elektron/builder-worker.ts	yes	395	0.9620	0.9620	0.9620	0.8557	369	274	95	mixed	0.962	js/src/kit/worker.ts	73ce7809ff3d501dc3218adf48fa1da1d5af6c38
+src/engine/elektron/builder.ts	no	74	0.6622	0.6622	0.6622	0.6622	27	27	0	elekloader first	0.662	js/src/kit/index.ts	72f8ca2fb405cf4332e43e7e6a95b449622e849c
+src/engine/elektron/bytes.ts	yes	1658	0.4439	0.8239	0.4439	0.4276	397	366	31	elekloader first	0.385	js/src/bytes.ts	4373c8db197e9b7ff0b3876188b87e5045c062ed
+src/engine/elektron/codec/coldfire-kit.ts	no	140	0.3714	0.6857	0.3714	0.1071	30	4	26	Modwerk first	0.371	js/src/isa/coldfire.ts	411e041e2217c51637ea3574b7de08f444325a4e
+src/engine/elektron/codec/coldfire.ts	no	3941	0.2202	0.5450	0.2202	0.0180	373	16	357	Modwerk first	0.202	js/src/isa/coldfire.ts	411e041e2217c51637ea3574b7de08f444325a4e
+src/engine/elektron/codec/depack.ts	yes	641	0.5694	0.7722	0.5694	0.5694	222	222	0	elekloader first	0.569	js/src/codec/elz.ts	25303ef25bb8f096136bd8ca5bd67284b66d4ed6
+src/engine/elektron/codec/pack.ts	no	995	0.0613	0.5256	0.0613	0.0613	17	17	0	little shared as written	0.061	js/src/codec/aplib.ts	0337b6a16452a2641033adeb78702059c4a7802b
+src/engine/elektron/codec/transport.ts	yes	577	0.3033	0.6256	0.3033	0.1976	58	26	32	mixed	0.185	js/src/codec/transport.ts	3a34651b82fc0c01011361e721b5835269756128
+src/engine/elektron/devices.ts	yes	1830	0.8661	0.9295	0.8661	0.8514	1255	1190	65	elekloader first	0.866	js/src/devices.ts	76eb33f152836fcdcbd02055f9912697915596f4
+src/engine/elektron/dn2-link.ts	no	963	0.0135	0.4569	0.0135	0.0135	2	2	0	little shared as written	0.013	elekloader/splash.py	d36324be3b39fc6bf10ff235184f3ebbed1ed536
+src/engine/elektron/dsp-payloads.ts	yes	395	0.3899	0.9190	0.3899	0.3494	98	81	17	elekloader first	0.380	js/src/dsp.ts	2c241ec8c8b977f5ecc3e57a7f6d075ab6ed95bc
+src/engine/elektron/ele2.ts	yes	1580	0.0684	0.6759	0.0684	0.0323	42	29	13	little shared as written	0.041	js/src/devices.ts	0ea77825010f9ecc5c681c0deb8fa0021a2f171a
+src/engine/elektron/ele3.ts	yes	2751	0.0614	0.6114	0.0614	0.0142	29	6	23	little shared as written	0.033	js/src/devices.ts	018148c52a57f84befc99aafc4e474b6b2a8024f
+src/engine/elektron/elemod.ts	no	10599	0.1502	0.5799	0.1502	0.0442	663	216	447	mixed	0.084	js/src/link.ts	5624f82fa2f19ad9676fdf5241317831d35ecf67
+src/engine/elektron/firmware-build.ts	yes	1723	0.5067	0.8149	0.5067	0.5044	522	513	9	elekloader first	0.505	js/src/patch.ts	aef40b8f15e7f9ef2c9a3bc9528317f3918a61f5
+src/engine/elektron/firmware-formats.ts	yes	993	0.6425	0.8711	0.6425	0.6365	398	385	13	elekloader first	0.621	js/src/formats.ts	f80ea76a1363848956edd4b9c6366fe6205b02ee
+src/engine/elektron/firmware.ts	yes	276	0.0000	0.6920	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/engine/elektron/inbound-branches.ts	yes	604	0.0000	0.6407	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/engine/elektron/mc-link.ts	no	3223	0.0245	0.4834	0.0245	0.0208	24	23	1	little shared as written	0.009	js/src/zip.ts	278395e57b4b40afa48d20a6f78dc4f320e0bbd4
+src/engine/elektron/module-package.ts	yes	4264	0.6867	0.9193	0.6867	0.6581	1847	1746	101	elekloader first	0.664	js/src/elemod.ts	0722df14e5a60ecc511a1ab8318b0927dbdbebc5
+src/engine/elektron/octatrack-container.ts	yes	2989	0.5323	0.9271	0.5323	0.5263	1031	1021	10	elekloader first	0.527	js/src/elek.ts	148019fff5ef01a2aa072852d299331106d8bbb0
+src/engine/elektron/package-linker.ts	yes	8721	0.6034	0.9540	0.6034	0.5859	3374	3217	157	elekloader first	0.599	js/src/link.ts	5825e93a094aab81a3c7928602f5f8911d1eb675
+src/engine/elektron/py.ts	yes	1635	0.4037	0.6006	0.4037	0.4037	363	363	0	elekloader first	0.398	js/src/py.ts	e913a52ca92c1a2c62ce644e5d585f6d34cd386c
+src/engine/elektron/pyjson.ts	yes	1420	0.2183	0.6070	0.2183	0.2169	124	119	5	elekloader first	0.218	js/src/pyjson.ts	4a9d5685d488a02d860589839791ab5d6dca150b
+src/engine/elektron/store.ts	yes	3785	0.5139	0.8626	0.5139	0.5094	1029	1003	26	elekloader first	0.509	js/src/store.ts	ce18b62a79432f4dd3e498b4b45b32eec3bf61d4
+src/engine/elektron/sysex.ts	yes	372	0.0860	0.8172	0.0860	0.0000	9	0	9	little shared as written	0.086	js/src/elek.ts	148019fff5ef01a2aa072852d299331106d8bbb0
+src/engine/elektron/syx-container.ts	yes	2938	0.4462	0.8952	0.4462	0.4398	784	776	8	elekloader first	0.442	js/src/syx.ts	1f321aca9d5653008ece53232af7fb33f8e5e3e4
+src/engine/elektron/zip.ts	yes	867	0.7393	0.9389	0.7393	0.7393	531	531	0	elekloader first	0.739	js/src/zip.ts	278395e57b4b40afa48d20a6f78dc4f320e0bbd4
+src/engine/stock-copy.ts	yes	297	0.0000	0.6263	0.0000	0.0000	0	0	0	little shared as written	0.000		
+src/engine/stock-dsp.ts	yes	970	0.0278	0.6866	0.0278	0.0000	5	0	5	little shared as written	0.014	js/test/link.test.ts	09877a717b1d1757a2ddc223435eadf765e32815
+src/overview/overview.ts	yes	990	0.0000	0.6556	0.0000	0.0000	0	0	0	little shared as written	0.000		

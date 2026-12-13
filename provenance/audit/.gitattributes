@@ -1,0 +1,2 @@
+# Result files are compared by SHA-256 (results/SHA256SUMS): keep their bytes exactly as written.
+* -text

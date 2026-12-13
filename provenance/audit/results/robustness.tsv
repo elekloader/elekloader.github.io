@@ -1,0 +1,127 @@
+group	variant	files	tokens	el_raw	el_renamed
+a4_core	12 tokens (published)	18	31149	1.0000	1.0000
+a4_core	12 tokens, second hash	18	31149	1.0000	1.0000
+a4_core	8 tokens	18	31149	1.0000	1.0000
+a4_core	16 tokens	18	31149	1.0000	1.0000
+a4_core	24 tokens	18	31149	1.0000	1.0000
+machine_pages	12 tokens (published)	3	3495	0.9877	0.9920
+machine_pages	12 tokens, second hash	3	3495	0.9877	0.9920
+machine_pages	8 tokens	3	3495	0.9903	0.9991
+machine_pages	16 tokens	3	3495	0.9877	0.9883
+machine_pages	24 tokens	3	3495	0.9877	0.9880
+python_builder	12 tokens (published)	29	39864	0.6938	0.9466
+python_builder	12 tokens, second hash	29	39864	0.6938	0.9466
+python_builder	8 tokens	29	39864	0.7767	0.9822
+python_builder	16 tokens	29	39864	0.6143	0.8923
+python_builder	24 tokens	29	39864	0.5104	0.8152
+ts_builder	12 tokens (published)	26	57629	0.4901	0.8096
+ts_builder	12 tokens, second hash	26	57629	0.4900	0.8096
+ts_builder	8 tokens	26	57629	0.6072	0.9220
+ts_builder	16 tokens	26	57629	0.4269	0.7148
+ts_builder	24 tokens	26	57629	0.3508	0.5891
+ot_core	12 tokens (published)	3	591	0.5652	0.6734
+ot_core	12 tokens, second hash	3	591	0.5651	0.6734
+ot_core	8 tokens	3	591	0.6768	0.8765
+ot_core	16 tokens	3	591	0.4653	0.5651
+ot_core	24 tokens	3	591	0.2961	0.3029
+hook_bus	12 tokens (published)	4	1174	0.3433	0.4106
+hook_bus	12 tokens, second hash	4	1174	0.3433	0.4106
+hook_bus	8 tokens	4	1174	0.5954	0.7078
+hook_bus	16 tokens	4	1174	0.2376	0.2624
+hook_bus	24 tokens	4	1174	0.0792	0.1022
+rytm_core	12 tokens (published)	11	8863	0.3018	0.6127
+rytm_core	12 tokens, second hash	11	8863	0.3018	0.6127
+rytm_core	8 tokens	11	8863	0.4678	0.8717
+rytm_core	16 tokens	11	8863	0.1932	0.4304
+rytm_core	24 tokens	11	8863	0.1049	0.2330
+dt2_core	12 tokens (published)	9	4189	0.2934	0.6696
+dt2_core	12 tokens, second hash	9	4189	0.2934	0.6696
+dt2_core	8 tokens	9	4189	0.4839	0.9160
+dt2_core	16 tokens	9	4189	0.1795	0.4705
+dt2_core	24 tokens	9	4189	0.0936	0.2115
+mc_core	12 tokens (published)	4	697	0.6557	0.7417
+mc_core	12 tokens, second hash	4	697	0.6557	0.7418
+mc_core	8 tokens	4	697	0.7360	0.8307
+mc_core	16 tokens	4	697	0.6557	0.6930
+mc_core	24 tokens	4	697	0.6255	0.6341
+codec	12 tokens (published)	10	11776	0.1930	0.5229
+codec	12 tokens, second hash	10	11776	0.1930	0.5229
+codec	8 tokens	10	11776	0.2930	0.7926
+codec	16 tokens	10	11776	0.1225	0.3413
+codec	24 tokens	10	11776	0.0673	0.1869
+dt1_base	12 tokens (published)	6	4376	0.2022	0.6556
+dt1_base	12 tokens, second hash	6	4376	0.2022	0.6556
+dt1_base	8 tokens	6	4376	0.3713	0.9136
+dt1_base	16 tokens	6	4376	0.1117	0.4440
+dt1_base	24 tokens	6	4376	0.0471	0.1947
+dn1_base	12 tokens (published)	7	4978	0.1607	0.6487
+dn1_base	12 tokens, second hash	7	4978	0.1607	0.6487
+dn1_base	8 tokens	7	4978	0.2889	0.9168
+dn1_base	16 tokens	7	4978	0.1241	0.3706
+dn1_base	24 tokens	7	4978	0.0631	0.1454
+rest	12 tokens (published)	3993	6386473	0.0296	0.2805
+rest	12 tokens, second hash	3993	6386473	0.0296	0.2805
+rest	8 tokens	3993	6386473	0.0875	0.5717
+rest	16 tokens	3993	6386473	0.0153	0.1129
+rest	24 tokens	3993	6386473	0.0065	0.0242
+rest: assembly	12 tokens (published)	299	683779	0.0700	0.1466
+rest: assembly	12 tokens, second hash	299	683779	0.0700	0.1466
+rest: assembly	8 tokens	299	683779	0.1647	0.4173
+rest: assembly	16 tokens	299	683779	0.0418	0.0722
+rest: assembly	24 tokens	299	683779	0.0093	0.0236
+rest: C	12 tokens (published)	962	1890373	0.0494	0.3998
+rest: C	12 tokens, second hash	962	1890373	0.0494	0.3998
+rest: C	8 tokens	962	1890373	0.1228	0.6849
+rest: C	16 tokens	962	1890373	0.0293	0.1780
+rest: C	24 tokens	962	1890373	0.0177	0.0474
+rest: Python	12 tokens (published)	1256	1759588	0.0198	0.2793
+rest: Python	12 tokens, second hash	1256	1759588	0.0198	0.2793
+rest: Python	8 tokens	1256	1759588	0.0711	0.5800
+rest: Python	16 tokens	1256	1759588	0.0062	0.1074
+rest: Python	24 tokens	1256	1759588	0.0005	0.0154
+rest: TypeScript	12 tokens (published)	1106	1423942	0.0063	0.2108
+rest: TypeScript	12 tokens, second hash	1106	1423942	0.0063	0.2108
+rest: TypeScript	8 tokens	1106	1423942	0.0422	0.4879
+rest: TypeScript	16 tokens	1106	1423942	0.0016	0.0747
+rest: TypeScript	24 tokens	1106	1423942	0.0004	0.0124
+rest: JavaScript	12 tokens (published)	370	628791	0.0064	0.2280
+rest: JavaScript	12 tokens, second hash	370	628791	0.0064	0.2280
+rest: JavaScript	8 tokens	370	628791	0.0453	0.5661
+rest: JavaScript	16 tokens	370	628791	0.0013	0.0636
+rest: JavaScript	24 tokens	370	628791	0.0001	0.0064
+a4_core	before the Modwerk commit	18	31149	1.0000	1.0000
+a4_core	without SDK headers	16	30795	1.0000	1.0000
+a4_core	every file the commit touched	33	51798	0.6124	0.7480
+machine_pages	before the Modwerk commit	3	3495	0.9877	0.9880
+machine_pages	without SDK headers	3	3495	0.9877	0.9920
+machine_pages	every file the commit touched	31	35241	0.1177	0.4298
+python_builder	before the Modwerk commit	29	39864	0.6931	0.9453
+python_builder	without SDK headers	29	39864	0.6938	0.9466
+python_builder	every file the commit touched	29	39864	0.6938	0.9466
+ts_builder	before the Modwerk commit	26	57629	0.4892	0.8032
+ts_builder	without SDK headers	26	57629	0.4901	0.8096
+ts_builder	every file the commit touched	69	159364	0.1851	0.4902
+ot_core	before the Modwerk commit	3	591	0.5651	0.6734
+ot_core	without SDK headers	3	591	0.5652	0.6734
+ot_core	every file the commit touched	5	20740	0.0354	0.2968
+hook_bus	before the Modwerk commit	4	1174	0.3416	0.4106
+hook_bus	without SDK headers	4	1174	0.3433	0.4106
+hook_bus	every file the commit touched	4	1174	0.3433	0.4106
+rytm_core	before the Modwerk commit	11	8863	0.2972	0.5892
+rytm_core	without SDK headers	7	8312	0.2564	0.5872
+rytm_core	every file the commit touched	13	9004	0.3077	0.6155
+dt2_core	before the Modwerk commit	9	4189	0.2927	0.6634
+dt2_core	without SDK headers	8	4024	0.2676	0.6561
+dt2_core	every file the commit touched	9	4189	0.2934	0.6696
+mc_core	before the Modwerk commit	4	697	0.6557	0.7418
+mc_core	without SDK headers	2	167	0.3114	0.4191
+mc_core	every file the commit touched	10	15468	0.1619	0.5647
+codec	before the Modwerk commit	10	11776	0.1909	0.4947
+codec	without SDK headers	10	11776	0.1930	0.5229
+codec	every file the commit touched	48	170382	0.0449	0.4046
+dt1_base	before the Modwerk commit	6	4376	0.2022	0.6508
+dt1_base	without SDK headers	6	4376	0.2022	0.6556
+dt1_base	every file the commit touched	12	10130	0.1178	0.5669
+dn1_base	before the Modwerk commit	7	4978	0.1607	0.6406
+dn1_base	without SDK headers	7	4978	0.1607	0.6487
+dn1_base	every file the commit touched	13	11191	0.1020	0.5998

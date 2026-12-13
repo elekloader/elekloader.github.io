@@ -5,14 +5,18 @@ Every script takes the work directory (where snapshot.sh cloned the three reposi
 writes into results/ beside this folder unless told otherwise. Nothing here needs network access: snapshot.sh does
 all the fetching.
 """
+import hashlib
 import os
 import re
 import subprocess
 import sys
 import threading
+import time
 import zlib
 
 import numpy as np
+
+sys.stdout.reconfigure(encoding="utf-8")  # names in the summaries are not all ASCII
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(os.path.dirname(HERE), "results")
@@ -76,29 +80,51 @@ def token_ids(toks):
                         for t in toks), dtype=np.int64, count=len(toks))
 
 
-# Fixed coefficients: run i's hash is sum(token_id[i+j] * COEF[j]) mod 2^64. Seed 7, numpy's PCG64.
-COEF = np.random.default_rng(7).integers(1, 2 ** 62, size=K, dtype=np.int64)
+# Fixed coefficients: run i's hash is sum(token_id[i+j] * COEF[j]) mod 2^64. The twelve numbers were drawn once with
+# numpy.random.default_rng(7).integers(1, 2**62, size=12) and are written out here so that no result depends on a
+# numpy version.
+COEF = np.array([2882744023523087011, 4137668341471484581, 3577218852397956696, 1038584849328933329,
+                 1384272659328390225, 4028554210483014093, 24281931447823132, 3787247614991040951,
+                 3675833940291716695, 2157969079562866248, 1397490405892749074, 1284011502497223841], dtype=np.int64)
 
 
-def run_hashes(ids):
-    if len(ids) < K:
+def other_coef(k):
+    """A second, unrelated set of k odd coefficients (from SHA-256), for the robustness checks."""
+    return np.array([(int.from_bytes(hashlib.sha256(b"run coefficient %d" % j).digest()[:8], "big") >> 2) | 1
+                     for j in range(k)], dtype=np.int64)
+
+
+def run_hashes(ids, coef=COEF):
+    k = len(coef)
+    if len(ids) < k:
         return np.empty(0, np.int64)
-    windows = np.lib.stride_tricks.sliding_window_view(ids, K)
+    windows = np.lib.stride_tricks.sliding_window_view(ids, k)
     with np.errstate(over="ignore"):
-        return windows @ COEF
+        return windows @ coef
 
 
-def coverage(hashes, corpus_sorted):
-    """Share of a file's tokens that lie inside at least one run also present in the sorted corpus."""
-    if len(hashes) == 0:
-        return 0.0
+def hits(hashes, corpus_sorted):
+    """For each run, whether it is in the sorted corpus, and where."""
     at = np.searchsorted(corpus_sorted, hashes)
     at[at >= len(corpus_sorted)] = 0
-    hit = corpus_sorted[at] == hashes
-    covered = np.zeros(len(hashes) + K - 1, bool)
+    return corpus_sorted[at] == hashes, at
+
+
+def covered_share(hit, k=K):
+    """Share of a file's tokens that lie inside at least one run marked as a hit."""
+    if len(hit) == 0:
+        return 0.0
+    covered = np.zeros(len(hit) + k - 1, bool)
     for i in np.nonzero(hit)[0]:
-        covered[i:i + K] = True
+        covered[i:i + k] = True
     return covered.mean()
+
+
+def coverage(hashes, corpus_sorted, k=K):
+    """Share of a file's tokens that lie inside at least one run also present in the sorted corpus."""
+    if len(hashes) == 0 or len(corpus_sorted) == 0:
+        return 0.0
+    return covered_share(hits(hashes, corpus_sorted)[0], k)
 
 
 def is_code(path):
@@ -159,6 +185,44 @@ def objects(repo, revs):
         if path:
             pairs.setdefault(sha, path)
     return pairs
+
+
+def utc(epoch):
+    """Commit times are compared as seconds since 1970 and printed in UTC, whatever zone the committer used."""
+    return time.strftime("%Y-%m-%d %H:%M", time.gmtime(int(epoch)))
+
+
+def first_seen(repo, revs):
+    """One walk over every commit reachable from revs. Returns two maps, each to (commit time, commit, author, path):
+    by file version (blob id), the earliest commit that introduces that version; and by path, the earliest commit
+    that adds or changes a file at that path. "Earliest" is by committer time. Merge commits are compared with
+    their first parent, so a version first written while resolving a merge is found too."""
+    log = subprocess.run(["git", "-C", repo, "log", "--stdin", "--raw", "--no-abbrev", "--no-renames",
+                          "--diff-merges=first-parent", "--format=C %ct|%H|%an"],
+                         input="\n".join(revs) + "\n", capture_output=True, text=True, encoding="utf-8",
+                         errors="replace").stdout
+    blobs, paths, cur = {}, {}, None
+    for line in log.splitlines():
+        if line.startswith("C "):
+            t, commit, author = line[2:].split("|", 2)
+            cur = (int(t), commit, author)
+        elif line.startswith(":"):
+            meta, path = line.split("\t", 1)
+            new = meta.split()[3]
+            if new == "0" * 40:
+                continue
+            for table, key in ((blobs, new), (paths, path)):
+                seen = table.get(key)
+                if seen is None or cur[0] < seen[0]:
+                    table[key] = (*cur, path)
+    return blobs, paths
+
+
+def order(theirs, ours, name):
+    """Which side's commit time is earlier; "unknown" when either is missing."""
+    if theirs is None or ours is None:
+        return "unknown"
+    return f"{name} first" if theirs < ours else ("Modwerk first" if ours < theirs else "same time")
 
 
 def tree(repo, rev):

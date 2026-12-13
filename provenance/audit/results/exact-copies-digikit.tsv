@@ -1,5 +1,5 @@
-blob	bytes	on_modwerk_main	copies_on_main	modwerk_path	modwerk_first	modwerk_commit	modwerk_author	digikit_path	digikit_first	digikit_commit	digikit_author	order
-43c994c2d3617f947bcb5adf1933e21dabe46bb5	11	yes	5	CLAUDE.md	2026-10-05 20:50	41a33e355be8612318415bef8bfa90cf9e77bf49	repeat98	CLAUDE.md	2026-10-12 08:07	175c2fbcc7c0ce9a19190934a98bfcfbab813f15	Em D	Modwerk first
-e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	yes	1	redirect/.nojekyll	2026-10-04 14:07	3cdaa07b1ceb61c310a1f4e929761e85a9689094	repeat98	dt2/__init__.py	2026-09-07 13:01	5e41b5d01f4f03480d6908e0eca25cd96834baac	Em D	elsewhere first
-9efa6fbc962836e243e20f7f23db062e2c077d28	17984	yes	10	sdk/digitakt/dependencies/dt-support/LICENSE	2026-10-04 10:11	09fa4ca560e7ae71fef614195952adda11776ef5	repeat98	LICENSE	2026-09-13 14:38	c282f0ccdc6d5aed239a2cc7e655765da071682d	Em D	elsewhere first
-11f02fe2a0061d6e6e1f271b21da95423b448b32	38	yes	1	src/vite-env.d.ts	2026-10-01 08:53	b16a5e3b880cb141153f0648e0c8700fc54175ef	repeat98	apps/desktop/ui/tests/vite-env.d.ts	2026-11-10 01:18	a926290993a916ef66c2f3275ff963b0302e99c4	Em D	Modwerk first
+blob	bytes	on_modwerk_main	copies_on_main	modwerk_path	modwerk_first_utc	modwerk_commit	modwerk_author	digikit_path	digikit_first_utc	digikit_commit	digikit_author	order	hours_before_modwerk
+43c994c2d3617f947bcb5adf1933e21dabe46bb5	11	yes	5	CLAUDE.md	2026-10-05 18:50	41a33e355	repeat98	CLAUDE.md	2026-10-11 21:07	175c2fbcc	Em D	Modwerk first	-146.3
+e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	yes	1	redirect/.nojekyll	2026-10-04 12:07	3cdaa07b1	repeat98	dt2/__init__.py	2026-09-07 03:01	5e41b5d01	Em D	elsewhere first	657.1
+9efa6fbc962836e243e20f7f23db062e2c077d28	17984	yes	10	sdk/digitakt/dependencies/dt-support/LICENSE	2026-10-04 08:11	09fa4ca56	repeat98	LICENSE	2026-09-13 04:38	c282f0ccd	Em D	elsewhere first	507.6
+11f02fe2a0061d6e6e1f271b21da95423b448b32	38	yes	1	src/vite-env.d.ts	2026-10-01 06:53	b16a5e3b8	repeat98	apps/desktop/ui/tests/vite-env.d.ts	2026-11-09 14:18	a92629099	Em D	Modwerk first	-943.4

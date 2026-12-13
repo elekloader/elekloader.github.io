@@ -1,100 +1,90 @@
-component	path	credits_origin	line
-python_builder	sdk/firmware_builder/__init__.py	no	
-python_builder	sdk/firmware_builder/codec/__init__.py	no	
-python_builder	sdk/firmware_builder/codec/aplib.py	no	
-python_builder	sdk/firmware_builder/codec/elz.py	no	
-python_builder	sdk/firmware_builder/codec/transport.py	no	
-python_builder	sdk/firmware_builder/devices/__init__.py	no	
-python_builder	sdk/firmware_builder/devices/analog_four_mk2.py	no	
-python_builder	sdk/firmware_builder/devices/analog_rytm_mk2.py	no	
-python_builder	sdk/firmware_builder/devices/digitakt_mk1.py	no	
-python_builder	sdk/firmware_builder/devices/digitakt_mk2.py	no	
-python_builder	sdk/firmware_builder/devices/digitone_mk1.py	no	
-python_builder	sdk/firmware_builder/devices/model_cycles.py	no	
-python_builder	sdk/firmware_builder/devices/model_samples.py	no	
-python_builder	sdk/firmware_builder/devices/octatrack.py	no	
-python_builder	sdk/firmware_builder/dsp.py	no	
-python_builder	sdk/firmware_builder/elek.py	no	
-python_builder	sdk/firmware_builder/elemod.py	no	
-python_builder	sdk/firmware_builder/formats.py	no	
-python_builder	sdk/firmware_builder/isa/__init__.py	no	
-python_builder	sdk/firmware_builder/isa/coldfire.py	no	
-python_builder	sdk/firmware_builder/link.py	no	
-python_builder	sdk/firmware_builder/mkmod.py	no	
-python_builder	sdk/firmware_builder/patch.py	no	
-python_builder	sdk/firmware_builder/sdk/__init__.py	no	
-python_builder	sdk/firmware_builder/sdk/build.py	no	
-python_builder	sdk/firmware_builder/sdk/elf.py	no	
-python_builder	sdk/firmware_builder/sdk/octabam.py	no	
-python_builder	sdk/firmware_builder/store.py	no	
-python_builder	sdk/firmware_builder/syx.py	no	
-ts_builder	src/engine/elektron/builder-bridge.ts	no	
-ts_builder	src/engine/elektron/builder-catalog.ts	no	
-ts_builder	src/engine/elektron/builder-client.ts	no	
-ts_builder	src/engine/elektron/builder-model.ts	no	
-ts_builder	src/engine/elektron/builder-protocol.ts	no	
-ts_builder	src/engine/elektron/builder-service.ts	no	
-ts_builder	src/engine/elektron/builder-steps.ts	no	
-ts_builder	src/engine/elektron/builder-version.ts	no	
-ts_builder	src/engine/elektron/builder-worker.ts	no	
-ts_builder	src/engine/elektron/builder.ts	no	
-ts_builder	src/engine/elektron/bytes.ts	no	
-ts_builder	src/engine/elektron/devices.ts	no	
-ts_builder	src/engine/elektron/dn2-link.ts	no	
-ts_builder	src/engine/elektron/dsp-payloads.ts	no	
-ts_builder	src/engine/elektron/elemod.ts	yes	// Semantics follow elekloader's format and linker (docs/FORMAT.md, link.py, elemod.py; GPL-2.0-or-later, by irpina)
-ts_builder	src/engine/elektron/firmware-build.ts	no	
-ts_builder	src/engine/elektron/firmware-formats.ts	no	
-ts_builder	src/engine/elektron/mc-link.ts	no	
-ts_builder	src/engine/elektron/module-package.ts	no	
-ts_builder	src/engine/elektron/octatrack-container.ts	no	
-ts_builder	src/engine/elektron/package-linker.ts	no	
-ts_builder	src/engine/elektron/py.ts	no	
-ts_builder	src/engine/elektron/pyjson.ts	no	
-ts_builder	src/engine/elektron/store.ts	no	
-ts_builder	src/engine/elektron/syx-container.ts	no	
-ts_builder	src/engine/elektron/zip.ts	no	
-ot_core	sdk/machines/octatrack/elekloader/core/bus.s	no	
-ot_core	sdk/machines/octatrack/elekloader/core/core.s	no	
-ot_core	sdk/machines/octatrack/elekloader/core/drawgate.s	no	
-hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/core.s	no	
-hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/render.s	no	
-hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/settings.s	no	
-hook_bus	sdk/machines/digitakt-ii/elekloader/core/core.s	no	
-hook_bus	sdk/machines/digitakt-ii/elekloader/core/fast.s	no	
-hook_bus	sdk/machines/digitakt-ii/elekloader/core/settings.s	no	
-hook_bus	sdk/machines/model-cycles/elekloader/core/core.s	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/finish.s	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/load.s	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/machines.c	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/pages.s	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/route.s	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.c	no	
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.s	no	
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/load.h	no	
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/machines.h	no	
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/pages.h	no	
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/store.h	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/frame.s	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/fw.s	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/leds.s	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/personalize.s	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.s	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	no	
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	no	
-dt2_core	sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	no	
-mc_core	sdk/machines/model-cycles/elekloader/core-mc/boot.s	no	
-mc_core	sdk/machines/model-cycles/elekloader/core-mc/fw.s	no	
-mc_core	sdk/machines/model-cycles/include/model-cycles/core.h	no	
-mc_core	sdk/machines/model-cycles/include/model-cycles/core.inc	no	
-codec	sdk/firmware_codec/__init__.py	no	
-codec	sdk/firmware_codec/aplib.py	no	
-codec	sdk/firmware_codec/coldfire.py	no	
-codec	sdk/firmware_codec/elz.py	no	
-codec	sdk/firmware_codec/transport.py	no	
-codec	src/engine/elektron/codec/coldfire-kit.ts	no	
-codec	src/engine/elektron/codec/coldfire.ts	no	
-codec	src/engine/elektron/codec/depack.ts	no	
-codec	src/engine/elektron/codec/pack.ts	no	
-codec	src/engine/elektron/codec/transport.ts	no	
+component	path	blob	credits_origin	line
+python_builder	sdk/firmware_builder/__init__.py	0bd0c27eb41ad9991118f52abdd4bfeebfe845bc	no	
+python_builder	sdk/firmware_builder/codec/__init__.py	df7c10518ffbe4e5e4efccd648c3358b278934b1	no	
+python_builder	sdk/firmware_builder/codec/aplib.py	4b851fe24319c5bc78e9f74038ffc21fd55a4d0a	no	
+python_builder	sdk/firmware_builder/codec/elz.py	32aa69f6b66ed666704858a44b945e9a2e84b896	no	
+python_builder	sdk/firmware_builder/codec/transport.py	93021d1af18dacd1aa48e4f143035d4042891cce	no	
+python_builder	sdk/firmware_builder/devices/__init__.py	fa1829dd786c2dca775ce399c503e6a82da24ba5	no	
+python_builder	sdk/firmware_builder/devices/analog_four_mk2.py	7b1b63b2ffc479d4d530628d631452b63175f238	no	
+python_builder	sdk/firmware_builder/devices/analog_rytm_mk2.py	ab752a4006ee5e49be9a49745ca6d23c5403b76b	no	
+python_builder	sdk/firmware_builder/devices/digitakt_mk1.py	4f35a8e5e063f500047f2ea6273988c3d2e902ac	no	
+python_builder	sdk/firmware_builder/devices/digitakt_mk2.py	4e1c6467e4db2061f47f71aa632f7a57235410b5	no	
+python_builder	sdk/firmware_builder/devices/digitone_mk1.py	2739c4f22b46ad064515094c008990c9b13c20f7	no	
+python_builder	sdk/firmware_builder/devices/model_cycles.py	1d6802e65d95b8b41f030bcfc9ec53ba5a6b88e0	no	
+python_builder	sdk/firmware_builder/devices/model_samples.py	88a22c79660764b6ee3193e12d78b381851f35c3	no	
+python_builder	sdk/firmware_builder/devices/octatrack.py	9db3996e357f3896879f8822adfda9013b6854d7	no	
+python_builder	sdk/firmware_builder/dsp.py	a05d7e11204b0f0ea1e5b33b9a64e079e5f18218	no	
+python_builder	sdk/firmware_builder/elek.py	89b623838491c7dd5521bc0e188af899cf62554e	no	
+python_builder	sdk/firmware_builder/elemod.py	4017cb58ede6f28d6fa0d7048b4f96c9d519c635	no	
+python_builder	sdk/firmware_builder/formats.py	e3520a63d5e10e56ea63bda2e7255aa176705026	no	
+python_builder	sdk/firmware_builder/isa/__init__.py	72ea69d31a1d4dcec75d8a4d5e86ca40350445ed	no	
+python_builder	sdk/firmware_builder/isa/coldfire.py	4c51c72aa9a61a794df06cc9b45cd5fc508ece1f	no	
+python_builder	sdk/firmware_builder/link.py	dba3e234eeb407a03a289138c1cb62e6bc5739d0	no	
+python_builder	sdk/firmware_builder/mkmod.py	ed341761030f3a5fdc89166a6f502db78f38afd7	no	
+python_builder	sdk/firmware_builder/patch.py	2015d02b06c6a4af23584dcadf4420ca889393f8	no	
+python_builder	sdk/firmware_builder/sdk/__init__.py	e937074acc2b63d5ce3e551a0ff58a8681f69206	no	
+python_builder	sdk/firmware_builder/sdk/build.py	bbcdbe79f0712925c2a9146b5b9de3223a679ddf	no	
+python_builder	sdk/firmware_builder/sdk/elf.py	e9bb868f7d936bcaa66f0c4081aab6b7c7753f23	no	
+python_builder	sdk/firmware_builder/sdk/octabam.py	19859d84556f8b380082391767c726e183573d14	no	
+python_builder	sdk/firmware_builder/store.py	218dfe8919443d1c04e68342b42e41ed8fafca54	no	
+python_builder	sdk/firmware_builder/syx.py	2886257dd0c65d1ab69dadda839f8c5580baa7e6	no	
+ts_builder	src/engine/elektron/builder-bridge.ts	58e8e7ef0b92f682fc769affa9495e5332eb6c1b	no	
+ts_builder	src/engine/elektron/builder-catalog.ts	11301756f703afc353af32fa5c287cc193fd6f0a	no	
+ts_builder	src/engine/elektron/builder-client.ts	b05d51205bdd2461214c23b0f568dcee9d8f72fb	no	
+ts_builder	src/engine/elektron/builder-model.ts	aae5281dfbf420c41b1b5581c6734e30a297ccf1	no	
+ts_builder	src/engine/elektron/builder-protocol.ts	0f4c613d405327a4e9d96f733613acb3d82c7de8	no	
+ts_builder	src/engine/elektron/builder-service.ts	ed1570c056a3c84010fcb8ce9102acd8c2da71c8	no	
+ts_builder	src/engine/elektron/builder-steps.ts	bedeafe9304a5c0266561a616ee46f7e62366ae1	no	
+ts_builder	src/engine/elektron/builder-version.ts	4c297b6c882e5452b3ed9627761d4df1d203cc25	no	
+ts_builder	src/engine/elektron/builder-worker.ts	caba26cc7bbfaf78f4538309e4f292374c3e00e7	no	
+ts_builder	src/engine/elektron/builder.ts	ae200a51056cd7af3172fde19533dd9501ebb576	no	
+ts_builder	src/engine/elektron/bytes.ts	546e3a255d009f84101419050a4aff24589d424b	no	
+ts_builder	src/engine/elektron/devices.ts	514d2d5963d389513e1bf0c2d6c55c56b1402084	no	
+ts_builder	src/engine/elektron/dn2-link.ts	bc575449ac008bc3b8a24de2a0e1ff09c4c0fca1	no	
+ts_builder	src/engine/elektron/dsp-payloads.ts	f8e3797f85be4c878e81212dea8860b5245c5246	no	
+ts_builder	src/engine/elektron/elemod.ts	61e9fee52150b58ac96f7853a6e9184f4e864d6d	yes	// Semantics follow elekloader's format and linker (docs/FORMAT.md, link.py, elemod.py; GPL-2.0-or-later, by irpina)
+ts_builder	src/engine/elektron/firmware-build.ts	1b811cc5de879939e4219b890a6aff25f4ee35de	no	
+ts_builder	src/engine/elektron/firmware-formats.ts	ef344ee0600493600bba177610925a5b809a9a94	no	
+ts_builder	src/engine/elektron/mc-link.ts	4fdb06fbf02f05cf97b7f8c4e56715216b7f9930	no	
+ts_builder	src/engine/elektron/module-package.ts	cbbe7f018157b499dcfc822bcad3384e118376c3	no	
+ts_builder	src/engine/elektron/octatrack-container.ts	eace5382a448fb5868b2de80a2b16d1ccb0c0c6a	no	
+ts_builder	src/engine/elektron/package-linker.ts	af1fd2372ded3cff8bf026f509372692c404cab2	no	
+ts_builder	src/engine/elektron/py.ts	fd3367c30e917e0f2e30fbe336a9581d18bac7dc	no	
+ts_builder	src/engine/elektron/pyjson.ts	e1b5402023b945a1f3b833dcc01ea01e22a2e2eb	no	
+ts_builder	src/engine/elektron/store.ts	f7ae4b3a8e682ca3a838f52a8e3decffa225cafc	no	
+ts_builder	src/engine/elektron/syx-container.ts	c513f04de1d455457c04deda66c2100a93436cb2	no	
+ts_builder	src/engine/elektron/zip.ts	4e955f0ba68e73b81faeca11960df0f1f1cd52c6	no	
+ot_core	sdk/machines/octatrack/elekloader/core/bus.s	b08329b559fee821b88d1ba13857cc09e4c17b7d	no	
+ot_core	sdk/machines/octatrack/elekloader/core/core.s	b1839fb0b7b915a8c0e8ed5377a77908d3b77fe4	no	
+ot_core	sdk/machines/octatrack/elekloader/core/drawgate.s	87b5a9917bd0355987a59d53e8f44aa6a68d1d78	no	
+hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/core.s	af31509524b161aac52971a47610234a96c59fc7	no	
+hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/render.s	fdce86dfe796d9e781f0feb4b655139838623215	no	
+hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/settings.s	bf8c99abf778cda0d77f70991d8601663b8f27ff	no	
+hook_bus	sdk/machines/digitakt-ii/elekloader/core/core.s	af31509524b161aac52971a47610234a96c59fc7	no	
+hook_bus	sdk/machines/digitakt-ii/elekloader/core/fast.s	c3a812d2fbb678518757f71c7dd18056c825e838	no	
+hook_bus	sdk/machines/digitakt-ii/elekloader/core/settings.s	bf8c99abf778cda0d77f70991d8601663b8f27ff	no	
+hook_bus	sdk/machines/model-cycles/elekloader/core/core.s	af31509524b161aac52971a47610234a96c59fc7	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/finish.s	eedcdabe96406e69fa1fee0b123bdda56fac9557	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/load.s	ff3693f28a51261079dc782021598638a074bd4a	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/machines.c	8c2d81fb975e33dca862f0a80107a05527fbb52c	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/pages.s	9997de82e99f31704306e1bc686f06de3eaae0c4	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/route.s	5cc279a60674f08c3dae7eeb2d98b1481be9efab	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.c	22d23e421a956ee44a06134472090e14d30003f4	no	
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.s	db59be5b1c9d174e111a6ce405b1d8c4603f63c4	no	
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/load.h	775b2d3511b5f2f7f81886db2ec99d74f12d0707	no	
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/machines.h	3c2dbaf553a0d7dd5ce72b4c78718b2abae94e8d	no	
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/pages.h	b7723e000e8fd15614d91825d88f201d602ae262	no	
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/store.h	d2844d8572920ceb2722a1063ccba2f6c6295682	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/frame.s	fb89907ec74d37cad13cb29348caa36afc3465b7	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/fw.s	4010cfc287cda461deeccbf269f2a9739a842db9	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/leds.s	3b7f2e25c708ec8336424ff55b5d6ddcc5547ec9	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/personalize.s	f712bd5256a7772323dac13f5eb77b43b7ed545f	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	9b7dfe80a1d6281186d0f3da0ca1673130a8a531	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.s	5ee3de8a52a549a522a1d475e3a7a544f3e38f9b	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	0de716fbbb88c855f35dc665db8c721c9cdbcc18	no	
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	422b889471cbc526a2b03318a30f44ddb338eb2f	no	
+dt2_core	sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	451a5cf67c7484a8e9610568ef62d1c97b33aca1	no	
+mc_core	sdk/machines/model-cycles/elekloader/core-mc/boot.s	50ee7b4d0986fe1700421754b1d90e3313a793d1	no	
+mc_core	sdk/machines/model-cycles/elekloader/core-mc/fw.s	d9d57da8bbe191cdf0e34a3b7b3637d7803046dc	no	
+mc_core	sdk/machines/model-cycles/include/model-cycles/core.h	63d6cb82f1fe0d92503ec4d58a619833848c2900	no	
+mc_core	sdk/machines/model-cycles/include/model-cycles/core.inc	44c53ef7450827d5f6ff5c932cfbec49e70c1688	no	

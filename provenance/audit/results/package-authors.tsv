@@ -1,9 +1,9 @@
-mod_json	date	commit	committed_as	author_before	author_after
-sdk/machines/analog-four-mkii/elekloader/core-a4/mod.json	2026-12-01	06d8cf5ac4c06b3e0a1724d54240926f662a007f	Dylan Thomas		irpina, Iced-Cream
-sdk/machines/analog-rytm-mkii/elekloader/core-ar2/mod.json	2026-10-29	f86065bf214b1087ca5dad888ad8278acfff6776	stigmagit		irpina, Iced-Cream
-sdk/machines/analog-rytm-mkii/elekloader/core-ar2/mod.json	2026-11-28	80d98c2a8ec56ee05cdb6bae6020ef040651a472	repeat98	irpina, Iced-Cream	Jannik Aßfalg
-sdk/machines/digitakt-ii/elekloader/core-dt2/mod.json	2026-10-29	4801e991a5c8e2702b5cad2e3a012bdebd368218	Claude		irpina
-sdk/machines/digitakt-ii/elekloader/core-dt2/mod.json	2026-12-08	efd4814727ba5b0d065616d56e41b4b991c638f1	Jannik Aßfalg	irpina	Modwerk
-sdk/machines/model-cycles/elekloader/core-mc/mod.json	2026-11-23	f6e396b8ef7b333b95f4a360e7f31c38225d4435	durchgemacht		drumkilla
-sdk/machines/model-cycles/elekloader/core-mc/mod.json	2026-11-28	871513319b948060c731023e8af9b228244e7681	repeat98	drumkilla	Modwerk
-sdk/machines/octatrack/elekloader/core/mod.json	2026-11-28	ab3387d6035928f1a874e69acb44bb82db690a77	repeat98		Modwerk
+mod_json	date_utc	commit	committed_as	author_before	author_after
+sdk/machines/analog-four-mkii/elekloader/core-a4/mod.json	2026-12-01 03:07	06d8cf5ac4c06b3e0a1724d54240926f662a007f	Dylan Thomas		irpina, Iced-Cream
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/mod.json	2026-10-29 10:36	f86065bf214b1087ca5dad888ad8278acfff6776	stigmagit		irpina, Iced-Cream
+sdk/machines/analog-rytm-mkii/elekloader/core-ar2/mod.json	2026-11-28 18:44	80d98c2a8ec56ee05cdb6bae6020ef040651a472	repeat98	irpina, Iced-Cream	Jannik Aßfalg
+sdk/machines/digitakt-ii/elekloader/core-dt2/mod.json	2026-10-29 17:31	4801e991a5c8e2702b5cad2e3a012bdebd368218	Claude		irpina
+sdk/machines/digitakt-ii/elekloader/core-dt2/mod.json	2026-12-08 10:55	efd4814727ba5b0d065616d56e41b4b991c638f1	Jannik Aßfalg	irpina	Modwerk
+sdk/machines/model-cycles/elekloader/core-mc/mod.json	2026-11-23 19:47	f6e396b8ef7b333b95f4a360e7f31c38225d4435	durchgemacht		drumkilla
+sdk/machines/model-cycles/elekloader/core-mc/mod.json	2026-11-28 18:21	871513319b948060c731023e8af9b228244e7681	repeat98	drumkilla	Modwerk
+sdk/machines/octatrack/elekloader/core/mod.json	2026-11-28 09:05	ab3387d6035928f1a874e69acb44bb82db690a77	repeat98		Modwerk

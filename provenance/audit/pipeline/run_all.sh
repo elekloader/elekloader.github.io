@@ -13,6 +13,8 @@ python score.py "$WORK"
 python direction.py "$WORK"
 python components.py
 python records.py "$WORK"
+python robustness.py "$WORK"
+python mirror.py "$WORK"
 python chart.py light && python chart.py dark
 ( cd ../results && sha256sum *.tsv > SHA256SUMS )
 echo "done: compare ../results/SHA256SUMS with the published one"

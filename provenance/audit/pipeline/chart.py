@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The chart on the provenance page, drawn from results/components.tsv and results/credit-headers.tsv.
+"""The chart on the provenance page, drawn from results/components.tsv, credit-headers.tsv and robustness.tsv.
 
     python chart.py light|dark
 
@@ -49,12 +49,13 @@ def row(cid):
     return (c["label"], detail, w, r, credit)
 
 
-relabelled = sorted(["python_builder", "ts_builder", "ot_core", "hook_bus", "rytm_core", "dt2_core", "mc_core", "codec"],
-                    key=lambda i: -float(comps[i]["el_raw"]))
+by_kind = lambda kind: sorted((i for i in comps if comps[i]["kind"] == kind), key=lambda i: -float(comps[i]["el_raw"]))
+langs = [r for r in read_tsv("robustness.tsv") if r["group"].startswith("rest: ") and r["variant"] == "12 tokens (published)"]
+lo_hi = lambda k: (round(min(float(r[k]) for r in langs) * 100), round(max(float(r[k]) for r in langs) * 100))
 sections = [
-    ("COPIED, WITH CREDIT", [row(i) for i in ("a4_core", "machine_pages")]),
-    ("REWRITTEN AND RELABELLED “MODWERK’S OWN”", [row(i) for i in relabelled]),
-    ("MOSTLY MODWERK’S OWN", [row(i) for i in ("dt1_base", "dn1_base")]),
+    ("COPIED, WITH CREDIT", [row(i) for i in by_kind("credited copy")]),
+    ("REWRITTEN AND RELABELLED “MODWERK’S OWN”", [row(i) for i in by_kind("relabelled")]),
+    ("NOT COUNTED AGAINST MODWERK", [row(i) for i in by_kind("not counted")]),
     ("FOR COMPARISON", [row("rest")]),
 ]
 
@@ -110,10 +111,11 @@ handles = [Line2D([], [], marker="o", ls="", color=WRITTEN, markersize=9, label=
            Line2D([], [], marker="D", ls="", color=RENAMED, markersize=8.5, label="Names removed (catches renamed copies)")]
 fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.335, 0.872), ncol=2, frameon=False, fontsize=10,
            labelcolor=INK, handletextpad=0.4, columnspacing=1.6)
+(w0, w1), (r0, r1) = lo_hi("el_raw"), lo_hi("el_renamed")
 fig.text(0.04, 0.025,
          "Data: git history of repeat98/modwerk and elekloader/elekloader (all branches, tags and pull-request heads). A token counts as matching if it sits\n"
-         "in a run of ≥12 tokens also found in elekloader; comments stripped; test files left out. Components are fixed by the commits that imported or\n"
-         "relabelled them; only code that went from elekloader to Modwerk is shown. How to repeat it: elekloader.github.io/provenance/audit/",
+         "in a run of ≥12 tokens also found in elekloader; comments stripped; test files left out. Components are fixed by path before scoring. Split by language,\n"
+         f"all other Modwerk code scores {w0}–{w1}% as written and {r0}–{r1}% with names removed. Scripts, inputs and robustness checks: elekloader.github.io/provenance/audit/",
          fontsize=8, color=INK2, va="bottom", linespacing=1.45)
 out = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
                    "modwerk-elekloader-provenance" + ("-dark" if THEME == "dark" else "") + ".png")

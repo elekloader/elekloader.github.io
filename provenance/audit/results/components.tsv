@@ -1,14 +1,14 @@
-id	label	kind	files	tokens	el_raw	el_renamed	dk_raw	share_of_modwerk	tests_left_out	files_modwerk_had_first
-a4_core	Analog Four MKII core	credited copy	18	31149	1.0000	1.0000	0.0486	0.0047	0	0
-machine_pages	Digitakt mk1 machine-pages	credited copy	3	3495	0.9877	0.9920	0.1064	0.0005	0	0
-python_builder	Python firmware builder	relabelled	29	39864	0.6938	0.9466	0.0169	0.0060	0	0
-ts_builder	TypeScript firmware builder	relabelled	26	57629	0.4901	0.8096	0.0335	0.0087	0	0
-ot_core	Octatrack core	relabelled	3	591	0.5652	0.6734	0.1980	0.0001	0	0
-hook_bus	Hook bus (Digitakt II, Rytm, Model:Cycles)	relabelled	4	1174	0.3433	0.4106	0.1184	0.0002	0	0
-rytm_core	Analog Rytm MKII core	relabelled	11	8863	0.3018	0.6127	0.0413	0.0013	1	0
-dt2_core	Digitakt II core	relabelled	9	4189	0.2934	0.6696	0.0709	0.0006	1	0
-mc_core	Model:Cycles core	relabelled	4	697	0.6557	0.7417	0.0201	0.0001	0	0
-codec	Firmware codec	relabelled	10	11776	0.1930	0.5229	0.0315	0.0018	1	0
-dt1_base	Digitakt mk1 base 5.0	mostly Modwerk's own	6	4376	0.2022	0.6556	0.0727	0.0007	1	0
-dn1_base	Digitone mk1 base 3.0	mostly Modwerk's own	7	4978	0.1607	0.6487	0.0912	0.0007	1	0
-rest	All other Modwerk code	comparison	3993	6386473	0.0296	0.2805	0.0237	0.9603	0	0
+id	label	kind	files	paths	tokens	el_raw	el_renamed	dk_raw	share_of_modwerk	tests_left_out	el_raw_elekloader_first	shared_runs	elekloader_first_runs	modwerk_first_runs	files_elekloader_first	files_modwerk_first	files_mixed	files_little_shared
+a4_core	Analog Four MKII core	credited copy	18	18	31149	1.0000	1.0000	0.0486	0.0047	0	0.9952	30951	30022	929	17	0	1	0
+machine_pages	Digitakt mk1 machine-pages	credited copy	3	3	3495	0.9877	0.9920	0.1064	0.0005	0	0.9122	3397	2823	574	2	0	1	0
+python_builder	Python firmware builder	relabelled	29	29	39864	0.6938	0.9466	0.0169	0.0060	0	0.6926	18463	18433	30	21	0	4	4
+ts_builder	TypeScript firmware builder	relabelled	26	26	57629	0.4901	0.8096	0.0335	0.0087	0	0.4598	18663	17355	1308	20	0	3	3
+ot_core	Octatrack core	relabelled	3	3	591	0.5652	0.6734	0.1980	0.0001	0	0.5110	176	131	45	1	0	1	1
+hook_bus	Hook bus (Digitakt II, Rytm, Model:Cycles)	relabelled	4	7	1174	0.3433	0.4106	0.1184	0.0002	0	0.3083	170	116	54	2	0	2	0
+rytm_core	Analog Rytm MKII core	relabelled	11	11	8863	0.3018	0.6127	0.0413	0.0013	1	0.2695	1248	1080	168	6	0	2	3
+dt2_core	Digitakt II core	relabelled	9	9	4189	0.2934	0.6696	0.0709	0.0006	1	0.2387	529	365	164	5	1	3	0
+mc_core	Model:Cycles core	relabelled	4	4	697	0.6557	0.7417	0.0201	0.0001	0	0.6557	381	381	0	3	0	0	1
+codec	Firmware codec	not counted	10	10	11776	0.1930	0.5229	0.0315	0.0018	1	0.1156	981	560	421	4	2	1	3
+dt1_base	Digitakt mk1 base 5.0	not counted	6	6	4376	0.2022	0.6556	0.0727	0.0007	1	0.1446	330	170	160	0	0	2	4
+dn1_base	Digitone mk1 base 3.0	not counted	7	7	4978	0.1607	0.6487	0.0912	0.0007	1	0.1047	389	126	263	0	0	2	5
+rest	All other Modwerk code	comparison	3993	4087	6386473	0.0296	0.2805	0.0237	0.9603	0					13	61	26	137

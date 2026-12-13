@@ -1,131 +1,131 @@
-component	path	tokens	el_raw	el_renamed
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/dests.c	3744	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/dests.s	798	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/lock.c	1212	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/midi.c	1027	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/midi.s	195	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/pages.s	1327	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/rows.c	8987	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/rows.s	1511	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/store.c	5655	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/store.s	355	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/value.c	4830	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-ar2/finish.s	52	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core-ar2/load.s	122	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core/core.s	454	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core/render.s	126	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/elekloader/core/settings.s	400	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/include/analog-four-mk2/pages.h	200	1.0000	1.0000
-a4_core	sdk/machines/analog-four-mkii/include/analog-four-mk2/store.h	154	1.0000	1.0000
-machine_pages	sdk/digitakt/dependencies/machine-pages/src/digitakt-mk1/core3.h	559	1.0000	1.0000
-machine_pages	sdk/digitakt/dependencies/machine-pages/src/pages.c	1616	0.9740	0.9827
-machine_pages	sdk/digitakt/dependencies/machine-pages/src/pages.s	1320	0.9992	1.0000
-python_builder	sdk/firmware_builder/__init__.py	4	0.0000	0.0000
-python_builder	sdk/firmware_builder/codec/__init__.py	1	0.0000	0.0000
-python_builder	sdk/firmware_builder/codec/aplib.py	44	0.3409	0.4091
-python_builder	sdk/firmware_builder/codec/elz.py	44	0.3409	0.4091
-python_builder	sdk/firmware_builder/codec/transport.py	44	0.3409	0.4091
-python_builder	sdk/firmware_builder/devices/__init__.py	820	0.5122	0.7817
-python_builder	sdk/firmware_builder/devices/analog_four_mk2.py	143	1.0000	1.0000
-python_builder	sdk/firmware_builder/devices/analog_rytm_mk2.py	173	0.9884	1.0000
-python_builder	sdk/firmware_builder/devices/digitakt_mk1.py	204	0.9706	0.9706
-python_builder	sdk/firmware_builder/devices/digitakt_mk2.py	179	0.9665	0.9665
-python_builder	sdk/firmware_builder/devices/digitone_mk1.py	215	0.9581	1.0000
-python_builder	sdk/firmware_builder/devices/model_cycles.py	189	0.9947	1.0000
-python_builder	sdk/firmware_builder/devices/model_samples.py	135	0.7556	1.0000
-python_builder	sdk/firmware_builder/devices/octatrack.py	305	0.9770	0.9770
-python_builder	sdk/firmware_builder/dsp.py	316	0.3101	0.9146
-python_builder	sdk/firmware_builder/elek.py	2431	0.7882	0.9679
-python_builder	sdk/firmware_builder/elemod.py	3345	0.6155	0.9516
-python_builder	sdk/firmware_builder/formats.py	850	0.6765	0.9306
-python_builder	sdk/firmware_builder/isa/__init__.py	1	0.0000	0.0000
-python_builder	sdk/firmware_builder/isa/coldfire.py	44	0.3409	0.4091
-python_builder	sdk/firmware_builder/link.py	6903	0.6849	0.9699
-python_builder	sdk/firmware_builder/mkmod.py	233	0.5322	0.9957
-python_builder	sdk/firmware_builder/patch.py	1909	0.7936	0.9602
-python_builder	sdk/firmware_builder/sdk/__init__.py	1	0.0000	0.0000
-python_builder	sdk/firmware_builder/sdk/build.py	4576	0.7616	0.9360
-python_builder	sdk/firmware_builder/sdk/elf.py	756	0.4339	0.9259
-python_builder	sdk/firmware_builder/sdk/octabam.py	10033	0.6866	0.9502
-python_builder	sdk/firmware_builder/store.py	3528	0.6891	0.9371
-python_builder	sdk/firmware_builder/syx.py	2438	0.6362	0.9434
-ts_builder	src/engine/elektron/builder-bridge.ts	1835	0.8218	0.9771
-ts_builder	src/engine/elektron/builder-catalog.ts	1333	0.8942	0.9715
-ts_builder	src/engine/elektron/builder-client.ts	780	0.9577	0.9795
-ts_builder	src/engine/elektron/builder-model.ts	3098	0.7046	0.9577
-ts_builder	src/engine/elektron/builder-protocol.ts	579	1.0000	1.0000
-ts_builder	src/engine/elektron/builder-service.ts	726	0.8939	0.9573
-ts_builder	src/engine/elektron/builder-steps.ts	801	0.7940	0.9101
-ts_builder	src/engine/elektron/builder-version.ts	5	0.0000	0.0000
-ts_builder	src/engine/elektron/builder-worker.ts	395	0.9620	0.9620
-ts_builder	src/engine/elektron/builder.ts	74	0.6622	0.6622
-ts_builder	src/engine/elektron/bytes.ts	1658	0.4439	0.8239
-ts_builder	src/engine/elektron/devices.ts	1830	0.8661	0.9295
-ts_builder	src/engine/elektron/dn2-link.ts	963	0.0135	0.4569
-ts_builder	src/engine/elektron/dsp-payloads.ts	395	0.3899	0.9190
-ts_builder	src/engine/elektron/elemod.ts	10599	0.1502	0.5799
-ts_builder	src/engine/elektron/firmware-build.ts	1723	0.5067	0.8149
-ts_builder	src/engine/elektron/firmware-formats.ts	993	0.6425	0.8711
-ts_builder	src/engine/elektron/mc-link.ts	3223	0.0245	0.4834
-ts_builder	src/engine/elektron/module-package.ts	4264	0.6867	0.9193
-ts_builder	src/engine/elektron/octatrack-container.ts	2989	0.5323	0.9271
-ts_builder	src/engine/elektron/package-linker.ts	8721	0.6034	0.9540
-ts_builder	src/engine/elektron/py.ts	1635	0.4037	0.6006
-ts_builder	src/engine/elektron/pyjson.ts	1420	0.2183	0.6070
-ts_builder	src/engine/elektron/store.ts	3785	0.5139	0.8626
-ts_builder	src/engine/elektron/syx-container.ts	2938	0.4462	0.8952
-ts_builder	src/engine/elektron/zip.ts	867	0.7393	0.9389
-ot_core	sdk/machines/octatrack/elekloader/core/bus.s	345	0.6928	0.8203
-ot_core	sdk/machines/octatrack/elekloader/core/core.s	214	0.4439	0.5374
-ot_core	sdk/machines/octatrack/elekloader/core/drawgate.s	32	0.0000	0.0000
-hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/core.s	562	0.3879	0.5267
-hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/render.s	127	0.6142	0.6142
-hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/settings.s	363	0.2479	0.2507
-hook_bus	sdk/machines/digitakt-ii/elekloader/core/fast.s	122	0.1393	0.1393
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/finish.s	67	0.7761	0.7761
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/load.s	123	0.0000	0.4797
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/machines.c	465	0.0387	0.5011
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/pages.s	1315	0.3057	0.4624
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/route.s	399	0.2982	0.5363
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.c	5710	0.2676	0.6459
-rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.s	233	0.0515	0.1159
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/load.h	18	1.0000	1.0000
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/machines.h	175	1.0000	1.0000
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/pages.h	202	1.0000	1.0000
-rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/store.h	156	0.9551	0.9872
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/frame.s	102	0.1667	0.1667
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/fw.s	35	1.0000	1.0000
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/leds.s	97	0.6289	0.7423
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/personalize.s	68	0.5441	0.5441
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	697	0.2353	0.6772
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.s	92	0.4457	0.7065
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	2652	0.1825	0.6373
-dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	281	0.8470	0.8968
-dt2_core	sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	165	0.9212	1.0000
-mc_core	sdk/machines/model-cycles/elekloader/core-mc/boot.s	52	1.0000	1.0000
-mc_core	sdk/machines/model-cycles/elekloader/core-mc/fw.s	115	0.0000	0.1565
-mc_core	sdk/machines/model-cycles/include/model-cycles/core.h	490	0.7449	0.8306
-mc_core	sdk/machines/model-cycles/include/model-cycles/core.inc	40	1.0000	1.0000
-codec	sdk/firmware_codec/__init__.py	629	0.0254	0.4690
-codec	sdk/firmware_codec/aplib.py	792	0.0328	0.3813
-codec	sdk/firmware_codec/coldfire.py	3093	0.1536	0.4539
-codec	sdk/firmware_codec/elz.py	435	0.3839	0.6046
-codec	sdk/firmware_codec/transport.py	533	0.1276	0.5084
-codec	src/engine/elektron/codec/coldfire-kit.ts	140	0.3714	0.6857
-codec	src/engine/elektron/codec/coldfire.ts	3941	0.2202	0.5450
-codec	src/engine/elektron/codec/depack.ts	641	0.5694	0.7722
-codec	src/engine/elektron/codec/pack.ts	995	0.0613	0.5256
-codec	src/engine/elektron/codec/transport.ts	577	0.3033	0.6256
-dt1_base	sdk/machines/digitakt/base/base.h	405	0.0617	0.6198
-dt1_base	sdk/machines/digitakt/base/machines.c	550	0.0545	0.5927
-dt1_base	sdk/machines/digitakt/base/machines.s	853	0.3154	0.6471
-dt1_base	sdk/machines/digitakt/base/pages.c	1551	0.0638	0.6325
-dt1_base	sdk/machines/digitakt/base/pages.s	968	0.4773	0.7707
-dt1_base	sdk/machines/digitakt/base/resumes.s	49	0.0000	0.2653
-dn1_base	sdk/machines/digitone/base/audio.c	559	0.0215	0.6852
-dn1_base	sdk/machines/digitone/base/base.h	476	0.1387	0.4328
-dn1_base	sdk/machines/digitone/base/menu.c	1101	0.0500	0.6585
-dn1_base	sdk/machines/digitone/base/pages.c	613	0.0196	0.5269
-dn1_base	sdk/machines/digitone/base/params.c	306	0.0000	0.5817
-dn1_base	sdk/machines/digitone/base/projdata.c	941	0.0489	0.6419
-dn1_base	sdk/machines/digitone/base/sites.s	982	0.6202	0.8248
+component	path	blob	tokens	el_raw	el_renamed	elekloader_first_as_written	shared_runs	elekloader_first_runs	modwerk_first_runs	order
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/dests.c	494dd60ba97cc4e2f7d1bd28972ec7d519f8ee6b	3744	1.0000	1.0000	1.0000	3733	3684	49	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/dests.s	833d78fbfb6a01abf9432e929964ac162d52ec82	798	1.0000	1.0000	0.9749	787	682	105	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/lock.c	899de92803243c7dd9d6ad37264b5fdea260ff68	1212	1.0000	1.0000	0.9959	1201	1183	18	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/midi.c	1658e07428e9aabf297882bab64cd6d1dea82403	1027	1.0000	1.0000	1.0000	1016	1008	8	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/midi.s	c03f48d407969983b23a4992497990c8affe8bd5	195	1.0000	1.0000	0.7128	184	95	89	mixed
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/pages.s	d1ef48ae8a808b19bf72bf789ee70594b38da9f8	1327	1.0000	1.0000	0.9849	1316	1214	102	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/rows.c	90f9169ba36e30ef7f92e0fb5a246d92d7485b86	8987	1.0000	1.0000	1.0000	8976	8878	98	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/rows.s	eea97a5ba2cbd104477b1f092ba143e41f2f55d5	1511	1.0000	1.0000	0.9848	1500	1249	251	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/store.c	3c70dd6129987adc4c85c7aedf097abe1730495a	5655	1.0000	1.0000	0.9956	5644	5569	75	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/store.s	e4541d3a85edefb84e00c31dd562a7507752e53a	355	1.0000	1.0000	1.0000	344	261	83	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-a4/value.c	24bd69a29162f66a54c501f1ce12b69d66b56ff3	4830	1.0000	1.0000	1.0000	4819	4768	51	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-ar2/finish.s	e3dad5a71272ca6f37f7743dd51e309032a9fd1c	52	1.0000	1.0000	1.0000	41	41	0	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core-ar2/load.s	e4a51ff3078452f74f750d6ad467697dd6d77e65	122	1.0000	1.0000	1.0000	111	111	0	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core/core.s	37d3eb90dc3a7b9bf2ccea565c2e613f8b279b0d	454	1.0000	1.0000	1.0000	443	443	0	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core/render.s	8cb2c157e7e45cb15117a9f5f8be23b139fc96c7	126	1.0000	1.0000	1.0000	115	115	0	elekloader first
+a4_core	sdk/machines/analog-four-mkii/elekloader/core/settings.s	bc105e884539dc13d70a572c61188a344aba998d	400	1.0000	1.0000	1.0000	389	389	0	elekloader first
+a4_core	sdk/machines/analog-four-mkii/include/analog-four-mk2/pages.h	8da07cbac7efc786d287c24915ea1d6a6357ff72	200	1.0000	1.0000	1.0000	189	189	0	elekloader first
+a4_core	sdk/machines/analog-four-mkii/include/analog-four-mk2/store.h	231513c1bda4f40a330cfc2c6eff17a5ae608797	154	1.0000	1.0000	1.0000	143	143	0	elekloader first
+machine_pages	sdk/digitakt/dependencies/machine-pages/src/digitakt-mk1/core3.h	c3169be821458ea7b14c294ff74c8f8d3e1ecee5	559	1.0000	1.0000	1.0000	548	548	0	elekloader first
+machine_pages	sdk/digitakt/dependencies/machine-pages/src/pages.c	7189760f1254540b2c146fbafe69cc76a21fb613	1616	0.9740	0.9827	0.9623	1552	1497	55	elekloader first
+machine_pages	sdk/digitakt/dependencies/machine-pages/src/pages.s	f4c93ed4e0e203df88b38ceff8e4e5c8b77705a4	1320	0.9992	1.0000	0.8136	1297	778	519	mixed
+python_builder	sdk/firmware_builder/__init__.py	0bd0c27eb41ad9991118f52abdd4bfeebfe845bc	4	0.0000	0.0000	0.0000	0	0	0	little shared as written
+python_builder	sdk/firmware_builder/codec/__init__.py	df7c10518ffbe4e5e4efccd648c3358b278934b1	1	0.0000	0.0000	0.0000	0	0	0	little shared as written
+python_builder	sdk/firmware_builder/codec/aplib.py	4b851fe24319c5bc78e9f74038ffc21fd55a4d0a	44	0.3409	0.4091	0.2955	4	2	2	mixed
+python_builder	sdk/firmware_builder/codec/elz.py	32aa69f6b66ed666704858a44b945e9a2e84b896	44	0.3409	0.4091	0.2955	4	2	2	mixed
+python_builder	sdk/firmware_builder/codec/transport.py	93021d1af18dacd1aa48e4f143035d4042891cce	44	0.3409	0.4091	0.2955	4	2	2	mixed
+python_builder	sdk/firmware_builder/devices/__init__.py	fa1829dd786c2dca775ce399c503e6a82da24ba5	820	0.5122	0.7817	0.5122	277	277	0	elekloader first
+python_builder	sdk/firmware_builder/devices/analog_four_mk2.py	7b1b63b2ffc479d4d530628d631452b63175f238	143	1.0000	1.0000	1.0000	132	132	0	elekloader first
+python_builder	sdk/firmware_builder/devices/analog_rytm_mk2.py	ab752a4006ee5e49be9a49745ca6d23c5403b76b	173	0.9884	1.0000	0.9884	149	149	0	elekloader first
+python_builder	sdk/firmware_builder/devices/digitakt_mk1.py	4f35a8e5e063f500047f2ea6273988c3d2e902ac	204	0.9706	0.9706	0.9706	176	176	0	elekloader first
+python_builder	sdk/firmware_builder/devices/digitakt_mk2.py	4e1c6467e4db2061f47f71aa632f7a57235410b5	179	0.9665	0.9665	0.9665	150	150	0	elekloader first
+python_builder	sdk/firmware_builder/devices/digitone_mk1.py	2739c4f22b46ad064515094c008990c9b13c20f7	215	0.9581	1.0000	0.9581	184	184	0	elekloader first
+python_builder	sdk/firmware_builder/devices/model_cycles.py	1d6802e65d95b8b41f030bcfc9ec53ba5a6b88e0	189	0.9947	1.0000	0.9947	155	155	0	elekloader first
+python_builder	sdk/firmware_builder/devices/model_samples.py	88a22c79660764b6ee3193e12d78b381851f35c3	135	0.7556	1.0000	0.7556	80	80	0	elekloader first
+python_builder	sdk/firmware_builder/devices/octatrack.py	9db3996e357f3896879f8822adfda9013b6854d7	305	0.9770	0.9770	0.9770	276	276	0	elekloader first
+python_builder	sdk/firmware_builder/dsp.py	a05d7e11204b0f0ea1e5b33b9a64e079e5f18218	316	0.3101	0.9146	0.2975	43	39	4	elekloader first
+python_builder	sdk/firmware_builder/elek.py	89b623838491c7dd5521bc0e188af899cf62554e	2431	0.7882	0.9679	0.7882	1459	1459	0	elekloader first
+python_builder	sdk/firmware_builder/elemod.py	4017cb58ede6f28d6fa0d7048b4f96c9d519c635	3345	0.6155	0.9516	0.6155	1224	1224	0	elekloader first
+python_builder	sdk/firmware_builder/formats.py	e3520a63d5e10e56ea63bda2e7255aa176705026	850	0.6765	0.9306	0.6765	443	443	0	elekloader first
+python_builder	sdk/firmware_builder/isa/__init__.py	72ea69d31a1d4dcec75d8a4d5e86ca40350445ed	1	0.0000	0.0000	0.0000	0	0	0	little shared as written
+python_builder	sdk/firmware_builder/isa/coldfire.py	4c51c72aa9a61a794df06cc9b45cd5fc508ece1f	44	0.3409	0.4091	0.2955	4	2	2	mixed
+python_builder	sdk/firmware_builder/link.py	dba3e234eeb407a03a289138c1cb62e6bc5739d0	6903	0.6849	0.9699	0.6848	3005	3004	1	elekloader first
+python_builder	sdk/firmware_builder/mkmod.py	ed341761030f3a5fdc89166a6f502db78f38afd7	233	0.5322	0.9957	0.5322	58	58	0	elekloader first
+python_builder	sdk/firmware_builder/patch.py	2015d02b06c6a4af23584dcadf4420ca889393f8	1909	0.7936	0.9602	0.7936	1129	1129	0	elekloader first
+python_builder	sdk/firmware_builder/sdk/__init__.py	e937074acc2b63d5ce3e551a0ff58a8681f69206	1	0.0000	0.0000	0.0000	0	0	0	little shared as written
+python_builder	sdk/firmware_builder/sdk/build.py	bbcdbe79f0712925c2a9146b5b9de3223a679ddf	4576	0.7616	0.9360	0.7566	2525	2511	14	elekloader first
+python_builder	sdk/firmware_builder/sdk/elf.py	e9bb868f7d936bcaa66f0c4081aab6b7c7753f23	756	0.4339	0.9259	0.4339	207	207	0	elekloader first
+python_builder	sdk/firmware_builder/sdk/octabam.py	19859d84556f8b380082391767c726e183573d14	10033	0.6866	0.9502	0.6866	4199	4199	0	elekloader first
+python_builder	sdk/firmware_builder/store.py	218dfe8919443d1c04e68342b42e41ed8fafca54	3528	0.6891	0.9371	0.6851	1542	1539	3	elekloader first
+python_builder	sdk/firmware_builder/syx.py	2886257dd0c65d1ab69dadda839f8c5580baa7e6	2438	0.6362	0.9434	0.6362	1034	1034	0	elekloader first
+ts_builder	src/engine/elektron/builder-bridge.ts	58e8e7ef0b92f682fc769affa9495e5332eb6c1b	1835	0.8218	0.9771	0.8196	1146	1123	23	elekloader first
+ts_builder	src/engine/elektron/builder-catalog.ts	11301756f703afc353af32fa5c287cc193fd6f0a	1333	0.8942	0.9715	0.8942	887	877	10	elekloader first
+ts_builder	src/engine/elektron/builder-client.ts	b05d51205bdd2461214c23b0f568dcee9d8f72fb	780	0.9577	0.9795	0.8500	692	518	174	mixed
+ts_builder	src/engine/elektron/builder-model.ts	aae5281dfbf420c41b1b5581c6734e30a297ccf1	3098	0.7046	0.9577	0.7034	1523	1518	5	elekloader first
+ts_builder	src/engine/elektron/builder-protocol.ts	0f4c613d405327a4e9d96f733613acb3d82c7de8	579	1.0000	1.0000	0.9879	568	526	42	elekloader first
+ts_builder	src/engine/elektron/builder-service.ts	ed1570c056a3c84010fcb8ce9102acd8c2da71c8	726	0.8939	0.9573	0.8939	528	524	4	elekloader first
+ts_builder	src/engine/elektron/builder-steps.ts	bedeafe9304a5c0266561a616ee46f7e62366ae1	801	0.7940	0.9101	0.7253	481	416	65	elekloader first
+ts_builder	src/engine/elektron/builder-version.ts	4c297b6c882e5452b3ed9627761d4df1d203cc25	5	0.0000	0.0000	0.0000	0	0	0	little shared as written
+ts_builder	src/engine/elektron/builder-worker.ts	caba26cc7bbfaf78f4538309e4f292374c3e00e7	395	0.9620	0.9620	0.8557	369	274	95	mixed
+ts_builder	src/engine/elektron/builder.ts	ae200a51056cd7af3172fde19533dd9501ebb576	74	0.6622	0.6622	0.6622	27	27	0	elekloader first
+ts_builder	src/engine/elektron/bytes.ts	546e3a255d009f84101419050a4aff24589d424b	1658	0.4439	0.8239	0.4276	397	366	31	elekloader first
+ts_builder	src/engine/elektron/devices.ts	514d2d5963d389513e1bf0c2d6c55c56b1402084	1830	0.8661	0.9295	0.8514	1255	1190	65	elekloader first
+ts_builder	src/engine/elektron/dn2-link.ts	bc575449ac008bc3b8a24de2a0e1ff09c4c0fca1	963	0.0135	0.4569	0.0135	2	2	0	little shared as written
+ts_builder	src/engine/elektron/dsp-payloads.ts	f8e3797f85be4c878e81212dea8860b5245c5246	395	0.3899	0.9190	0.3494	98	81	17	elekloader first
+ts_builder	src/engine/elektron/elemod.ts	61e9fee52150b58ac96f7853a6e9184f4e864d6d	10599	0.1502	0.5799	0.0442	663	216	447	mixed
+ts_builder	src/engine/elektron/firmware-build.ts	1b811cc5de879939e4219b890a6aff25f4ee35de	1723	0.5067	0.8149	0.5044	522	513	9	elekloader first
+ts_builder	src/engine/elektron/firmware-formats.ts	ef344ee0600493600bba177610925a5b809a9a94	993	0.6425	0.8711	0.6365	398	385	13	elekloader first
+ts_builder	src/engine/elektron/mc-link.ts	4fdb06fbf02f05cf97b7f8c4e56715216b7f9930	3223	0.0245	0.4834	0.0208	24	23	1	little shared as written
+ts_builder	src/engine/elektron/module-package.ts	cbbe7f018157b499dcfc822bcad3384e118376c3	4264	0.6867	0.9193	0.6581	1847	1746	101	elekloader first
+ts_builder	src/engine/elektron/octatrack-container.ts	eace5382a448fb5868b2de80a2b16d1ccb0c0c6a	2989	0.5323	0.9271	0.5263	1031	1021	10	elekloader first
+ts_builder	src/engine/elektron/package-linker.ts	af1fd2372ded3cff8bf026f509372692c404cab2	8721	0.6034	0.9540	0.5859	3374	3217	157	elekloader first
+ts_builder	src/engine/elektron/py.ts	fd3367c30e917e0f2e30fbe336a9581d18bac7dc	1635	0.4037	0.6006	0.4037	363	363	0	elekloader first
+ts_builder	src/engine/elektron/pyjson.ts	e1b5402023b945a1f3b833dcc01ea01e22a2e2eb	1420	0.2183	0.6070	0.2169	124	119	5	elekloader first
+ts_builder	src/engine/elektron/store.ts	f7ae4b3a8e682ca3a838f52a8e3decffa225cafc	3785	0.5139	0.8626	0.5094	1029	1003	26	elekloader first
+ts_builder	src/engine/elektron/syx-container.ts	c513f04de1d455457c04deda66c2100a93436cb2	2938	0.4462	0.8952	0.4398	784	776	8	elekloader first
+ts_builder	src/engine/elektron/zip.ts	4e955f0ba68e73b81faeca11960df0f1f1cd52c6	867	0.7393	0.9389	0.7393	531	531	0	elekloader first
+ot_core	sdk/machines/octatrack/elekloader/core/bus.s	b08329b559fee821b88d1ba13857cc09e4c17b7d	345	0.6928	0.8203	0.6841	125	98	27	elekloader first
+ot_core	sdk/machines/octatrack/elekloader/core/core.s	b1839fb0b7b915a8c0e8ed5377a77908d3b77fe4	214	0.4439	0.5374	0.3084	51	33	18	mixed
+ot_core	sdk/machines/octatrack/elekloader/core/drawgate.s	87b5a9917bd0355987a59d53e8f44aa6a68d1d78	32	0.0000	0.0000	0.0000	0	0	0	little shared as written
+hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/core.s	af31509524b161aac52971a47610234a96c59fc7	562	0.3879	0.5267	0.3185	83	36	47	mixed
+hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/render.s	fdce86dfe796d9e781f0feb4b655139838623215	127	0.6142	0.6142	0.6142	45	45	0	elekloader first
+hook_bus	sdk/machines/analog-rytm-mkii/elekloader/core/settings.s	bf8c99abf778cda0d77f70991d8601663b8f27ff	363	0.2479	0.2507	0.2479	36	31	5	elekloader first
+hook_bus	sdk/machines/digitakt-ii/elekloader/core/fast.s	c3a812d2fbb678518757f71c7dd18056c825e838	122	0.1393	0.1393	0.1230	6	4	2	mixed
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/finish.s	eedcdabe96406e69fa1fee0b123bdda56fac9557	67	0.7761	0.7761	0.7761	41	41	0	elekloader first
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/load.s	ff3693f28a51261079dc782021598638a074bd4a	123	0.0000	0.4797	0.0000	0	0	0	little shared as written
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/machines.c	8c2d81fb975e33dca862f0a80107a05527fbb52c	465	0.0387	0.5011	0.0387	7	7	0	little shared as written
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/pages.s	9997de82e99f31704306e1bc686f06de3eaae0c4	1315	0.3057	0.4624	0.2312	156	83	73	mixed
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/route.s	5cc279a60674f08c3dae7eeb2d98b1481be9efab	399	0.2982	0.5363	0.2030	36	15	21	mixed
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.c	22d23e421a956ee44a06134472090e14d30003f4	5710	0.2676	0.6459	0.2412	518	444	74	elekloader first
+rytm_core	sdk/machines/analog-rytm-mkii/elekloader/core-ar2/store.s	db59be5b1c9d174e111a6ce405b1d8c4603f63c4	233	0.0515	0.1159	0.0515	1	1	0	little shared as written
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/load.h	775b2d3511b5f2f7f81886db2ec99d74f12d0707	18	1.0000	1.0000	1.0000	7	7	0	elekloader first
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/machines.h	3c2dbaf553a0d7dd5ce72b4c78718b2abae94e8d	175	1.0000	1.0000	1.0000	164	164	0	elekloader first
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/pages.h	b7723e000e8fd15614d91825d88f201d602ae262	202	1.0000	1.0000	1.0000	191	191	0	elekloader first
+rytm_core	sdk/machines/analog-rytm-mkii/include/analog-rytm-mk2/store.h	d2844d8572920ceb2722a1063ccba2f6c6295682	156	0.9551	0.9872	0.9551	127	127	0	elekloader first
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/frame.s	fb89907ec74d37cad13cb29348caa36afc3465b7	102	0.1667	0.1667	0.1176	6	1	5	Modwerk first
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/fw.s	4010cfc287cda461deeccbf269f2a9739a842db9	35	1.0000	1.0000	1.0000	24	24	0	elekloader first
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/leds.s	3b7f2e25c708ec8336424ff55b5d6ddcc5547ec9	97	0.6289	0.7423	0.5979	26	18	8	mixed
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/personalize.s	f712bd5256a7772323dac13f5eb77b43b7ed545f	68	0.5441	0.5441	0.5000	15	12	3	elekloader first
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.c	9b7dfe80a1d6281186d0f3da0ca1673130a8a531	697	0.2353	0.6772	0.2138	48	44	4	elekloader first
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/rows.s	5ee3de8a52a549a522a1d475e3a7a544f3e38f9b	92	0.4457	0.7065	0.4348	13	12	1	elekloader first
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.c	0de716fbbb88c855f35dc665db8c721c9cdbcc18	2652	0.1825	0.6373	0.1124	166	78	88	mixed
+dt2_core	sdk/machines/digitakt-ii/elekloader/core-dt2/store.s	422b889471cbc526a2b03318a30f44ddb338eb2f	281	0.8470	0.8968	0.7900	140	91	49	mixed
+dt2_core	sdk/machines/digitakt-ii/include/digitakt-mk2/core.h	451a5cf67c7484a8e9610568ef62d1c97b33aca1	165	0.9212	1.0000	0.9212	91	85	6	elekloader first
+mc_core	sdk/machines/model-cycles/elekloader/core-mc/boot.s	50ee7b4d0986fe1700421754b1d90e3313a793d1	52	1.0000	1.0000	1.0000	41	41	0	elekloader first
+mc_core	sdk/machines/model-cycles/elekloader/core-mc/fw.s	d9d57da8bbe191cdf0e34a3b7b3637d7803046dc	115	0.0000	0.1565	0.0000	0	0	0	little shared as written
+mc_core	sdk/machines/model-cycles/include/model-cycles/core.h	63d6cb82f1fe0d92503ec4d58a619833848c2900	490	0.7449	0.8306	0.7449	311	311	0	elekloader first
+mc_core	sdk/machines/model-cycles/include/model-cycles/core.inc	44c53ef7450827d5f6ff5c932cfbec49e70c1688	40	1.0000	1.0000	1.0000	29	29	0	elekloader first
+codec	sdk/firmware_codec/__init__.py	9b1024b39d4218a1453a25c24900e5dc3248eb90	629	0.0254	0.4690	0.0000	5	0	5	little shared as written
+codec	sdk/firmware_codec/aplib.py	8750553a4c9852266441c12b774724f996575752	792	0.0328	0.3813	0.0328	4	4	0	little shared as written
+codec	sdk/firmware_codec/coldfire.py	01b6d40a59aa0a6c65a673f39be51301fe52e575	3093	0.1536	0.4539	0.1532	180	179	1	elekloader first
+codec	sdk/firmware_codec/elz.py	1c5ffcae67691a41ae0c35825d9ed5bd0c70a9c0	435	0.3839	0.6046	0.3839	68	68	0	elekloader first
+codec	sdk/firmware_codec/transport.py	8e520422ba3532d973db907e3acfb1c0d67c321f	533	0.1276	0.5084	0.1276	24	24	0	elekloader first
+codec	src/engine/elektron/codec/coldfire-kit.ts	aaa4f9346fab3cfdeb0dd8ceaf3d1693250622e2	140	0.3714	0.6857	0.1071	30	4	26	Modwerk first
+codec	src/engine/elektron/codec/coldfire.ts	5e981f3f3d3540fbef479051b5a0f8276753bc94	3941	0.2202	0.5450	0.0180	373	16	357	Modwerk first
+codec	src/engine/elektron/codec/depack.ts	5ea5b701a8580b8a6642281e439340442563b901	641	0.5694	0.7722	0.5694	222	222	0	elekloader first
+codec	src/engine/elektron/codec/pack.ts	d77ab3178f75f1c44682de21ca2d8b3dac98f325	995	0.0613	0.5256	0.0613	17	17	0	little shared as written
+codec	src/engine/elektron/codec/transport.ts	5c5d122d397d96040783e5ece3a23d09b4d738a9	577	0.3033	0.6256	0.1976	58	26	32	mixed
+dt1_base	sdk/machines/digitakt/base/base.h	29cfbc250bdeac7c17a85d691f4da706235f9b7b	405	0.0617	0.6198	0.0617	3	3	0	little shared as written
+dt1_base	sdk/machines/digitakt/base/machines.c	f45057e3af7a3a8bcdb2e84423ea0694ffe036f2	550	0.0545	0.5927	0.0255	8	3	5	little shared as written
+dt1_base	sdk/machines/digitakt/base/machines.s	c0c882efc1997f217b2421057ec9e34d5f7bc899	853	0.3154	0.6471	0.2380	125	59	66	mixed
+dt1_base	sdk/machines/digitakt/base/pages.c	61642026e381cc657a35366b637683ae770265a3	1551	0.0638	0.6325	0.0251	22	6	16	little shared as written
+dt1_base	sdk/machines/digitakt/base/pages.s	8eebbdcaf46a19b052d238605032ee9cba35ec6f	968	0.4773	0.7707	0.3636	172	99	73	mixed
+dt1_base	sdk/machines/digitakt/base/resumes.s	4105c34c69aca7d18084db121ec5523ce8fbf072	49	0.0000	0.2653	0.0000	0	0	0	little shared as written
+dn1_base	sdk/machines/digitone/base/audio.c	530234b9bcc0fc4ebf7746fb642069e8bcc9e363	559	0.0215	0.6852	0.0215	1	1	0	little shared as written
+dn1_base	sdk/machines/digitone/base/base.h	38f6f0ca626b34aba923ba27fe170e8b3693ed8b	476	0.1387	0.4328	0.0924	33	22	11	mixed
+dn1_base	sdk/machines/digitone/base/menu.c	d44a40f3f378e4a4abe9c0e28368500781ec8a1f	1101	0.0500	0.6585	0.0372	11	8	3	little shared as written
+dn1_base	sdk/machines/digitone/base/pages.c	6e7e1e41ddb936f303225ab6d44561c5a15decdb	613	0.0196	0.5269	0.0196	1	1	0	little shared as written
+dn1_base	sdk/machines/digitone/base/params.c	6f1697f3dbe8dddf5fd6327c03f327522f3ca1e5	306	0.0000	0.5817	0.0000	0	0	0	little shared as written
+dn1_base	sdk/machines/digitone/base/projdata.c	5dc0775856109a8b68226922b1185ae0ee291954	941	0.0489	0.6419	0.0276	13	4	9	little shared as written
+dn1_base	sdk/machines/digitone/base/sites.s	915e92ae750d0ac6a3ac8920e890865369e5bc96	982	0.6202	0.8248	0.3931	330	90	240	mixed

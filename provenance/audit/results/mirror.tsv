@@ -1,0 +1,901 @@
+path	test_file	tokens	shared_as_written	shared_runs	modwerk_first_runs	elekloader_first_runs	order	names_modwerk	names_modwerk_author	line
+.claude/skills/doc-hygiene/scripts/doc_audit.py	no	3707	0.0254	26	16	10	little shared as written	no	no	
+elekloader/__main__.py	no	13	0.0000	0	0	0	little shared as written	no	no	
+elekloader/codec/aplib.py	no	1943	0.0587	37	13	24	little shared as written	no	no	
+elekloader/codec/elz.py	no	386	0.5933	97	0	97	elekloader first	no	no	
+elekloader/codec/transport.py	no	506	0.2055	34	0	34	elekloader first	no	no	
+elekloader/container.py	no	603	0.0000	0	0	0	little shared as written	no	no	
+elekloader/datarpc.py	no	4138	0.0307	43	13	30	little shared as written	no	no	
+elekloader/desc.py	no	3604	0.0117	9	4	5	little shared as written	no	no	
+elekloader/devices/__init__.py	no	1436	0.4659	543	0	543	elekloader first	no	no	
+elekloader/devices/analog_four_mk2.py	no	1865	0.0826	99	0	99	little shared as written	no	no	
+elekloader/devices/analog_rytm_mk1.py	no	247	0.4211	49	0	49	elekloader first	yes	no	image, in rytm-emu and on a unit (Modwerk's docs/RYTM_MKI_OS_RESEARCH.md has
+elekloader/devices/analog_rytm_mk2.py	no	1884	0.0908	105	0	105	little shared as written	no	no	
+elekloader/devices/digitakt_mk1.py	no	630	0.3127	135	0	135	elekloader first	no	no	
+elekloader/devices/digitakt_mk2.py	no	430	0.4860	154	0	154	elekloader first	no	no	
+elekloader/devices/digitone_mk1.py	no	278	0.7770	161	0	161	elekloader first	no	no	
+elekloader/devices/digitone_mk2.py	no	711	0.1674	55	0	55	elekloader first	no	no	
+elekloader/devices/model_cycles.py	no	252	0.7063	134	0	134	elekloader first	no	no	
+elekloader/devices/model_samples.py	no	148	0.6892	80	0	80	elekloader first	no	no	
+elekloader/devices/octatrack.py	no	356	0.8287	229	0	229	elekloader first	no	no	
+elekloader/drive.py	no	16727	0.0170	76	9	67	little shared as written	no	no	
+elekloader/drive_store.py	no	13654	0.0461	168	9	159	little shared as written	no	no	
+elekloader/dsp.py	no	317	0.4385	74	35	39	mixed	no	no	
+elekloader/elek.py	no	2441	0.8243	1521	0	1521	elekloader first	no	no	
+elekloader/elemod.py	no	3472	0.6071	1252	0	1252	elekloader first	no	no	
+elekloader/formats.py	no	958	0.6200	378	0	378	elekloader first	no	no	
+elekloader/gui.py	no	11134	0.0071	13	0	13	little shared as written	no	no	
+elekloader/isa/coldfire.py	no	4761	0.1321	233	0	233	elekloader first	no	no	
+elekloader/link.py	no	17750	0.2760	2821	5	2816	elekloader first	no	no	
+elekloader/lint.py	no	1225	0.0792	20	0	20	little shared as written	no	no	
+elekloader/mkmod.py	no	2079	0.1655	157	0	157	elekloader first	no	no	
+elekloader/patch.py	no	2322	0.6671	1055	0	1055	elekloader first	no	no	
+elekloader/portable.py	no	1438	0.0828	31	1	30	little shared as written	no	no	
+elekloader/sdk/bounties.py	no	3679	0.0177	10	1	9	little shared as written	no	no	
+elekloader/sdk/build.py	no	6195	0.5650	2439	40	2399	elekloader first	no	no	
+elekloader/sdk/coresites.py	no	1272	0.0653	17	0	17	little shared as written	no	no	
+elekloader/sdk/elf.py	no	721	0.4119	187	0	187	elekloader first	no	no	
+elekloader/sdk/include/analog-four-mk2/drivepay.h	no	91	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/keys.h	no	165	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/leds.h	no	32	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/load.h	no	18	0.6667	1	0	1	elekloader first	no	no	
+elekloader/sdk/include/analog-four-mk2/lock.h	no	293	0.4846	65	0	65	elekloader first	no	no	
+elekloader/sdk/include/analog-four-mk2/moments.h	no	178	0.0787	3	0	3	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/pages.h	no	284	0.7746	203	0	203	elekloader first	no	no	
+elekloader/sdk/include/analog-four-mk2/params.h	no	33	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/payload.h	no	59	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/ports.h	no	38	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/screen.h	no	216	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/seq.h	no	96	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/store.h	no	404	0.4381	122	0	122	elekloader first	no	no	
+elekloader/sdk/include/analog-four-mk2/system.h	no	29	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-four-mk2/ui.h	no	655	0.0397	4	2	2	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/drive.h	no	103	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/drivepay.h	no	91	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/fx.h	no	67	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/keys.h	no	61	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/leds.h	no	31	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/load.h	no	23	0.6957	5	0	5	elekloader first	no	no	
+elekloader/sdk/include/analog-rytm-mk2/lock.h	no	268	0.2873	33	0	33	elekloader first	no	no	
+elekloader/sdk/include/analog-rytm-mk2/machines.h	no	355	0.4817	138	0	138	elekloader first	no	no	
+elekloader/sdk/include/analog-rytm-mk2/modwerk/amp.h	no	12	1.0000	1	1	0	Modwerk first	yes	yes	/* Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors. */
+elekloader/sdk/include/analog-rytm-mk2/modwerk/dsp.h	no	678	1.0000	667	646	21	Modwerk first	yes	yes	/* Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors. */
+elekloader/sdk/include/analog-rytm-mk2/modwerk/fx-sends.h	no	21	1.0000	10	10	0	Modwerk first	yes	yes	/* Copyright (C) 2026 npp1993 and the elekloader contributors. */
+elekloader/sdk/include/analog-rytm-mk2/modwerk/fx.h	no	420	1.0000	409	409	0	Modwerk first	yes	yes	/* Copyright (C) 2026 npp1993, repeat98, stigmagit and the elekloader contributors. */
+elekloader/sdk/include/analog-rytm-mk2/modwerk/voice.h	no	181	1.0000	170	167	3	Modwerk first	yes	yes	/* Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors. */
+elekloader/sdk/include/analog-rytm-mk2/moments.h	no	204	0.0686	3	0	3	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/pads.h	no	78	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/pages.h	no	503	0.4712	193	0	193	elekloader first	no	no	
+elekloader/sdk/include/analog-rytm-mk2/params.h	no	29	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/payload.h	no	59	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/ports.h	no	38	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/screen.h	no	216	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/seq.h	no	84	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/settings.h	no	58	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/smpl.h	no	179	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/steps.h	no	180	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/store.h	no	411	0.4428	116	0	116	elekloader first	no	no	
+elekloader/sdk/include/analog-rytm-mk2/system.h	no	29	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/ui.h	no	138	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/usbin.h	no	62	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/analog-rytm-mk2/voice.h	no	71	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/digitakt-mk1/core3.h	no	1343	0.7528	956	1	955	elekloader first	no	no	
+elekloader/sdk/include/digitakt-mk1/core3.inc	no	298	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/digitakt-mk1/seq.h	no	31	1.0000	20	0	20	elekloader first	no	no	
+elekloader/sdk/include/digitakt-mk2/core.h	no	656	0.5030	236	12	224	elekloader first	no	no	
+elekloader/sdk/include/digitone-mk1/core3.h	no	3020	0.5315	1462	26	1436	elekloader first	no	no	
+elekloader/sdk/include/digitone-mk1/core3.inc	no	261	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/digitone-mk1/fxkit.h	no	747	0.9772	719	0	719	elekloader first	no	no	
+elekloader/sdk/include/digitone-mk1/machines.h	no	185	0.1405	4	0	4	elekloader first	no	no	
+elekloader/sdk/include/digitone-mk1/seq.h	no	31	1.0000	20	0	20	elekloader first	no	no	
+elekloader/sdk/include/digitone-mk2/core.h	no	507	0.3215	98	6	92	elekloader first	no	no	
+elekloader/sdk/include/digitone-mk2/filter.h	no	70	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/digitone-mk2/voice.h	no	73	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/elekloader/sdk_alpha_keys.h	no	496	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/elekloader/sdk_alpha_machine.h	no	1810	0.1138	85	61	24	mixed	no	no	
+elekloader/sdk/include/mk2/machines.h	no	116	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/model-cycles/core.h	no	750	0.6560	459	1	458	elekloader first	no	no	
+elekloader/sdk/include/model-cycles/core.inc	no	40	1.0000	29	0	29	elekloader first	no	no	
+elekloader/sdk/include/octatrack/core.h	no	1944	0.0710	50	24	26	little shared as written	no	no	
+elekloader/sdk/include/octatrack/dspload.h	no	81	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/octatrack/machines.h	no	368	0.6739	209	200	9	Modwerk first	yes	yes	* same name on Modwerk's Octatrack base (repeat98/modwerk), so a machine
+elekloader/sdk/include/octatrack/seq.h	no	97	0.1959	8	0	8	elekloader first	no	no	
+elekloader/sdk/include/octatrack/trig.h	no	117	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/octatrack/usb.h	no	472	0.0975	11	4	7	little shared as written	no	no	
+elekloader/sdk/include/octatrack/usbaudio.h	no	81	0.0000	0	0	0	little shared as written	no	no	
+elekloader/sdk/include/seq-events.h	no	331	1.0000	320	0	320	elekloader first	no	no	
+elekloader/sdk/include/std1.h	no	695	0.0806	12	7	5	little shared as written	no	no	
+elekloader/sdk/octabam.py	no	19537	0.3748	4219	5	4214	elekloader first	no	no	
+elekloader/sdk/publish.py	no	940	0.0947	24	1	23	little shared as written	no	no	
+elekloader/sdk/sdk_alpha_build.py	no	3591	0.0184	22	4	18	little shared as written	no	no	
+elekloader/sdk/sdk_alpha_host.py	no	2230	0.0789	44	36	8	little shared as written	no	no	
+elekloader/sdk/sharc.py	no	1324	0.0227	8	5	3	little shared as written	no	no	
+elekloader/sdk/sharc_reloc.py	no	743	0.0323	2	0	2	little shared as written	no	no	
+elekloader/sharc.py	no	8427	0.0297	73	36	37	little shared as written	no	no	
+elekloader/splash.py	no	1527	0.0530	17	7	10	little shared as written	no	no	
+elekloader/store.py	no	18374	0.1333	1217	3	1214	elekloader first	no	no	
+elekloader/syx.py	no	2933	0.8091	2087	0	2087	elekloader first	no	no	
+elekloader/telos_ready.py	no	3308	0.0230	21	8	13	little shared as written	no	no	
+elekloader/winmm.py	no	937	0.0139	2	0	2	little shared as written	no	no	
+examples/adopt-check-ar2/check.c	no	528	0.1307	36	8	28	elekloader first	no	no	
+examples/boot-marker-mc/boot.c	no	65	0.2615	6	0	6	elekloader first	no	no	
+examples/crush-machine-ot/crush.c	no	158	0.2722	10	4	6	mixed	no	no	
+examples/ddr-canary-a4mk2/canary.c	no	734	0.1226	35	15	20	mixed	no	no	
+examples/dn-euclid/euclid.c	no	75	0.4533	12	0	12	elekloader first	no	no	
+examples/dn-fx-gain/gain.c	no	1668	0.3303	203	70	133	mixed	no	no	
+examples/dn-progchange/prog.c	no	296	0.3277	64	44	20	mixed	no	no	
+examples/dn-sine-machine/sine.c	no	696	0.1149	47	6	41	elekloader first	no	no	
+examples/dn-thru/thru.c	no	532	0.3966	105	64	41	mixed	no	no	
+examples/dn-tremolo/trem.c	no	206	0.3641	24	9	15	mixed	no	no	
+examples/drive-check-ar2/check.c	no	447	0.0000	0	0	0	little shared as written	no	no	
+examples/drive-hello-ar2/hello.c	no	39	0.0000	0	0	0	little shared as written	no	no	
+examples/drive-hello-user-ar2/user.c	no	100	0.4300	21	0	21	elekloader first	no	no	
+examples/drive-machine-check-ar2/check.c	no	635	0.1921	34	6	28	elekloader first	no	no	
+examples/euclid-ot/euclid.c	no	75	0.4533	12	0	12	elekloader first	no	no	
+examples/euclid/euclid.c	no	75	0.4533	12	0	12	elekloader first	no	no	
+examples/frame-check-a4mk2/frame.c	no	1167	0.0471	11	2	9	little shared as written	no	no	
+examples/frame-check-a4mk2/label.s	no	67	0.8358	34	22	12	mixed	no	no	
+examples/frame-check-a4mk2/pitch.s	no	85	0.0000	0	0	0	little shared as written	no	no	
+examples/hello-marker-model/hello.s	no	48	0.2500	1	0	1	elekloader first	no	no	
+examples/hello-marker-ot/hello.c	no	106	0.8585	58	0	58	elekloader first	no	no	
+examples/hello-marker/hello.c	no	86	0.5000	21	0	21	elekloader first	no	no	
+examples/hooks-check-ar2/hooks.c	no	467	0.2334	43	3	40	elekloader first	no	no	
+examples/hooks-check-ar2/label.s	no	67	0.8358	34	22	12	mixed	no	no	
+examples/hooks-check-dn1/check.c	no	1025	0.0244	3	1	2	little shared as written	no	no	
+examples/hooks-check-dn2/hooks.c	no	607	0.2702	54	7	47	elekloader first	no	no	
+examples/kit-memo-dt2/memo.c	no	185	0.0649	1	1	0	little shared as written	no	no	
+examples/knob-flags-check-ar2/flags.c	no	789	0.0545	10	5	5	little shared as written	no	no	
+examples/linked-knobs/linked.c	no	466	0.1073	14	3	11	elekloader first	no	no	
+examples/liverec-check-a4mk2/liverec.c	no	237	0.0000	0	0	0	little shared as written	no	no	
+examples/lock-check-a4mk2/check.c	no	2828	0.1690	172	47	125	mixed	no	no	
+examples/lock-check-ar2/check.c	no	2590	0.0691	65	6	59	little shared as written	no	no	
+examples/look-check-ar2/gen_looks.py	no	754	0.0557	9	0	9	little shared as written	no	no	
+examples/look-check-ar2/look.c	no	1354	0.0620	18	12	6	little shared as written	no	no	
+examples/look-check-ar2/looks_table.py	no	597	0.0000	0	0	0	little shared as written	no	no	
+examples/look-check-ar2/page_table.py	no	158	0.0759	1	1	0	little shared as written	no	no	
+examples/look-check-ar2/pages.c	no	1528	0.0118	5	3	2	little shared as written	no	no	
+examples/machine-ar2/machine.c	no	171	0.3626	18	0	18	elekloader first	no	no	
+examples/master-mono/mono.c	no	455	0.0769	7	5	2	little shared as written	no	no	
+examples/modset-check-a4mk2/label.s	no	67	0.8358	34	22	12	mixed	no	no	
+examples/modset-check-a4mk2/modset.c	no	445	0.0652	7	2	5	little shared as written	no	no	
+examples/pad-check-ar2/check.c	no	670	0.1433	63	29	34	mixed	no	no	
+examples/pages-check-a4mk2/pages.c	no	381	0.2415	39	0	39	elekloader first	no	no	
+examples/perform-direct/perform.c	no	67	1.0000	56	0	56	elekloader first	no	no	
+examples/sample-mute-check-ar2/mute.c	no	705	0.0298	10	10	0	little shared as written	no	no	
+examples/save-check-ar2/check.c	no	450	0.1933	42	16	26	mixed	no	no	
+examples/screen-check-ar2/check.c	no	1526	0.1697	86	39	47	mixed	no	no	
+examples/sdk-glyphs/glyphs.c	no	274	0.0000	0	0	0	little shared as written	no	no	
+examples/sdk-hello-world/hello.c	no	190	0.0000	0	0	0	little shared as written	no	no	
+examples/sdk-mono/mono.c	no	243	0.0000	0	0	0	little shared as written	no	no	
+examples/sdk-sine/sine-dn2.s	no	1320	0.0000	0	0	0	little shared as written	no	no	
+examples/sdk-sine/sine.c	no	564	0.0461	4	0	4	little shared as written	no	no	
+examples/seq-check-a4mk2/seq.c	no	835	0.0790	22	20	2	little shared as written	no	no	
+examples/sharc-sine-asm/rebuild.py	no	1363	0.0734	33	31	2	little shared as written	no	no	
+examples/sharc-sine-asm/sine.s	no	490	0.0000	0	0	0	little shared as written	no	no	
+examples/sharc-sine-probe/execute.py	no	72	0.0000	0	0	0	little shared as written	no	no	
+examples/sharc-sine-probe/h1_spills.py	no	1382	0.0101	3	0	3	little shared as written	no	no	
+examples/sharc-sine-probe/qualify.py	no	426	0.1596	26	23	3	Modwerk first	no	no	
+examples/sharc-sine/build.py	no	1775	0.1104	75	70	5	Modwerk first	no	no	
+examples/sharc-sine/entry.c	no	191	0.0942	7	3	4	little shared as written	no	no	
+examples/sharc-sine/keyed.py	no	1289	0.0520	23	19	4	little shared as written	no	no	
+examples/sharc-sine/rebuild.py	no	117	0.2735	10	10	0	Modwerk first	no	no	
+examples/sharc-sine/sine.c	no	256	0.0742	8	7	1	little shared as written	no	no	
+examples/sidecar-check-a4mk2/moments.c	no	1276	0.0431	19	9	10	little shared as written	no	no	
+examples/sidecar-check-a4mk2/remote.c	no	743	0.0498	15	8	7	little shared as written	no	no	
+examples/sidecar-check-ar2/check.c	no	1465	0.1147	37	6	31	elekloader first	no	no	
+examples/sidecar-check-ar2/moments.c	no	1138	0.0483	19	9	10	little shared as written	no	no	
+examples/sidecar-check-ar2/payload.c	no	529	0.0945	17	14	3	little shared as written	no	no	
+examples/sidecar-check-ar2/payload.s	no	126	0.0000	0	0	0	little shared as written	no	no	
+examples/sidecar-check-ar2/remote.c	no	858	0.0431	15	8	7	little shared as written	no	no	
+examples/sidecar-check-ar2/send.c	no	725	0.0703	18	1	17	little shared as written	no	no	
+examples/sidecar-check-ar2/seq.c	no	693	0.0895	18	0	18	little shared as written	no	no	
+examples/sidecar-check-ar2/tags.c	no	825	0.1503	56	9	47	elekloader first	no	no	
+examples/sine-machine/sine.c	no	822	0.1922	70	13	57	elekloader first	no	no	
+examples/sound-check-a4mk2/tone.c	no	2066	0.4603	760	18	742	elekloader first	no	no	
+examples/splash/splash.s	no	189	0.1058	8	0	8	elekloader first	no	no	
+examples/std-check-a4mk2/std.c	no	855	0.0316	5	1	4	little shared as written	no	no	
+examples/std-check-ar2/std.c	no	966	0.0280	5	1	4	little shared as written	no	no	
+examples/std-hello/hello.c	no	308	0.1331	8	7	1	Modwerk first	no	no	
+examples/std-midi-check-a4mk2/midi.c	no	639	0.0516	10	3	7	little shared as written	no	no	
+examples/std-midi-check-ar2/midi.c	no	639	0.0516	10	3	7	little shared as written	no	no	
+examples/stepx-check-ar2/check.c	no	730	0.1685	46	6	40	elekloader first	no	no	
+examples/stepx-check-ar2/label.s	no	67	0.8358	34	22	12	mixed	no	no	
+examples/store-check-a4mk2/check.c	no	2063	0.0587	44	7	37	little shared as written	no	no	
+examples/store-check-a4mk2/label.s	no	67	0.8358	34	22	12	mixed	no	no	
+examples/store-check-ar2/check.c	no	2393	0.0347	39	2	37	little shared as written	no	no	
+examples/store-check-ar2/label.s	no	67	0.8358	34	22	12	mixed	no	no	
+examples/test-looks-check-ar2/check.c	no	446	0.3655	57	30	27	mixed	no	no	
+examples/track-marker-mc/track.c	no	60	0.0000	0	0	0	little shared as written	no	no	
+examples/ui-check-a4mk2/label.s	no	131	0.8550	68	44	24	mixed	no	no	
+examples/ui-check-a4mk2/ui.c	no	1930	0.0508	21	16	5	little shared as written	no	no	
+examples/ui-check-ar2/ui.c	no	771	0.0000	0	0	0	little shared as written	no	no	
+examples/usb-gain-check-ar2/check.c	no	681	0.1968	68	30	38	mixed	no	no	
+examples/voice-check-a4mk2/voice.c	no	230	0.0652	4	4	0	little shared as written	no	no	
+examples/voice-check-ar2/voice.c	no	253	0.0593	4	4	0	little shared as written	no	no	
+examples/voiceio-check-ar2/check.c	no	930	0.1473	38	16	22	mixed	no	no	
+js/examples/minimal/main.js	no	794	0.0756	16	0	16	little shared as written	no	no	
+js/src/bridge.ts	no	1905	0.8241	1153	42	1111	elekloader first	no	no	
+js/src/bytes.ts	no	2166	0.3740	420	3	417	elekloader first	no	no	
+js/src/codec/aplib.ts	no	1507	0.0796	32	0	32	little shared as written	no	no	
+js/src/codec/elz.ts	no	683	0.5842	232	0	232	elekloader first	no	no	
+js/src/codec/transport.ts	no	635	0.3291	84	59	25	mixed	no	no	
+js/src/container.ts	no	848	0.0177	4	0	4	little shared as written	no	no	
+js/src/datarpc.ts	no	3859	0.0891	120	10	110	little shared as written	no	no	
+js/src/desc.ts	no	3618	0.0428	44	25	19	little shared as written	no	no	
+js/src/devices.ts	no	5802	0.3344	1521	70	1451	elekloader first	no	no	
+js/src/drive.ts	no	13386	0.0418	197	50	147	little shared as written	no	no	
+js/src/drivestore.ts	no	15479	0.0571	259	104	155	little shared as written	no	no	
+js/src/dsp.ts	no	405	0.3728	96	17	79	elekloader first	no	no	
+js/src/elek.ts	no	3022	0.5490	1069	22	1047	elekloader first	no	no	
+js/src/elemod.ts	no	4851	0.6343	1970	136	1834	elekloader first	no	no	
+js/src/formats.ts	no	1014	0.6509	368	7	361	elekloader first	no	no	
+js/src/index.ts	no	154	0.0000	0	0	0	little shared as written	no	no	
+js/src/isa/coldfire.ts	no	4589	0.9837	4438	4398	40	Modwerk first	yes	yes	// Copyright (C) 2026 repeat98, irpina and the elekloader contributors.
+js/src/kit/build.ts	no	756	0.8029	464	79	385	elekloader first	no	no	
+js/src/kit/catalog.ts	no	1286	0.9082	849	11	838	elekloader first	no	no	
+js/src/kit/client.ts	no	769	0.9961	708	190	518	mixed	no	no	
+js/src/kit/index.ts	no	74	0.6622	27	0	27	elekloader first	no	no	
+js/src/kit/protocol.ts	no	593	0.9764	557	42	515	elekloader first	no	no	
+js/src/kit/serve.ts	no	730	0.8890	528	4	524	elekloader first	no	no	
+js/src/kit/worker.ts	no	395	0.9620	369	95	274	mixed	no	no	
+js/src/link.ts	no	22107	0.2824	3472	311	3161	elekloader first	no	no	
+js/src/model.ts	no	3890	0.5753	1457	28	1429	elekloader first	no	no	
+js/src/patch.ts	no	1966	0.4557	494	7	487	elekloader first	no	no	
+js/src/py.ts	no	1937	0.3402	347	0	347	elekloader first	no	no	
+js/src/pyjson.ts	no	1560	0.1987	124	5	119	elekloader first	no	no	
+js/src/sharc.ts	no	10535	0.0659	223	107	116	little shared as written	no	no	
+js/src/store.ts	no	21420	0.1044	973	94	879	elekloader first	no	no	
+js/src/syx.ts	no	3631	0.3867	782	24	758	elekloader first	no	no	
+js/src/telos.ts	no	3271	0.0572	41	20	21	little shared as written	no	no	
+js/src/zip.ts	no	902	0.7328	538	1	537	elekloader first	no	no	
+js/test/bridge.test.ts	yes	2750	0.0302	12	11	1	little shared as written	no	no	
+js/test/codec.test.ts	yes	819	0.0623	7	2	5	little shared as written	no	no	
+js/test/desc.test.ts	yes	1296	0.0648	13	5	8	little shared as written	no	no	
+js/test/drive.test.ts	yes	4729	0.0097	8	1	7	little shared as written	no	no	
+js/test/drivereserve.test.ts	yes	239	0.0753	2	1	1	little shared as written	no	no	
+js/test/drivestore.test.ts	yes	1263	0.0238	3	1	2	little shared as written	no	no	
+js/test/helpers.ts	yes	77	0.4545	12	0	12	elekloader first	no	no	
+js/test/kit.test.ts	yes	5270	0.1342	191	96	95	mixed	no	no	
+js/test/link.test.ts	yes	10108	0.0807	220	161	59	little shared as written	no	no	
+js/test/python.test.ts	yes	871	0.0505	6	5	1	little shared as written	no	no	
+js/test/run-hash.test.ts	yes	216	0.0556	1	1	0	little shared as written	no	no	
+js/test/sharc-profile.test.ts	yes	811	0.0160	2	2	0	little shared as written	no	no	
+js/test/sharc.test.ts	yes	6128	0.0313	50	39	11	little shared as written	no	no	
+js/test/store.test.ts	yes	4103	0.0353	30	12	18	little shared as written	no	no	
+js/test/syx.test.ts	yes	363	0.0689	3	3	0	little shared as written	no	no	
+js/test/telos.test.ts	yes	1490	0.0322	10	6	4	little shared as written	no	no	
+js/tools/bridge_parity.py	no	507	0.0513	4	3	1	little shared as written	no	no	
+js/tools/bridge_parity.ts	no	2175	0.0244	14	0	14	little shared as written	yes	no	// played through both, every reply compared. This is the contract a page (elekloader's, modwerk's) relies on.
+js/tools/build.ts	no	282	0.2695	22	1	21	elekloader first	no	no	
+js/tools/desc_vectors.py	no	1021	0.0255	4	3	1	little shared as written	no	no	
+js/tools/drive_vectors.py	no	6580	0.0170	24	8	16	little shared as written	no	no	
+js/tools/drivereserve_vectors.py	no	390	0.0359	3	3	0	little shared as written	no	no	
+js/tools/drivestore_vectors.py	no	4254	0.0118	6	3	3	little shared as written	no	no	
+js/tools/isa_parity.py	no	311	0.1254	6	3	3	mixed	no	no	
+js/tools/isa_parity.ts	no	392	0.0434	6	0	6	little shared as written	no	no	
+js/tools/kit.ts	no	1877	0.1209	60	8	52	elekloader first	no	no	
+js/tools/parity.py	no	645	0.0667	10	3	7	little shared as written	no	no	
+js/tools/parity.ts	no	2060	0.0359	18	9	9	little shared as written	no	no	
+js/tools/smoke.ts	no	233	0.0000	0	0	0	little shared as written	no	no	
+js/tools/store_vectors.py	no	15942	0.0321	149	4	145	little shared as written	no	no	
+js/tools/telos_vectors.py	no	2730	0.0242	33	3	30	little shared as written	no	no	
+js/tools/vectors.py	no	1753	0.0667	40	5	35	little shared as written	no	no	
+mods/amp-ar2/amp.s	no	99	1.0000	88	88	0	Modwerk first	yes	yes	/* Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors. */
+mods/core-a4mk2/audio.s	no	484	0.7521	162	49	113	mixed	no	no	
+mods/core-a4mk2/cold.c	no	6019	0.0460	135	106	29	little shared as written	no	no	
+mods/core-a4mk2/cold.h	no	540	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/dests.c	no	3969	0.9539	3709	54	3655	elekloader first	no	no	
+mods/core-a4mk2/dests.s	no	798	1.0000	787	105	682	elekloader first	no	no	
+mods/core-a4mk2/ext.c	no	13184	0.0529	265	185	80	little shared as written	no	no	
+mods/core-a4mk2/ext.h	no	1271	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/extio.c	no	8249	0.0651	155	67	88	little shared as written	no	no	
+mods/core-a4mk2/extio.s	no	17	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/finish.s	no	52	1.0000	41	0	41	elekloader first	no	no	
+mods/core-a4mk2/libkeep.c	no	1319	0.1259	75	45	30	mixed	no	no	
+mods/core-a4mk2/libkeep.s	no	170	0.6294	44	40	4	Modwerk first	no	no	
+mods/core-a4mk2/load.s	no	122	1.0000	111	0	111	elekloader first	no	no	
+mods/core-a4mk2/lock.c	no	1224	0.9910	1191	18	1173	elekloader first	no	no	
+mods/core-a4mk2/looks.c	no	689	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/looks.s	no	156	0.7885	55	44	11	Modwerk first	no	no	
+mods/core-a4mk2/midi.c	no	1037	0.9952	999	8	991	elekloader first	no	no	
+mods/core-a4mk2/midi.s	no	195	1.0000	184	89	95	mixed	no	no	
+mods/core-a4mk2/moments.c	no	1314	0.1301	70	23	47	mixed	no	no	
+mods/core-a4mk2/moments.s	no	52	0.3269	6	5	1	Modwerk first	no	no	
+mods/core-a4mk2/pages.s	no	1412	0.9873	1339	127	1212	elekloader first	no	no	
+mods/core-a4mk2/payload.c	no	148	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/perfkeep.c	no	1423	0.0738	50	22	28	little shared as written	no	no	
+mods/core-a4mk2/perfkeep.s	no	226	0.5619	50	46	4	Modwerk first	no	no	
+mods/core-a4mk2/restart.s	no	143	0.0979	3	0	3	little shared as written	no	no	
+mods/core-a4mk2/rows.c	no	9009	0.9978	8956	98	8858	elekloader first	no	no	
+mods/core-a4mk2/rows.s	no	1551	0.9942	1506	254	1252	elekloader first	no	no	
+mods/core-a4mk2/screen.c	no	2325	0.1054	63	43	20	mixed	no	no	
+mods/core-a4mk2/send.c	no	1308	0.1315	82	45	37	mixed	no	no	
+mods/core-a4mk2/seq.c	no	1578	0.0665	26	15	11	little shared as written	no	no	
+mods/core-a4mk2/seq.s	no	63	0.8413	31	25	6	Modwerk first	no	no	
+mods/core-a4mk2/sound.c	no	638	0.0423	5	2	3	little shared as written	no	no	
+mods/core-a4mk2/sound.s	no	201	0.7562	87	18	69	elekloader first	no	no	
+mods/core-a4mk2/std.c	no	2039	0.1344	98	46	52	mixed	no	no	
+mods/core-a4mk2/stdmidi.c	no	1172	0.0563	11	2	9	little shared as written	no	no	
+mods/core-a4mk2/stdmidi.s	no	640	0.7953	255	153	102	mixed	no	no	
+mods/core-a4mk2/stdui.s	no	87	0.7931	45	5	40	elekloader first	no	no	
+mods/core-a4mk2/stepkeep.c	no	3359	0.0712	93	54	39	little shared as written	no	no	
+mods/core-a4mk2/stepkeep.s	no	291	0.5464	38	28	10	mixed	no	no	
+mods/core-a4mk2/store.c	no	12067	0.5617	5678	100	5578	elekloader first	no	no	
+mods/core-a4mk2/store.s	no	464	0.8405	343	93	250	mixed	no	no	
+mods/core-a4mk2/trackkey.c	no	316	0.0411	2	2	0	little shared as written	no	no	
+mods/core-a4mk2/trackkey.s	no	214	0.3551	32	17	15	mixed	no	no	
+mods/core-a4mk2/ui.c	no	6215	0.0512	87	25	62	little shared as written	no	no	
+mods/core-a4mk2/ui.s	no	2652	0.4706	704	481	223	mixed	no	no	
+mods/core-a4mk2/usbdetach.c	no	134	0.1045	3	3	0	Modwerk first	no	no	
+mods/core-a4mk2/usbring.c	no	203	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/usbring.s	no	57	0.0000	0	0	0	little shared as written	no	no	
+mods/core-a4mk2/value.c	no	4876	0.9904	4774	51	4723	elekloader first	no	no	
+mods/core-a4mk2/voice.c	no	209	0.1244	4	0	4	elekloader first	no	no	
+mods/core-a4mk2/voice.s	no	42	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/cast.s	no	654	0.1651	60	60	0	Modwerk first	no	no	
+mods/core-ar2/cold.c	no	5906	0.0469	135	106	29	little shared as written	no	no	
+mods/core-ar2/cold.h	no	492	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/drive.c	no	2708	0.0377	23	9	14	little shared as written	no	no	
+mods/core-ar2/drive.s	no	499	0.5671	127	101	26	Modwerk first	no	no	
+mods/core-ar2/ext.c	no	13008	0.0537	265	185	80	little shared as written	no	no	
+mods/core-ar2/ext.h	no	1123	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/extio.c	no	8217	0.0770	218	68	150	little shared as written	no	no	
+mods/core-ar2/extio.s	no	51	0.5098	4	2	2	mixed	no	no	
+mods/core-ar2/finish.s	no	52	1.0000	41	0	41	elekloader first	no	no	
+mods/core-ar2/flags.c	no	188	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/flags.s	no	285	0.4561	53	41	12	Modwerk first	no	no	
+mods/core-ar2/fx.c	no	1494	0.0904	34	21	13	little shared as written	no	no	
+mods/core-ar2/fx.s	no	869	0.0759	22	8	14	little shared as written	yes	yes	| Copyright (C) 2026 irpina, Iced-Cream, npp1993 and the elekloader contributors.
+mods/core-ar2/idle.c	no	2793	0.0473	22	21	1	little shared as written	no	no	
+mods/core-ar2/idle.s	no	549	0.2659	67	41	26	mixed	no	no	
+mods/core-ar2/intake.c	no	59	0.2203	2	0	2	elekloader first	no	no	
+mods/core-ar2/intake.s	no	69	0.4058	6	4	2	mixed	no	no	
+mods/core-ar2/libkeep.c	no	1058	0.1304	69	38	31	mixed	no	no	
+mods/core-ar2/libkeep.s	no	196	0.7143	84	71	13	Modwerk first	no	no	
+mods/core-ar2/load.s	no	122	1.0000	111	0	111	elekloader first	no	no	
+mods/core-ar2/lock.c	no	4055	0.2335	523	41	482	elekloader first	no	no	
+mods/core-ar2/lock.s	no	494	0.4372	83	30	53	mixed	no	no	
+mods/core-ar2/looks.c	no	1310	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/looks.s	no	156	0.7885	55	44	11	Modwerk first	no	no	
+mods/core-ar2/machines.c	no	2125	0.3040	376	12	364	elekloader first	no	no	
+mods/core-ar2/midi.c	no	1035	0.4889	267	8	259	elekloader first	no	no	
+mods/core-ar2/midi.s	no	157	0.9172	94	27	67	mixed	no	no	
+mods/core-ar2/moments.c	no	2834	0.1299	132	55	77	mixed	no	no	
+mods/core-ar2/moments.s	no	191	0.5864	61	43	18	mixed	no	no	
+mods/core-ar2/pads.c	no	1175	0.0672	13	10	3	little shared as written	no	no	
+mods/core-ar2/pages.s	no	1803	0.9002	1465	132	1333	elekloader first	no	no	
+mods/core-ar2/payload.c	no	148	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/restart.s	no	331	0.1450	15	13	2	Modwerk first	no	no	
+mods/core-ar2/route.s	no	191	1.0000	180	14	166	elekloader first	no	no	
+mods/core-ar2/routes.c	no	525	0.1486	23	0	23	elekloader first	no	no	
+mods/core-ar2/routes.s	no	280	0.0964	8	0	8	little shared as written	no	no	
+mods/core-ar2/rows.c	no	9333	0.5076	2982	48	2934	elekloader first	no	no	
+mods/core-ar2/rows.s	no	1622	0.6319	706	185	521	mixed	no	no	
+mods/core-ar2/sample.s	no	671	0.0238	5	0	5	little shared as written	no	no	
+mods/core-ar2/scale.c	no	910	0.0593	21	3	18	little shared as written	no	no	
+mods/core-ar2/scenekeep.c	no	2256	0.0412	49	22	27	little shared as written	no	no	
+mods/core-ar2/scenekeep.s	no	273	0.1392	16	6	10	mixed	no	no	
+mods/core-ar2/scenes.c	no	2527	0.1306	133	21	112	elekloader first	no	no	
+mods/core-ar2/scenes.s	no	338	0.4260	66	31	35	mixed	no	no	
+mods/core-ar2/screen.c	no	2288	0.1071	63	43	20	mixed	no	no	
+mods/core-ar2/seq.c	no	1261	0.0706	21	11	10	little shared as written	no	no	
+mods/core-ar2/seq.s	no	89	0.8090	39	33	6	Modwerk first	no	no	
+mods/core-ar2/slots.c	no	1091	0.0862	30	25	5	little shared as written	no	no	
+mods/core-ar2/slots.s	no	100	0.5400	21	1	20	elekloader first	no	no	
+mods/core-ar2/smooth.c	no	3067	0.5135	1177	23	1154	elekloader first	no	no	
+mods/core-ar2/sound.c	no	327	0.1009	11	10	1	Modwerk first	no	no	
+mods/core-ar2/sound.s	no	86	0.1977	6	4	2	mixed	no	no	
+mods/core-ar2/std.c	no	2444	0.1011	82	33	49	mixed	no	no	
+mods/core-ar2/stdmidi.c	no	1029	0.0155	5	0	5	little shared as written	no	no	
+mods/core-ar2/stdmidi.s	no	543	0.7808	210	120	90	mixed	no	no	
+mods/core-ar2/stdui.s	no	87	0.7931	45	5	40	elekloader first	no	no	
+mods/core-ar2/stdvoice.c	no	193	0.1347	4	0	4	elekloader first	no	no	
+mods/core-ar2/stdvoice.s	no	189	0.6296	74	62	12	Modwerk first	no	no	
+mods/core-ar2/steps.c	no	3957	0.0392	67	24	43	little shared as written	no	no	
+mods/core-ar2/steps.s	no	301	0.6811	104	46	58	mixed	no	no	
+mods/core-ar2/stepx.c	no	2736	0.0603	58	30	28	little shared as written	no	no	
+mods/core-ar2/stepx.h	no	452	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/stepxio.c	no	1423	0.0323	24	17	7	little shared as written	no	no	
+mods/core-ar2/store.c	no	13257	0.5193	5726	160	5566	elekloader first	no	no	
+mods/core-ar2/store.s	no	454	0.8634	320	134	186	mixed	no	no	
+mods/core-ar2/submenu.s	no	452	0.1858	28	14	14	mixed	no	no	
+mods/core-ar2/ui.c	no	2330	0.0747	64	18	46	little shared as written	no	no	
+mods/core-ar2/ui.s	no	597	0.6030	135	81	54	mixed	no	no	
+mods/core-ar2/usbin.s	no	176	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/usbphy.c	no	2314	0.0644	39	23	16	little shared as written	no	no	
+mods/core-ar2/usbring.c	no	203	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/usbring.s	no	57	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ar2/view.c	no	598	0.1438	20	11	9	mixed	no	no	
+mods/core-ar2/voiceio.c	no	523	0.1625	24	15	9	mixed	no	no	
+mods/core-dn1/audio.s	no	809	0.3795	123	48	75	mixed	no	no	
+mods/core-dn1/block.s	no	84	0.6071	23	0	23	elekloader first	no	no	
+mods/core-dn1/edit.s	no	699	0.4592	163	81	82	mixed	no	no	
+mods/core-dn1/events.s	no	3506	0.5220	885	417	468	mixed	no	no	
+mods/core-dn1/fw.s	no	255	0.0627	5	0	5	little shared as written	no	no	
+mods/core-dn1/lanes.c	no	3624	0.0814	118	74	44	little shared as written	no	no	
+mods/core-dn1/lanes.s	no	397	0.7406	177	89	88	mixed	no	no	
+mods/core-dn1/leds.s	no	75	0.7733	43	0	43	elekloader first	no	no	
+mods/core-dn1/lists.c	no	349	0.1032	11	4	7	mixed	no	no	
+mods/core-dn1/menu.s	no	3110	0.2254	297	135	162	mixed	no	no	
+mods/core-dn1/midi.s	no	380	0.5026	96	41	55	mixed	no	no	
+mods/core-dn1/names.s	no	588	0.7211	271	258	13	Modwerk first	no	no	
+mods/core-dn1/pages.s	no	983	0.2157	82	26	56	mixed	no	no	
+mods/core-dn1/params.s	no	1579	0.3274	214	56	158	mixed	no	no	
+mods/core-dn1/projdata.s	no	396	0.7197	148	116	32	Modwerk first	no	no	
+mods/core-dn1/projlist.c	no	957	0.3417	175	104	71	mixed	no	no	
+mods/core-dn1/queue.s	no	137	0.7226	47	16	31	mixed	no	no	
+mods/core-dn1/rows.s	no	345	0.1536	9	0	9	elekloader first	no	no	
+mods/core-dn1/seqmidi.s	no	409	0.5941	126	74	52	mixed	no	no	
+mods/core-dn1/system.s	no	467	0.5418	135	53	82	mixed	no	no	
+mods/core-dn1/track.s	no	353	0.3399	49	31	18	mixed	no	no	
+mods/core-dn1/voice.s	no	245	0.7837	97	25	72	mixed	no	no	
+mods/core-dn1/voices.s	no	123	0.8699	64	20	44	mixed	no	no	
+mods/core-dn2/input.c	no	527	0.0000	0	0	0	little shared as written	no	no	
+mods/core-dn2/input.h	no	52	0.0000	0	0	0	little shared as written	no	no	
+mods/core-dn2/input.s	no	157	0.2994	14	14	0	Modwerk first	no	no	
+mods/core-dn2/midi.s	no	167	0.7246	56	17	39	mixed	no	no	
+mods/core-dn2/peek.c	no	774	0.0362	6	5	1	little shared as written	no	no	
+mods/core-dn2/peek.s	no	1447	0.0000	0	0	0	little shared as written	no	no	
+mods/core-dn2/rebuild_peek.py	no	467	0.1499	26	23	3	Modwerk first	no	no	
+mods/core-dn2/sharc-bridge.s	no	1647	0.0000	0	0	0	little shared as written	no	no	
+mods/core-dn2/sysex.s	no	133	0.6842	28	10	18	mixed	no	no	
+mods/core-dn2/tasks.s	no	97	0.0000	0	0	0	little shared as written	no	no	
+mods/core-dt2/frame.s	no	79	1.0000	68	0	68	elekloader first	no	no	
+mods/core-dt2/fw.s	no	96	0.1562	4	0	4	elekloader first	no	no	
+mods/core-dt2/leds.s	no	101	1.0000	90	0	90	elekloader first	no	no	
+mods/core-dt2/personalize.s	no	70	1.0000	59	0	59	elekloader first	no	no	
+mods/core-dt2/rows.c	no	478	1.0000	467	7	460	elekloader first	no	no	
+mods/core-dt2/rows.s	no	299	1.0000	288	16	272	elekloader first	no	no	
+mods/core-dt2/store.c	no	1974	1.0000	1963	132	1831	elekloader first	no	no	
+mods/core-dt2/store.s	no	299	1.0000	288	68	220	elekloader first	no	no	
+mods/core-dt2/system.s	no	790	0.5823	219	65	154	mixed	no	no	
+mods/core-dt2/tasks.s	no	103	0.0000	0	0	0	little shared as written	no	no	
+mods/core-mc/boot.s	no	52	1.0000	41	0	41	elekloader first	no	no	
+mods/core-mc/fw.s	no	151	0.7616	104	0	104	elekloader first	no	no	
+mods/core-mc/system.s	no	712	0.6278	210	81	129	mixed	no	no	
+mods/core-mc/tasks.s	no	88	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ms/tasks.s	no	94	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/bootart.s	no	99	0.5152	26	14	12	mixed	yes	no	| the LEDs go on. Modwerk's base draws its own start-up art there; the code is our own.
+mods/core-ot/bus.s	no	1437	0.6193	621	109	512	elekloader first	no	no	
+mods/core-ot/card.c	no	133	0.0902	1	0	1	little shared as written	no	no	
+mods/core-ot/card.s	no	157	0.4650	18	11	7	mixed	no	no	
+mods/core-ot/core-ot.s	no	357	0.3782	85	18	67	elekloader first	no	no	
+mods/core-ot/dsp1.c	no	266	0.2331	51	35	16	mixed	no	no	
+mods/core-ot/dsp1.s	no	98	0.2755	16	0	16	elekloader first	yes	no	| ev_dsp_feed does the same for core 0 at state 7. Modwerk's DSP loader sends core 1
+mods/core-ot/edit.c	no	624	0.0865	32	31	1	little shared as written	no	no	
+mods/core-ot/edit.s	no	899	0.2825	98	76	22	Modwerk first	no	no	
+mods/core-ot/exports.c	no	955	0.1613	77	58	19	Modwerk first	no	no	
+mods/core-ot/file.c	no	125	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/file.s	no	175	0.6171	53	18	35	mixed	yes	no	| Modwerk's base journals the same four calls; the code is our own.
+mods/core-ot/gate.s	no	33	0.4242	3	0	3	elekloader first	no	no	
+mods/core-ot/guard.c	no	143	0.1119	5	5	0	Modwerk first	no	no	
+mods/core-ot/guard.s	no	161	0.5217	39	22	17	mixed	yes	no	| track; nonzero = refused (the first taker), the chooser stays open. Modwerk's
+mods/core-ot/held.s	no	932	0.6792	305	138	167	mixed	no	no	
+mods/core-ot/lfo.s	no	263	0.2738	19	15	4	Modwerk first	no	no	
+mods/core-ot/meter.inc	no	48	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/moments.c	no	643	0.0949	28	26	2	little shared as written	no	no	
+mods/core-ot/moments.s	no	538	0.3848	97	65	32	mixed	no	no	
+mods/core-ot/mute.s	no	388	0.1521	26	21	5	Modwerk first	no	no	
+mods/core-ot/opens.s	no	135	0.1778	2	0	2	elekloader first	yes	no	| nonzero = taken, stock opens nothing. Modwerk's MIDI generators open their pages
+mods/core-ot/pers.s	no	33	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/popup.c	no	405	0.0469	7	4	3	little shared as written	no	no	
+mods/core-ot/popup.s	no	124	0.6048	25	23	2	Modwerk first	no	no	
+mods/core-ot/preview.s	no	220	0.4773	61	42	19	mixed	no	no	
+mods/core-ot/rate.c	no	111	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/rate.s	no	161	0.4596	28	22	6	Modwerk first	no	no	
+mods/core-ot/rec.c	no	152	0.1579	2	0	2	elekloader first	no	no	
+mods/core-ot/rmeter.s	no	199	0.2211	19	18	1	Modwerk first	yes	no	| machines and mods (Modwerk's base guards CPU at the same two calls).
+mods/core-ot/screen.c	no	79	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/screen.s	no	1240	0.4089	212	107	105	mixed	no	no	
+mods/core-ot/seq.s	no	1876	0.5325	468	200	268	mixed	no	no	
+mods/core-ot/start.s	no	162	0.5741	41	35	6	Modwerk first	yes	no	| handler (the first nonzero wins; all 0 = stock's). Modwerk's base picks its
+mods/core-ot/store.c	no	5034	0.1575	377	259	118	mixed	no	no	
+mods/core-ot/store.s	no	801	0.2722	75	65	10	Modwerk first	no	no	
+mods/core-ot/tempo.c	no	111	0.0000	0	0	0	little shared as written	no	no	
+mods/core-ot/tempo.s	no	174	0.4253	35	13	22	mixed	no	no	
+mods/core-ot/tstretch.s	no	94	0.4362	15	6	9	mixed	yes	no	| (the first taker wins). Modwerk's base gates the same place on TSTR OFF; the
+mods/core-ot/ui.c	no	327	0.0734	2	0	2	little shared as written	no	no	
+mods/core-ot/ui.s	no	497	0.4105	78	61	17	Modwerk first	no	no	
+mods/core-ot/voice.s	no	1184	0.6258	342	85	257	elekloader first	no	no	
+mods/core/core.s	no	454	1.0000	443	0	443	elekloader first	no	no	
+mods/core/fast.s	no	119	1.0000	108	3	105	elekloader first	no	no	
+mods/core/fw.s	no	155	0.1032	5	0	5	elekloader first	no	no	
+mods/core/machines.s	no	1408	0.2188	73	2	71	elekloader first	no	no	
+mods/core/master.s	no	1383	0.3651	212	68	144	mixed	no	no	
+mods/core/midi.s	no	167	0.7246	55	17	38	mixed	no	no	
+mods/core/notes.s	no	256	0.5039	67	35	32	mixed	no	no	
+mods/core/render.s	no	126	1.0000	115	0	115	elekloader first	no	no	
+mods/core/settings.s	no	400	1.0000	389	0	389	elekloader first	no	no	
+mods/core/system.s	no	1166	0.5480	327	92	235	mixed	no	no	
+mods/digihalo-dn1/dhalo.h	no	557	0.0736	8	2	6	little shared as written	no	no	
+mods/digihalo-dn1/dsp.c	no	13073	0.1166	648	38	610	elekloader first	no	no	
+mods/digihalo-dn1/gentables.py	no	364	0.1071	17	17	0	Modwerk first	no	no	
+mods/digihalo-dn1/pedal.h	no	299	1.0000	288	0	288	elekloader first	no	no	
+mods/digihalo-dn1/pedal_dsp.inc	no	1916	1.0000	1905	6	1899	elekloader first	no	no	
+mods/digihalo-dn1/pedal_tables.py	no	647	0.0896	25	3	22	little shared as written	no	no	
+mods/digihalo-dn1/pedal_ui.inc	no	7808	0.9924	7644	228	7416	elekloader first	no	no	
+mods/digihalo-dn1/tables.h	no	9057	0.9628	8709	11	8698	elekloader first	no	no	
+mods/digihalo-dn1/ui.c	no	3803	0.2758	412	26	386	elekloader first	no	no	
+mods/digihoard-dn1/dhoard.h	no	401	1.0000	390	0	390	elekloader first	no	no	
+mods/digihoard-dn1/dsp.c	no	5898	1.0000	5887	18	5869	elekloader first	no	no	
+mods/digihoard-dn1/gentables.py	no	66	0.0000	0	0	0	little shared as written	no	no	
+mods/digihoard-dn1/pedal.h	no	299	1.0000	288	0	288	elekloader first	no	no	
+mods/digihoard-dn1/pedal_dsp.inc	no	1916	1.0000	1905	6	1899	elekloader first	no	no	
+mods/digihoard-dn1/pedal_tables.py	no	647	0.0896	25	3	22	little shared as written	no	no	
+mods/digihoard-dn1/pedal_ui.inc	no	7808	0.9924	7644	228	7416	elekloader first	no	no	
+mods/digihoard-dn1/tables.h	no	9240	1.0000	9229	23	9206	elekloader first	no	no	
+mods/digihoard-dn1/ui.c	no	2653	1.0000	2642	11	2631	elekloader first	no	no	
+mods/digiprism-dn1/dprism.h	no	658	0.9894	618	0	618	elekloader first	no	no	
+mods/digiprism-dn1/dsp.c	no	17380	0.9801	16803	18	16785	elekloader first	no	no	
+mods/digiprism-dn1/gentables.py	no	1037	0.0559	25	3	22	little shared as written	no	no	
+mods/digiprism-dn1/tables.h	no	19093	1.0000	19082	11	19071	elekloader first	no	no	
+mods/digiprism-dn1/ui.c	no	10950	0.9591	10025	193	9832	elekloader first	no	no	
+mods/digireel-dn1/dreel.h	no	267	1.0000	256	0	256	elekloader first	no	no	
+mods/digireel-dn1/dsp.c	no	3368	1.0000	3357	2	3355	elekloader first	no	no	
+mods/digireel-dn1/gentables.py	no	114	0.0000	0	0	0	little shared as written	no	no	
+mods/digireel-dn1/pedal.h	no	299	1.0000	288	0	288	elekloader first	no	no	
+mods/digireel-dn1/pedal_dsp.inc	no	1916	1.0000	1905	6	1899	elekloader first	no	no	
+mods/digireel-dn1/pedal_tables.py	no	647	0.0896	25	3	22	little shared as written	no	no	
+mods/digireel-dn1/pedal_ui.inc	no	7808	0.9924	7644	228	7416	elekloader first	no	no	
+mods/digireel-dn1/tables.h	no	9524	1.0000	9513	11	9502	elekloader first	no	no	
+mods/digireel-dn1/ui.c	no	1989	1.0000	1978	8	1970	elekloader first	no	no	
+mods/digiswarm-dn1/dsp.c	no	11082	1.0000	11071	28	11043	elekloader first	no	no	
+mods/digiswarm-dn1/dswarm.h	no	482	1.0000	471	0	471	elekloader first	no	no	
+mods/digiswarm-dn1/gentables.py	no	582	0.1203	26	3	23	elekloader first	no	no	
+mods/digiswarm-dn1/tables.h	no	4834	1.0000	4823	0	4823	elekloader first	no	no	
+mods/digiswarm-dn1/ui.c	no	8817	0.9876	8620	183	8437	elekloader first	no	no	
+mods/digitide-dn1/dsp.c	no	7652	1.0000	7641	1	7640	elekloader first	no	no	
+mods/digitide-dn1/dtide.h	no	321	1.0000	310	0	310	elekloader first	no	no	
+mods/digitide-dn1/gentables.py	no	167	0.1138	8	6	2	Modwerk first	no	no	
+mods/digitide-dn1/pedal.h	no	299	1.0000	288	0	288	elekloader first	no	no	
+mods/digitide-dn1/pedal_dsp.inc	no	1916	1.0000	1905	6	1899	elekloader first	no	no	
+mods/digitide-dn1/pedal_tables.py	no	647	0.0896	25	3	22	little shared as written	no	no	
+mods/digitide-dn1/pedal_ui.inc	no	7808	0.9924	7644	228	7416	elekloader first	no	no	
+mods/digitide-dn1/tables.h	no	9555	1.0000	9544	11	9533	elekloader first	no	no	
+mods/digitide-dn1/ui.c	no	3423	0.9988	3397	15	3382	elekloader first	no	no	
+mods/digitriad-dn1/dsp.c	no	5186	1.0000	5175	9	5166	elekloader first	no	no	
+mods/digitriad-dn1/dtriad.h	no	368	1.0000	357	0	357	elekloader first	no	no	
+mods/digitriad-dn1/gentables.py	no	729	0.0000	0	0	0	little shared as written	no	no	
+mods/digitriad-dn1/pedal.h	no	299	1.0000	288	0	288	elekloader first	no	no	
+mods/digitriad-dn1/pedal_dsp.inc	no	1916	1.0000	1905	6	1899	elekloader first	no	no	
+mods/digitriad-dn1/pedal_tables.py	no	647	0.0896	25	3	22	little shared as written	no	no	
+mods/digitriad-dn1/pedal_ui.inc	no	7808	0.9924	7644	228	7416	elekloader first	no	no	
+mods/digitriad-dn1/tables.h	no	10383	1.0000	10372	169	10203	elekloader first	no	no	
+mods/digitriad-dn1/ui.c	no	2583	1.0000	2572	17	2555	elekloader first	no	no	
+mods/drive-loader-a4mk2/boot.c	no	3299	0.0388	40	27	13	little shared as written	no	no	
+mods/drive-loader-a4mk2/clip.inc	no	375	0.0747	17	3	14	little shared as written	no	no	
+mods/drive-loader-a4mk2/dl.h	no	1049	0.1249	65	51	14	Modwerk first	no	no	
+mods/drive-loader-a4mk2/dlink.c	no	36142	0.0314	342	228	114	little shared as written	no	no	
+mods/drive-loader-a4mk2/dstore.c	no	21204	0.0444	244	125	119	little shared as written	no	no	
+mods/drive-loader-a4mk2/dstore.h	no	970	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-a4mk2/flush.s	no	199	0.3769	26	20	6	Modwerk first	no	no	
+mods/drive-loader-a4mk2/fs.h	no	590	0.0424	3	0	3	little shared as written	no	no	
+mods/drive-loader-a4mk2/json.c	no	3523	0.0343	43	39	4	little shared as written	no	no	
+mods/drive-loader-a4mk2/json.h	no	229	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-a4mk2/lib.c	no	3818	0.0739	87	43	44	little shared as written	no	no	
+mods/drive-loader-a4mk2/lib.h	no	143	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-a4mk2/names.inc	no	906	0.0894	24	13	11	little shared as written	no	no	
+mods/drive-loader-a4mk2/page.c	no	17489	0.0488	235	133	102	little shared as written	no	no	
+mods/drive-loader-a4mk2/page.s	no	181	0.4807	29	10	19	mixed	no	no	
+mods/drive-loader-a4mk2/park.c	no	2231	0.0421	37	34	3	little shared as written	no	no	
+mods/drive-loader-a4mk2/park.h	no	126	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-a4mk2/payload.c	no	2043	0.0759	64	27	37	little shared as written	no	no	
+mods/drive-loader-a4mk2/proj.c	no	4541	0.0575	58	24	34	little shared as written	no	no	
+mods/drive-loader-a4mk2/proj.h	no	599	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-a4mk2/projunit.c	no	5708	0.0221	32	25	7	little shared as written	no	no	
+mods/drive-loader-a4mk2/route.c	no	9336	0.0483	213	73	140	little shared as written	no	no	
+mods/drive-loader-a4mk2/route.s	no	227	0.1366	20	7	13	mixed	no	no	
+mods/drive-loader-a4mk2/sha256.c	no	819	0.2930	141	81	60	mixed	no	no	
+mods/drive-loader-a4mk2/skip.c	no	2172	0.0470	25	20	5	little shared as written	no	no	
+mods/drive-loader-a4mk2/skip.h	no	544	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-a4mk2/store.c	no	5555	0.0833	173	73	100	little shared as written	no	no	
+mods/drive-loader-a4mk2/telos.c	no	7168	0.0438	80	44	36	little shared as written	no	no	
+mods/drive-loader-a4mk2/win.c	no	733	0.2087	65	60	5	Modwerk first	no	no	
+mods/drive-loader-a4mk2/win.h	no	73	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/boot.c	no	3651	0.0345	38	27	11	little shared as written	no	no	
+mods/drive-loader-ar2/clip.inc	no	375	0.0747	17	3	14	little shared as written	no	no	
+mods/drive-loader-ar2/dl.h	no	1214	0.1079	65	51	14	Modwerk first	no	no	
+mods/drive-loader-ar2/dlink.c	no	34867	0.0318	337	221	116	little shared as written	no	no	
+mods/drive-loader-ar2/dstore.c	no	13189	0.0627	250	116	134	little shared as written	no	no	
+mods/drive-loader-ar2/dstore.h	no	733	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/flush.s	no	199	0.3769	26	20	6	Modwerk first	no	no	
+mods/drive-loader-ar2/fs.c	no	1322	0.1074	32	13	19	mixed	no	no	
+mods/drive-loader-ar2/fs.h	no	352	0.1051	4	0	4	elekloader first	no	no	
+mods/drive-loader-ar2/json.c	no	3523	0.0343	43	39	4	little shared as written	no	no	
+mods/drive-loader-ar2/json.h	no	229	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/lib.c	no	3883	0.0726	87	43	44	little shared as written	no	no	
+mods/drive-loader-ar2/lib.h	no	134	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/names.inc	no	906	0.0894	24	13	11	little shared as written	no	no	
+mods/drive-loader-ar2/page.c	no	16310	0.0568	251	147	104	little shared as written	no	no	
+mods/drive-loader-ar2/page.s	no	273	0.6227	60	21	39	mixed	no	no	
+mods/drive-loader-ar2/park.c	no	1843	0.0510	37	34	3	little shared as written	no	no	
+mods/drive-loader-ar2/park.h	no	126	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/payload.c	no	1947	0.0796	64	27	37	little shared as written	no	no	
+mods/drive-loader-ar2/proj.c	no	4546	0.0574	58	24	34	little shared as written	no	no	
+mods/drive-loader-ar2/proj.h	no	555	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/projunit.c	no	5638	0.0223	32	25	7	little shared as written	no	no	
+mods/drive-loader-ar2/route.c	no	10135	0.0472	218	77	141	little shared as written	no	no	
+mods/drive-loader-ar2/route.s	no	286	0.2517	36	13	23	mixed	no	no	
+mods/drive-loader-ar2/sha256.c	no	819	0.2930	141	81	60	mixed	no	no	
+mods/drive-loader-ar2/skip.c	no	2172	0.0470	25	20	5	little shared as written	no	no	
+mods/drive-loader-ar2/skip.h	no	544	0.0000	0	0	0	little shared as written	no	no	
+mods/drive-loader-ar2/telos.c	no	7165	0.0442	82	46	36	little shared as written	no	no	
+mods/drive-loader-ar2/tools/modsrpc.py	no	1817	0.0875	96	6	90	little shared as written	no	no	
+mods/drive-loader-ar2/win.c	no	649	0.1294	18	14	4	Modwerk first	no	no	
+mods/drive-loader-ar2/win.h	no	73	0.0000	0	0	0	little shared as written	no	no	
+mods/dspload-ot/pump.c	no	1331	0.0195	4	4	0	little shared as written	no	no	
+mods/fxkit-dn1/fxkit.c	no	13377	0.9631	12616	147	12469	elekloader first	no	no	
+mods/intercepts-ot/intercepts.s	no	604	0.2252	68	49	19	mixed	no	no	
+mods/machine-pages/dev.h	no	139	0.0000	0	0	0	little shared as written	no	no	
+mods/machine-pages/menu.c	no	1437	0.0772	28	10	18	little shared as written	no	no	
+mods/machine-pages/menu.s	no	117	0.1624	5	1	4	elekloader first	no	no	
+mods/machine-pages/pages.c	no	3212	0.7366	2113	56	2057	elekloader first	no	no	
+mods/machine-pages/pages.s	no	2081	0.9582	1829	557	1272	mixed	no	no	
+mods/machine-pages/params.c	no	588	1.0000	577	3	574	elekloader first	no	no	
+mods/machine-pages/params.s	no	365	1.0000	354	45	309	elekloader first	no	no	
+mods/machine-pages/sdk_alpha.c	no	1053	0.0912	30	14	16	little shared as written	no	no	
+mods/machine-pages/sdk_alpha.s	no	55	0.4909	5	3	2	mixed	no	no	
+mods/machine-pages/src.c	no	2894	0.7923	2079	10	2069	elekloader first	no	no	
+mods/machine-pages/src.h	no	179	0.2849	40	0	40	elekloader first	no	no	
+mods/machine-pages/src.s	no	473	0.9366	396	81	315	elekloader first	no	no	
+mods/machines-dn1/dev.h	no	158	0.0000	0	0	0	little shared as written	no	no	
+mods/machines-dn1/machines.c	no	2904	0.0782	68	37	31	little shared as written	no	no	
+mods/machines-dn1/sdk_alpha.c	no	2969	0.0775	58	25	33	little shared as written	no	no	
+mods/machines-dn1/tables.h	no	1317	0.5285	655	9	646	elekloader first	no	no	
+mods/machines-dn2/dev.h	no	106	0.1698	7	0	7	elekloader first	no	no	
+mods/machines-dn2/dispatch.s	no	7372	0.0000	0	0	0	little shared as written	no	no	
+mods/machines-dn2/dn2.h	no	241	0.0539	2	0	2	little shared as written	no	no	
+mods/machines-dn2/hooks.s	no	1433	0.3643	198	135	63	mixed	no	no	
+mods/machines-dn2/machines.c	no	4094	0.0327	33	14	19	little shared as written	no	no	
+mods/machines-dn2/rebuild_dispatch.py	no	164	0.3963	30	22	8	mixed	no	no	
+mods/machines-dn2/sdk_alpha.c	no	2535	0.0789	61	17	44	little shared as written	no	no	
+mods/machines-dn2/start.s	no	42	0.5238	11	0	11	elekloader first	no	no	
+mods/machines-ot/machines.c	no	3024	0.3717	527	462	65	Modwerk first	yes	no	* record has the layout and meaning of version 1 of Modwerk's record of the
+mods/machines-ot/seams.s	no	1155	0.4797	241	192	49	Modwerk first	no	no	
+mods/sdk-alpha/machine.c	no	3961	0.0611	53	31	22	little shared as written	no	no	
+mods/sdk-alpha/machine.h	no	397	0.0831	11	0	11	little shared as written	no	no	
+mods/sendbus-ar2/clock.c	no	957	0.9969	943	930	13	Modwerk first	yes	yes	// Copyright (C) 2026 repeat98, stigmagit and the elekloader contributors.
+mods/sendbus-ar2/fx-tables.h	no	1938	1.0000	1927	1273	654	mixed	yes	yes	// Copyright (C) 2026 repeat98, stigmagit and the elekloader contributors.
+mods/sendbus-ar2/sendbus.c	no	12494	0.9022	10639	10468	171	Modwerk first	yes	yes	// Copyright (C) 2026 npp1993, repeat98, stigmagit, irpina and the elekloader contributors.
+mods/sendbus-ar2/sendbus.s	no	2020	1.0000	2009	2000	9	Modwerk first	yes	yes	| Copyright (C) 2026 repeat98, stigmagit and the elekloader contributors.
+mods/seq-events-dn1/dev.h	no	1019	1.0000	1008	3	1005	elekloader first	no	no	
+mods/seq-events-dn1/seq.s	no	1285	1.0000	1274	324	950	mixed	no	no	
+mods/seq-events-dt1/dev.h	no	1456	1.0000	1445	6	1439	elekloader first	no	no	
+mods/seq-events-dt1/seq.s	no	1326	1.0000	1315	294	1021	elekloader first	no	no	
+mods/seq-events-ot/dev.h	no	2178	0.3136	363	7	356	elekloader first	no	no	
+mods/seq-events-ot/fire.c	no	2348	0.0903	91	15	76	little shared as written	no	no	
+mods/seq-events-ot/seq.s	no	255	0.4118	56	41	15	mixed	no	no	
+mods/seq-events/seq.c	no	1628	1.0000	1617	11	1606	elekloader first	no	no	
+mods/seqrows-ot/seqrows.s	no	36	0.5278	8	8	0	Modwerk first	no	no	
+mods/settings-ot/settings.c	no	3024	0.0506	43	37	6	little shared as written	no	no	
+mods/smpl-knob-c/knobc.c	no	164	0.1707	6	0	6	elekloader first	no	no	
+mods/smpl-machines/gate.s	no	477	0.8113	184	97	87	mixed	no	no	
+mods/smpl-machines/smpl.c	no	5335	0.0761	120	52	68	little shared as written	no	no	
+mods/trig-events-ot/trig.s	no	252	0.6548	63	21	42	mixed	no	no	
+mods/usb-audio-in-ot/usbin.c	no	1853	0.0680	16	9	7	little shared as written	no	no	
+mods/usb-audio-ot/usbaudio.c	no	4050	0.1057	128	94	34	mixed	no	no	
+mods/usb-midi-ot/framer.s	no	45	0.3556	5	4	1	Modwerk first	no	no	
+mods/usb-midi-ot/usbmidi.c	no	1394	0.1471	79	67	12	Modwerk first	no	no	
+mods/usb-ot/feed.c	no	277	0.2238	51	35	16	mixed	no	no	
+mods/usb-ot/seams.s	no	603	0.3151	80	45	35	mixed	no	no	
+mods/usb-ot/usb.c	no	2160	0.0810	54	43	11	little shared as written	no	no	
+mods/voices-ar2/sections.c	no	306	1.0000	295	295	0	Modwerk first	yes	yes	// Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors.
+mods/voices-ar2/voice.c	no	4226	0.9991	4200	4135	65	Modwerk first	yes	yes	// Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors.
+mods/voices-ar2/voice.s	no	68	1.0000	57	51	6	Modwerk first	yes	yes	| Copyright (C) 2026 npp1993, repeat98 and the elekloader contributors.
+packaging/build_kit.py	no	777	0.1441	29	3	26	elekloader first	no	no	
+packaging/build_macos.py	no	1488	0.0786	37	0	37	little shared as written	no	no	
+packaging/build_web.py	no	5699	0.0186	26	1	25	little shared as written	no	no	
+packaging/build_windows.py	no	686	0.1516	37	0	37	elekloader first	no	no	
+packaging/elekloader_main.py	no	13	0.0000	0	0	0	little shared as written	no	no	
+packaging/shop_updates.py	no	741	0.0729	18	0	18	little shared as written	no	no	
+packaging/submit_mod.py	no	8716	0.0059	15	0	15	little shared as written	no	no	
+packaging/thumbs.py	no	2095	0.0606	49	41	8	little shared as written	no	no	
+tests/core_a4mk2_cold_host.c	yes	8158	0.0119	31	25	6	little shared as written	no	no	
+tests/core_a4mk2_ext_host.c	yes	16012	0.0176	84	58	26	little shared as written	no	no	
+tests/core_a4mk2_libkeep_host.c	yes	1609	0.0938	52	43	9	little shared as written	no	no	
+tests/core_a4mk2_perfkeep_host.c	yes	1578	0.0779	44	32	12	little shared as written	no	no	
+tests/core_a4mk2_stepkeep_host.c	yes	3010	0.0449	39	29	10	little shared as written	no	no	
+tests/core_ar2_cold_host.c	yes	7536	0.0129	31	25	6	little shared as written	no	no	
+tests/core_ar2_ext_host.c	yes	15375	0.0183	84	58	26	little shared as written	no	no	
+tests/core_ar2_libkeep_host.c	yes	1750	0.0863	52	43	9	little shared as written	no	no	
+tests/core_ar2_scale_host.c	yes	955	0.0597	13	2	11	little shared as written	no	no	
+tests/core_ar2_scenekeep_host.c	yes	2577	0.0237	6	2	4	little shared as written	no	no	
+tests/core_ar2_slots_host.c	yes	1699	0.0795	33	17	16	little shared as written	no	no	
+tests/core_ar2_stepx_host.c	yes	3780	0.0320	33	12	21	little shared as written	no	no	
+tests/digitakt_src_storage.py	yes	9091	0.0241	43	29	14	little shared as written	no	no	
+tests/drive_a4_lib_host.c	yes	1945	0.0730	43	24	19	little shared as written	no	no	
+tests/drive_a4_page_host.c	yes	5239	0.0454	50	34	16	little shared as written	no	no	
+tests/drive_a4_park_host.c	yes	634	0.1719	54	29	25	mixed	no	no	
+tests/drive_a4_payload_host.c	yes	2942	0.0496	46	30	16	little shared as written	no	no	
+tests/drive_a4_proj_host.c	yes	1798	0.0745	42	30	12	little shared as written	no	no	
+tests/drive_a4_projunit_host.c	yes	2576	0.0967	78	29	49	little shared as written	no	no	
+tests/drive_a4_route_host.c	yes	4423	0.0384	49	26	23	little shared as written	no	no	
+tests/drive_a4_store_host.c	yes	2719	0.0599	43	35	8	little shared as written	no	no	
+tests/drive_a4_telos_host.c	yes	2931	0.0399	40	18	22	little shared as written	no	no	
+tests/drive_build_rows_host.c	yes	3402	0.0450	53	17	36	little shared as written	no	no	
+tests/drive_check_tick_host.c	yes	1298	0.0431	12	11	1	little shared as written	no	no	
+tests/drive_depth_host.c	yes	773	0.0530	8	6	2	little shared as written	no	no	
+tests/drive_fake_ekfs.inc	yes	1240	0.0403	6	5	1	little shared as written	no	no	
+tests/drive_lib_host.c	yes	1283	0.0608	23	11	12	little shared as written	no	no	
+tests/drive_link_host.c	yes	1819	0.0346	19	19	0	little shared as written	no	no	
+tests/drive_move_host.c	yes	4301	0.0302	31	19	12	little shared as written	no	no	
+tests/drive_page_clip_host.c	yes	171	0.1754	8	8	0	Modwerk first	no	no	
+tests/drive_park_host.c	yes	634	0.1719	54	29	25	mixed	no	no	
+tests/drive_payload_host.c	yes	3381	0.0547	52	32	20	little shared as written	no	no	
+tests/drive_proj_host.c	yes	1798	0.0745	42	30	12	little shared as written	no	no	
+tests/drive_projects_model.py	yes	1066	0.0403	10	0	10	little shared as written	no	no	
+tests/drive_projunit_host.c	yes	2539	0.0981	78	29	49	little shared as written	no	no	
+tests/drive_reader_host.c	yes	749	0.1535	26	10	16	mixed	no	no	
+tests/drive_route_names_host.c	yes	416	0.1178	16	13	3	Modwerk first	no	no	
+tests/drive_skip_host.c	yes	716	0.1718	35	24	11	mixed	no	no	
+tests/drive_store_host.c	yes	2043	0.0778	60	39	21	little shared as written	no	no	
+tests/drive_telos_host.c	yes	3962	0.0480	44	19	25	little shared as written	no	no	
+tests/fixtures/core-ar2-fx-sends/handlers.c	yes	132	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/core-ar2-fx-sends/harness.s	yes	568	0.1496	30	30	0	Modwerk first	no	no	
+tests/fixtures/core-ar2-sample/handlers.c	yes	92	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/core-ar2-sample/harness.s	yes	176	0.0852	4	2	2	little shared as written	no	no	
+tests/fixtures/core-ar2-sample/mutecheck.s	yes	43	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/core-ar2-sample/slot.s	yes	43	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/digitakt-src-parameters/parameters.c	yes	305	0.1049	10	8	2	Modwerk first	no	no	
+tests/fixtures/digitakt-src-storage/fixture.c	yes	1086	0.0617	12	10	2	little shared as written	no	no	
+tests/fixtures/octatrack-bootart/probe.c	yes	113	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-card/probe.c	yes	110	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-dsp-feed/probe.c	yes	146	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-dsp1/probe.c	yes	115	0.2522	7	7	0	Modwerk first	no	no	
+tests/fixtures/octatrack-edit/probe.c	yes	1094	0.0155	6	0	6	little shared as written	no	no	
+tests/fixtures/octatrack-file/probe.c	yes	150	0.1533	12	8	4	mixed	no	no	
+tests/fixtures/octatrack-guard/probe.c	yes	87	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-held/probe.c	yes	497	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-job/probe.c	yes	73	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-lfo-wave/probe.c	yes	155	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-machine-probe/probe.c	yes	233	0.1159	5	0	5	elekloader first	no	no	
+tests/fixtures/octatrack-mute/probe.c	yes	120	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-note-key/entry.s	yes	254	0.2283	25	25	0	Modwerk first	no	no	
+tests/fixtures/octatrack-note-key/probe.c	yes	71	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-opens/probe.c	yes	72	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-pers/probe.c	yes	136	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-popup/probe.c	yes	145	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-preview/probe.c	yes	147	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-pset/probe.c	yes	151	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-rate/probe.c	yes	73	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-rmeter/probe.c	yes	64	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-scene/probe.c	yes	62	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-seq-events/probe.c	yes	808	0.1473	31	0	31	elekloader first	no	no	
+tests/fixtures/octatrack-seq/probe.c	yes	737	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-seqrows/probe.c	yes	136	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-settings/probe.c	yes	199	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-start/probe.c	yes	136	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-step-built/probe.c	yes	1081	0.0444	13	12	1	little shared as written	no	no	
+tests/fixtures/octatrack-store/probe.c	yes	586	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-tail-kill/probe.c	yes	206	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-tempo/probe.c	yes	48	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-timer/probe.c	yes	73	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-track-trig/probe.c	yes	244	0.0492	1	1	0	little shared as written	no	no	
+tests/fixtures/octatrack-tstretch/probe.c	yes	40	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-ui42/probe.c	yes	441	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/octatrack-voice/probe.c	yes	1469	0.0858	69	50	19	little shared as written	no	no	
+tests/fixtures/sharc-kernel/kernels.s	yes	112	0.0000	0	0	0	little shared as written	no	no	
+tests/fixtures/sharc-kernel/probe.s	yes	686	0.0000	0	0	0	little shared as written	no	no	
+tests/probe_digitakt_filter_menu.py	yes	1145	0.0908	37	30	7	little shared as written	no	no	
+tests/probe_digitakt_shown.py	yes	1508	0.1028	55	44	11	Modwerk first	no	no	
+tests/probe_digitakt_src.py	yes	2242	0.0384	28	23	5	little shared as written	no	no	
+tests/probe_octatrack_dsp_feed.py	yes	910	0.0780	32	12	20	little shared as written	yes	no	until a power cycle (Modwerk's hardware traps, OCTATRACK_HARDWARE_TRAPS.md); ot_emu does not
+tests/probe_octatrack_note_key.py	yes	1808	0.0393	32	12	20	little shared as written	no	no	
+tests/probe_octatrack_seq_events.py	yes	5524	0.0241	52	24	28	little shared as written	no	no	
+tests/probe_octatrack_step_built.py	yes	5889	0.0183	36	12	24	little shared as written	no	no	
+tests/probe_octatrack_tail_kill.py	yes	1872	0.0422	32	12	20	little shared as written	no	no	
+tests/probe_octatrack_track_trig.py	yes	2959	0.0375	41	17	24	little shared as written	no	no	
+tests/sdk_alpha_devices.py	yes	7339	0.0312	64	38	26	little shared as written	no	no	
+tests/sdk_alpha_harness.py	yes	3039	0.0332	42	41	1	little shared as written	no	no	
+tests/sdk_alpha_viewer.py	yes	662	0.0000	0	0	0	little shared as written	no	no	
+tests/test_analog_four_mk2.py	yes	5469	0.0091	15	4	11	little shared as written	no	no	
+tests/test_catalog_link.py	yes	1319	0.0243	10	1	9	little shared as written	no	no	
+tests/test_core_a4mk2_cold.py	yes	379	0.1187	11	3	8	mixed	no	no	
+tests/test_core_a4mk2_ext.py	yes	663	0.1026	23	4	19	elekloader first	no	no	
+tests/test_core_a4mk2_keep.py	yes	212	0.1274	5	0	5	elekloader first	no	no	
+tests/test_core_ar2_ext.py	yes	804	0.1244	31	10	21	mixed	no	no	
+tests/test_core_ar2_fx_sends.py	yes	730	0.0521	5	4	1	little shared as written	no	no	
+tests/test_core_ar2_libkeep.py	yes	162	0.2407	9	3	6	mixed	no	no	
+tests/test_core_ar2_sample.py	yes	2516	0.0700	34	24	10	little shared as written	no	no	
+tests/test_core_ar2_scale.py	yes	497	0.0584	7	0	7	little shared as written	no	no	
+tests/test_core_ar2_scenekeep.py	yes	152	0.2763	12	3	9	elekloader first	no	no	
+tests/test_core_ar2_stepx.py	yes	166	0.3313	14	3	11	elekloader first	no	no	
+tests/test_digitakt2.py	yes	5453	0.0281	31	7	24	little shared as written	no	no	
+tests/test_digitone.py	yes	1557	0.0340	9	0	9	little shared as written	no	no	
+tests/test_digitone2.py	yes	6760	0.0198	33	3	30	little shared as written	no	no	
+tests/test_digitone_lfo_names.py	yes	881	0.1033	36	31	5	Modwerk first	no	no	
+tests/test_dn1_projlist.c	yes	1488	0.0269	7	7	0	little shared as written	no	no	
+tests/test_dn1_projlist.py	yes	116	0.6638	28	15	13	mixed	no	no	
+tests/test_dn2_dispatch.py	yes	4527	0.0161	18	16	2	little shared as written	no	no	
+tests/test_dn2_dsp_peek.c	yes	480	0.0646	8	5	3	little shared as written	no	no	
+tests/test_dn2_dsp_peek.py	yes	1431	0.0643	37	34	3	little shared as written	no	no	
+tests/test_dn2_filter_capture.py	yes	1710	0.0480	35	27	8	little shared as written	no	no	
+tests/test_dn2_input.c	yes	502	0.0000	0	0	0	little shared as written	no	no	
+tests/test_dn2_input.py	yes	94	0.6277	21	7	14	mixed	no	no	
+tests/test_dn2_machine_memory.py	yes	857	0.0513	22	21	1	little shared as written	no	no	
+tests/test_dn2_machine_stack.py	yes	1100	0.0582	28	24	4	little shared as written	no	no	
+tests/test_dn2_machines.c	yes	6100	0.0579	95	50	45	little shared as written	no	no	
+tests/test_dn2_machines.py	yes	5603	0.0707	132	112	20	little shared as written	no	no	
+tests/test_drive.py	yes	15000	0.0097	36	9	27	little shared as written	no	no	
+tests/test_drive_a4_dstore_host.py	yes	454	0.0551	3	1	2	little shared as written	no	no	
+tests/test_drive_a4_lib.py	yes	894	0.0794	16	5	11	little shared as written	no	no	
+tests/test_drive_a4_link_store.py	yes	1406	0.0448	19	7	12	little shared as written	no	no	
+tests/test_drive_a4_page.py	yes	2339	0.0329	22	9	13	little shared as written	no	no	
+tests/test_drive_a4_park.py	yes	1392	0.0438	15	4	11	little shared as written	no	no	
+tests/test_drive_a4_payload.py	yes	1911	0.0372	16	5	11	little shared as written	no	no	
+tests/test_drive_a4_proj.py	yes	2971	0.0249	17	4	13	little shared as written	no	no	
+tests/test_drive_a4_projunit.py	yes	2946	0.0261	20	7	13	little shared as written	no	no	
+tests/test_drive_a4_route.py	yes	200	0.0700	3	0	3	little shared as written	no	no	
+tests/test_drive_a4_store.py	yes	348	0.0402	3	0	3	little shared as written	no	no	
+tests/test_drive_a4_telos.py	yes	3417	0.0556	67	27	40	little shared as written	no	no	
+tests/test_drive_abs16.py	yes	1259	0.0413	14	1	13	little shared as written	no	no	
+tests/test_drive_claims.py	yes	1886	0.0239	12	0	12	little shared as written	no	no	
+tests/test_drive_collections.py	yes	2227	0.0229	13	1	12	little shared as written	no	no	
+tests/test_drive_knobs.py	yes	3932	0.0244	19	3	16	little shared as written	no	no	
+tests/test_drive_lib.py	yes	813	0.0873	16	5	11	little shared as written	no	no	
+tests/test_drive_link.py	yes	6329	0.0324	40	4	36	little shared as written	no	no	
+tests/test_drive_link_store.py	yes	3069	0.0202	18	6	12	little shared as written	no	no	
+tests/test_drive_page.py	yes	3699	0.0798	74	20	54	little shared as written	no	no	
+tests/test_drive_park.py	yes	663	0.0920	15	4	11	little shared as written	no	no	
+tests/test_drive_payload.py	yes	1713	0.0414	16	5	11	little shared as written	no	no	
+tests/test_drive_payload_skip.py	yes	3631	0.0419	38	12	26	little shared as written	no	no	
+tests/test_drive_proj.py	yes	2871	0.0307	20	6	14	little shared as written	no	no	
+tests/test_drive_projunit.py	yes	2687	0.0287	20	7	13	little shared as written	no	no	
+tests/test_drive_reserve.py	yes	3049	0.0049	4	0	4	little shared as written	no	no	
+tests/test_drive_route.py	yes	3740	0.0508	41	11	30	little shared as written	no	no	
+tests/test_drive_std.py	yes	1223	0.0581	16	1	15	little shared as written	no	no	
+tests/test_drive_stock_shadow.py	yes	965	0.0539	14	1	13	little shared as written	no	no	
+tests/test_drive_store.py	yes	5358	0.0073	6	0	6	little shared as written	no	no	
+tests/test_drive_store_host.py	yes	3824	0.0209	14	1	13	little shared as written	no	no	
+tests/test_drive_telos.py	yes	3057	0.0572	63	27	36	little shared as written	no	no	
+tests/test_drive_top_stage.py	yes	2241	0.0303	19	6	13	little shared as written	no	no	
+tests/test_gui.py	yes	1954	0.0143	6	0	6	little shared as written	no	no	
+tests/test_link.py	yes	2084	0.0182	5	1	4	little shared as written	no	no	
+tests/test_link_refusals.py	yes	25016	0.0109	62	3	59	little shared as written	no	no	
+tests/test_model_cycles.py	yes	2516	0.0076	8	0	8	little shared as written	no	no	
+tests/test_notices.py	yes	304	0.0000	0	0	0	little shared as written	no	no	
+tests/test_octabam.py	yes	9370	0.0054	18	0	18	little shared as written	no	no	
+tests/test_octatrack.py	yes	42559	0.0164	117	51	66	little shared as written	no	no	
+tests/test_octatrack_boot.py	yes	1992	0.0417	29	14	15	little shared as written	no	no	
+tests/test_patcher.py	yes	2372	0.0451	53	0	53	little shared as written	no	no	
+tests/test_portable.py	yes	747	0.0254	8	0	8	little shared as written	no	no	
+tests/test_releases.py	yes	1177	0.0161	8	0	8	little shared as written	no	no	
+tests/test_rytm_mk1.py	yes	2250	0.0280	19	0	19	little shared as written	no	no	
+tests/test_rytm_mk2.py	yes	8035	0.0024	8	0	8	little shared as written	no	no	
+tests/test_sdk.py	yes	15643	0.0075	19	0	19	little shared as written	no	no	
+tests/test_sdk_alpha.py	yes	5810	0.0332	81	76	5	little shared as written	no	no	
+tests/test_sdk_alpha_defaults.py	yes	377	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_dn1.c	yes	2678	0.0463	64	15	49	little shared as written	no	no	
+tests/test_sdk_alpha_dt1.c	yes	3277	0.0711	96	20	76	little shared as written	no	no	
+tests/test_sdk_alpha_glyphs.py	yes	845	0.0663	12	8	4	little shared as written	no	no	
+tests/test_sdk_alpha_hiding.py	yes	517	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_host.py	yes	1600	0.0481	22	19	3	little shared as written	no	no	
+tests/test_sdk_alpha_knobs.py	yes	1012	0.0119	1	1	0	little shared as written	no	no	
+tests/test_sdk_alpha_labels.py	yes	411	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_lfo.py	yes	477	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_machine.c	yes	2813	0.0690	49	26	23	little shared as written	no	no	
+tests/test_sdk_alpha_machines.py	yes	683	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_midi.py	yes	718	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_mono.py	yes	1099	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_render.c	yes	1440	0.0840	30	22	8	little shared as written	no	no	
+tests/test_sdk_alpha_render.py	yes	889	0.2036	59	38	21	mixed	no	no	
+tests/test_sdk_alpha_saving.py	yes	350	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sdk_alpha_sound.py	yes	639	0.0188	1	1	0	little shared as written	no	no	
+tests/test_sdk_alpha_values.py	yes	171	0.0000	0	0	0	little shared as written	no	no	
+tests/test_sharc.py	yes	2475	0.0251	29	27	2	little shared as written	no	no	
+tests/test_sharc_active.py	yes	1351	0.0370	17	17	0	little shared as written	no	no	
+tests/test_sharc_build.py	yes	1054	0.0503	9	7	2	little shared as written	no	no	
+tests/test_sharc_filter.py	yes	1717	0.0728	26	18	8	little shared as written	no	no	
+tests/test_sharc_kernels.py	yes	4831	0.0238	27	23	4	little shared as written	no	no	
+tests/test_sharc_probe.py	yes	227	0.0793	7	7	0	little shared as written	no	no	
+tests/test_sharc_profile.py	yes	1321	0.0363	15	15	0	little shared as written	no	no	
+tests/test_sharc_voice.py	yes	1032	0.0882	14	12	2	little shared as written	no	no	
+tests/test_store.py	yes	10092	0.0136	27	2	25	little shared as written	no	no	
+tests/test_telos_ready.py	yes	1622	0.0277	12	0	12	little shared as written	no	no	
+tests/test_telos_view.mjs	yes	4185	0.0275	16	5	11	little shared as written	no	no	
+tests/test_units.py	yes	33100	0.0266	233	58	175	little shared as written	no	no	
+tests/test_voices_ar2_host.py	yes	173	0.2543	10	6	4	mixed	yes	no	"""voices-ar2's machine list sections (mods/voices-ar2/sections.c, from Modwerk's Rytm base), built for
+tests/test_web.mjs	yes	1430	0.0343	5	0	5	little shared as written	no	no	
+tests/voices_ar2_sections_host.c	yes	449	0.0423	8	6	2	little shared as written	no	no	
+web/bridge.py	no	1945	0.0509	22	2	20	little shared as written	no	no	
+web/worker.js	no	863	0.0776	12	0	12	little shared as written	no	no	
