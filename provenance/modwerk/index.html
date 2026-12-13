@@ -36,6 +36,15 @@
   ul { padding-left: 1.25rem; } li { margin: .35rem 0; }
   .when { font-variant-numeric: tabular-nums; font-weight: 600; }
   blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--ink2); }
+  h3 { font-size: 1.05rem; margin: 1.75rem 0 .25rem; }
+  .scroll { overflow-x: auto; margin: 1rem 0; }
+  @media (min-width: 64rem) { .scroll { margin: 1rem -9rem; } }
+  table { border-collapse: collapse; width: 100%; font-size: .875rem; background: var(--surface); }
+  th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { color: var(--ink2); font-weight: 600; white-space: nowrap; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.muted td { color: var(--ink2); }
+  .note { color: var(--ink2); font-size: .875rem; margin-top: -.25rem; }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--ink2); font-size: .875rem; }
 </style>
 </head>
@@ -93,6 +102,131 @@ matches the earlier elekloader-based build byte for byte.</p>
 </ul>
 <p>Of the 48 rewritten files, one names elekloader or its authors in its header. The credit that remains is in Modwerk's
 THIRD_PARTY_NOTICES, which reproduces our NOTICE, and in the old import records.</p>
+
+<h2>Core by core</h2>
+<p>For each core:</p>
+<ul>
+  <li>where it came from, and who wrote it;</li>
+  <li>how close it still is to the original, measured without test files, which are Modwerk's own;</li>
+  <li>who relabelled it;</li>
+  <li>what its package's <code>author</code> field says now.</li>
+</ul>
+<p>For scale, Modwerk code unrelated to elekloader scores 2% as written and 26% with names removed. Links point to
+Modwerk main at <code>0c11f95</code>.</p>
+
+<div class="scroll">
+<table>
+  <thead><tr><th>Core</th><th>Original authors</th><th class="num">As written</th><th class="num">Names removed</th><th>Relabelled in</th><th>Package author, before → now</th></tr></thead>
+  <tbody>
+    <tr><td>Digitakt II</td><td>irpina, toonst</td><td class="num">26%</td><td class="num">66%</td><td><a href="https://github.com/repeat98/modwerk/commit/efd4814727ba5b0d065616d56e41b4b991c638f1">#2398</a>, 8 Dec</td><td>"irpina" → "Modwerk"</td></tr>
+    <tr><td>Analog Rytm MKII</td><td>irpina, Iced-Cream</td><td class="num">26%</td><td class="num">59%</td><td><a href="https://github.com/repeat98/modwerk/commit/80d98c2a8ec56ee05cdb6bae6020ef040651a472">80d98c2</a>, 28 Nov</td><td>"irpina, Iced-Cream" → "Jannik Aßfalg"</td></tr>
+    <tr><td>Octatrack</td><td>irpina</td><td class="num">60%</td><td class="num">71%</td><td><a href="https://github.com/repeat98/modwerk/commit/ab3387d6035928f1a874e69acb44bb82db690a77">ab3387d</a>, 28 Nov</td><td>→ "Modwerk"</td></tr>
+    <tr><td>Model:Cycles</td><td>drumkilla, on irpina's hook bus</td><td class="num">39%*</td><td class="num">53%*</td><td><a href="https://github.com/repeat98/modwerk/commit/871513319b948060c731023e8af9b228244e7681">8715133</a>, 28 Nov</td><td>"drumkilla" → "Modwerk"</td></tr>
+    <tr><td>Hook bus (DT2, Rytm, M:C)</td><td>irpina, durchgemacht</td><td class="num">39%</td><td class="num">53%</td><td><a href="https://github.com/repeat98/modwerk/commit/a30af9c70ddb2a1bf1ee12ead325fa1e86293535">a30af9c</a>, 28 Nov</td><td>"Modwerk hook bus"</td></tr>
+    <tr><td>Python builder</td><td>irpina and contributors</td><td class="num">70%</td><td class="num">95%</td><td><a href="https://github.com/repeat98/modwerk/commit/2e33d1c6a75dfd9ff62a3d55ade13fc940e11c49">2e33d1c</a>, 28 Nov</td><td>"Modwerk's own"</td></tr>
+    <tr><td>TypeScript builder</td><td>irpina</td><td class="num">69%</td><td class="num">93%</td><td><a href="https://github.com/repeat98/modwerk/commit/1f7a21a85f52f4fbf9cf474d2ce9d5362f8cde58">1f7a21a</a>, 27 Nov</td><td>"Modwerk's own"</td></tr>
+    <tr><td>Codec (depacker)</td><td>irpina, from Em D's digikit</td><td class="num">57%</td><td class="num">77%</td><td><a href="https://github.com/repeat98/modwerk/commit/b88bd114ebe271f93c8b140976a29b1c90a47eba">#1016</a>, 28 Oct</td><td>"Modwerk's own"</td></tr>
+    <tr class="muted"><td>Digitakt / Digitone mk1 bases</td><td>mostly Modwerk's own</td><td class="num">17–21%</td><td class="num">66%</td><td>#2378, #2381</td><td>"repeat98"</td></tr>
+    <tr class="muted"><td>Analog Four MKII</td><td>irpina, Iced-Cream</td><td class="num">100%</td><td class="num">100%</td><td>not relabelled</td><td>"irpina, Iced-Cream" (kept)</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">* Model:Cycles: the hook bus. The rest of that core is a table of firmware addresses, which are facts.</p>
+
+<h3>Digitakt II</h3>
+<ul>
+  <li><strong>Origin:</strong> core-dt2 1.1, from <a href="https://github.com/elekloader/elekloader/pull/221">elekloader PR #221</a>. irpina wrote the hook bus and toonst the 1.1 additions.</li>
+  <li><strong>How it came in:</strong>
+    <ul>
+      <li>29 Oct: the base was started "from core 1.1's source" (<a href="https://github.com/repeat98/modwerk/commit/4801e991a5c8e2702b5cad2e3a012bdebd368218">4801e99</a>).</li>
+      <li>17 Nov: imported "byte for byte", with a SHA-256 hash recorded for each of the 13 files (<a href="https://github.com/repeat98/modwerk/blob/0c11f9533956359dfeb5d087ec0d2a0e4cdd96e3/sdk/imports/core-dt2-source-0df8409.json">import record</a>).</li>
+    </ul></li>
+  <li><strong>Relabelled:</strong> 8 Dec, #2398: "written from a behavioural specification". The same commit changes the package author from "irpina" to "Modwerk".</li>
+  <li><strong>Now:</strong>
+    <ul>
+      <li><code>store.s</code> 85% as written; <code>include/digitakt-mk2/core.h</code> 92% as written and 100% with names removed, headed "Modwerk's Digitakt II core";</li>
+      <li><code>leds.s</code> 63%, <code>personalize.s</code> 54%, <code>store.c</code> 18% / 65%.</li>
+    </ul></li>
+  <li><strong>Credit left:</strong>
+    <ul>
+      <li>the README names core-dt2 1.1 as the interface it was written to;</li>
+      <li>the notices credit core-dt2 for two older base builds, not the current one.</li>
+    </ul></li>
+</ul>
+
+<h3>Analog Rytm MKII</h3>
+<ul>
+  <li><strong>Origin:</strong> core-ar2 0.7, by irpina and Iced-Cream.</li>
+  <li><strong>How it came in:</strong> 24–29 Oct, the base was built "on top of core-ar2 0.7" (<a href="https://github.com/repeat98/modwerk/commit/c529155ba0f7b6aa446e5524502ba3c9fdbe5153">c529155</a>, <a href="https://github.com/repeat98/modwerk/commit/f86065bf214b1087ca5dad888ad8278acfff6776">f86065b</a>).</li>
+  <li><strong>Relabelled:</strong> 28 Nov, "written from a behavioural spec".
+    <ul>
+      <li>The package author changes from "irpina, Iced-Cream" to "Jannik Aßfalg".</li>
+      <li>The headers now read "Analog Rytm core (Modwerk)".</li>
+    </ul></li>
+  <li><strong>Now:</strong>
+    <ul>
+      <li>the four SDK headers match 96–100%: <code>machines.h</code> and <code>pages.h</code> 100%, <code>store.h</code> 96%;</li>
+      <li><code>finish.s</code> 78%;</li>
+      <li><code>store.c</code> 27% as written and 65% with names removed, over 5,710 tokens.</li>
+    </ul></li>
+  <li><strong>Credit left:</strong>
+    <ul>
+      <li>the README says it keeps "the name and the interface of elekloader's core-ar2 0.7";</li>
+      <li>the build still checks it against core-ar2 0.7.</li>
+    </ul></li>
+</ul>
+
+<h3>Octatrack</h3>
+<ul>
+  <li><strong>Origin:</strong> core-ot 0.3.1, by irpina. Modwerk's base copied it until 28 Nov, and their notices still describe an older base as carrying "its hook bus bus.s byte for byte".</li>
+  <li><strong>Relabelled:</strong> 28 Nov, "written from a specification of the interface". The headers read "Modwerk core" and the package author is "Modwerk".</li>
+  <li><strong>Now:</strong>
+    <ul>
+      <li><code>bus.s</code> 69% as written; <code>core.s</code> 44%;</li>
+      <li>the same seven define names, with the same values, in the same order;</li>
+      <li>the same sites and symbols;</li>
+      <li>the same draw-gate design, placed in the same zero run;</li>
+      <li><code>core_tick</code> and <code>core_draw</code> are ours instruction for instruction once one macro is expanded.</li>
+    </ul></li>
+  <li><strong>Credit left:</strong> none for the current core. It is the core of the Octatrack firmware images Modwerk hosts.</li>
+</ul>
+
+<h3>Model:Cycles</h3>
+<ul>
+  <li><strong>Origin:</strong> core-mc 0.3, by drumkilla, on irpina's hook bus.</li>
+  <li><strong>Relabelled:</strong> 28 Nov. The package author changes from "drumkilla" to "Modwerk". The README says the files "replaced drumkilla's core-mc 0.3".</li>
+  <li><strong>Now:</strong> what carries over is the shared hook bus.</li>
+</ul>
+
+<h3>The shared hook bus</h3>
+<ul>
+  <li><strong>Origin:</strong> elekloader's <code>mods/core/core.s</code> (irpina, revised by durchgemacht), with toonst's <code>render.s</code> and Simon Johansson's <code>settings.s</code>.</li>
+  <li><strong>Now:</strong> the line-by-line translation described above. It serves the Digitakt II, Rytm and Model:Cycles bases.</li>
+  <li><strong>Side by side:</strong> our original <code>core.s</code> and <code>settings.s</code> are still in Modwerk's own repository, byte for byte, in its credited Analog Four folder (<a href="https://github.com/repeat98/modwerk/blob/0c11f9533956359dfeb5d087ec0d2a0e4cdd96e3/sdk/machines/analog-four-mkii/elekloader/core/core.s">original</a>, <a href="https://github.com/repeat98/modwerk/blob/0c11f9533956359dfeb5d087ec0d2a0e4cdd96e3/sdk/machines/digitakt-ii/elekloader/core/core.s">rewritten</a>).</li>
+</ul>
+
+<h3>The firmware builders</h3>
+<ul>
+  <li><strong>Origin:</strong> elekloader's Python package and its TypeScript kit, both vendored by agreement in October. That part was fine.</li>
+  <li><strong>Relabelled:</strong> 27–28 Nov. Modwerk's notices now say "The site's firmware builder (src/engine/elektron) is Modwerk's own"; the Python builder isn't mentioned.</li>
+  <li><strong>Now:</strong>
+    <ul>
+      <li><code>builder-protocol.ts</code> matches ours 100%; <code>builder-client.ts</code> and <code>builder-worker.ts</code> 96%;</li>
+      <li>the Python <code>devices/*.py</code> files 96–100%; <code>elek.py</code> and <code>patch.py</code> 79%.</li>
+    </ul></li>
+</ul>
+
+<h3>Not counted against Modwerk</h3>
+<ul>
+  <li><strong>Digitakt and Digitone mk1 bases.</strong>
+    <ul>
+      <li>These are built on Modwerk's own "October core", and our measurement agrees: most of it is 1–13% as written.</li>
+      <li>Some features follow ours: the Digitakt base's <code>pages.s</code> matches 48%, and machine-pages is credited where it is vendored.</li>
+      <li>The one issue is naming: they reuse our package ids and versions, <code>core</code> 5.0 and 3.0.</li>
+    </ul></li>
+  <li><strong>Analog Four MKII.</strong> A byte-identical, credited copy. The original headers, the upstream licence, the import record and the authors are all kept. That is the standard we are asking for.</li>
+  <li><strong>The codec.</strong> 57% as written, but an LZ depacker for a fixed format leaves little room to differ.</li>
+</ul>
 
 <h2>In fairness</h2>
 <ul>
